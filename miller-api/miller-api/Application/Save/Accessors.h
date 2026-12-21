@@ -44,10 +44,30 @@ namespace app::save {
 
     class OptionControlsAc : public app::save::SaveDataAccessor<app::save::OptionControlsData> {
     public:
+        app::save::OptionControlsData::InputKey GetMainMapping(int index);
+        app::save::OptionControlsData::InputKey GetSubMapping(int index);
+        app::save::OptionControlsData::InputKey GetPadMapping(int index);
+        void SetGamepadStyle(app::save::OptionControlsData::InputStyleKind gamepadStyleKind);
+        void SetButtonImageKind(app::save::OptionControlsData::InputButtonImageKind buttonImageKind);
+    };
+
+    struct InputBinding {
+        int inputId;
+        app::save::OptionControlsData::InputKey mapping;
+        const char* iconName;
+        bool isUsed;
+
+        static int GetInputID(app::save::OptionControlsData::InputKey mapping);
+        static const char* GetIconName(int inputId);
+        static bool GetIsUsed(int inputId);
+        static app::save::OptionControlsData::InputKey GetMapping(int inputId);
     };
 
     class OptionGamePlayAc : public app::save::SaveDataAccessor<app::save::OptionGamePlayData> {
     public:
+        unsigned char GetDefaultSensitivity() const;
+        void SetPadSensitivity(unsigned char padSensibilityRate);
+        void SetMouseSensitivity(unsigned char mouseSensibilityRate);
     };
 
     class OptionGraphicsAc : public app::save::SaveDataAccessor<app::save::OptionGraphicsData> {
@@ -85,6 +105,7 @@ namespace app::save {
     class SystemAc : public app::save::SaveDataAccessor<app::save::SystemData> {
     public:
         OptionAudioAc GetOptionAudioAc();
+        OptionControlsAc GetOptionControlsAc();
     };
 
     class WorldFlagAc : public app::save::SaveDataAccessor<app::save::WorldFlagData> {

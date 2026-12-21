@@ -24125,6 +24125,11 @@ PUBLIC ?Create@GOCMoveSphereColliderQuery@physics@app@@CAPEAVGOComponent@game@hh
     mov rax, 01401fe380h
     jmp rax
 
+PUBLIC ?GetIsUsed@InputBinding@save@app@@SA_NH@Z
+?GetIsUsed@InputBinding@save@app@@SA_NH@Z:
+    mov rax, 01401fe890h
+    jmp rax
+
 PUBLIC ?Create@ChallengeManager@level@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@ChallengeManager@level@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140201540h
@@ -49740,6 +49745,16 @@ PUBLIC ?ResourceUnloadedCallback@TextManager@text@app@@UEAAXPEAVManagedResource@
     mov rax, 014073ee90h
     jmp rax
 
+PUBLIC ?Create@TextManager@text@app@@CAPEAVGameService@game@hh@@PEAVIAllocator@fnd@csl@@@Z
+?Create@TextManager@text@app@@CAPEAVGameService@game@hh@@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 014073f130h
+    jmp rax
+
+PUBLIC ?GetClass@TextManager@text@app@@SAPEBVGameServiceClass@game@hh@@XZ
+?GetClass@TextManager@text@app@@SAPEBVGameServiceClass@game@hh@@XZ:
+    mov rax, 014073f420h
+    jmp rax
+
 PUBLIC ?UnkFunc5@AppUITextInterface@ui@app@@UEAAPEAXPEAX0@Z
 ?UnkFunc5@AppUITextInterface@ui@app@@UEAAPEAXPEAX0@Z:
     mov rax, 014073f4b0h
@@ -50820,6 +50835,26 @@ PUBLIC ??_GUIOptionGamepadConfig@ui@app@@QEAAXXZ
     mov rax, 014079ce10h
     jmp rax
 
+PUBLIC ??_DUIOptionGamepadConfig@ui@app@@QEAAXXZ
+??_DUIOptionGamepadConfig@ui@app@@QEAAXXZ:
+    mov rax, 014079ce10h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc20@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc20@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 014079ce80h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc19@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc19@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 014079ce90h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc17@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc17@UIOptionGamepadConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 014079cea0h
+    jmp rax
+
 PUBLIC ?GetClass@UIOptionGamepadConfig@ui@app@@SAPEBVGameObjectClass@game@hh@@XZ
 ?GetClass@UIOptionGamepadConfig@ui@app@@SAPEBVGameObjectClass@game@hh@@XZ:
     mov rax, 014079ceb0h
@@ -50840,16 +50875,6 @@ PUBLIC ??0UIOptionInputConfig@ui@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014079cf50h
     jmp rax
 
-PUBLIC ??_DUIOptionGamepadConfig@ui@app@@QEAAXXZ
-??_DUIOptionGamepadConfig@ui@app@@QEAAXXZ:
-    mov rax, 014079cfb0h
-    jmp rax
-
-PUBLIC ??_DUIOptionKeyConfig@ui@app@@QEAAXXZ
-??_DUIOptionKeyConfig@ui@app@@QEAAXXZ:
-    mov rax, 014079cfb0h
-    jmp rax
-
 PUBLIC ??_D?$SaveDataAccessor@UOptionControlsData@save@app@@@save@app@@QEAAXXZ
 ??_D?$SaveDataAccessor@UOptionControlsData@save@app@@@save@app@@QEAAXXZ:
     mov rax, 014079cfe0h
@@ -50858,6 +50883,56 @@ PUBLIC ??_D?$SaveDataAccessor@UOptionControlsData@save@app@@@save@app@@QEAAXXZ
 PUBLIC ??_DOptionControlsAc@save@app@@QEAAXXZ
 ??_DOptionControlsAc@save@app@@QEAAXXZ:
     mov rax, 014079cfe0h
+    jmp rax
+
+PUBLIC ??_DUIOptionInputConfig@ui@app@@QEAAXXZ
+??_DUIOptionInputConfig@ui@app@@QEAAXXZ:
+    mov rax, 014079d030h
+    jmp rax
+
+PUBLIC ?OnValueChanged@UIOptionInputConfig@ui@app@@UEAAXHD_N@Z
+?OnValueChanged@UIOptionInputConfig@ui@app@@UEAAXHD_N@Z:
+    mov rax, 014079d220h
+    jmp rax
+
+PUBLIC ?ResetOptions@UIOptionInputConfig@ui@app@@UEAAXXZ
+?ResetOptions@UIOptionInputConfig@ui@app@@UEAAXXZ:
+    mov rax, 014079d3e0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc13@UIOptionInputConfig@ui@app@@UEAADXZ
+?UOC_UnkFunc13@UIOptionInputConfig@ui@app@@UEAADXZ:
+    mov rax, 014079dca0h
+    jmp rax
+
+PUBLIC ?IsIndexInRange@UIOptionInputConfig@ui@app@@UEAA_NH@Z
+?IsIndexInRange@UIOptionInputConfig@ui@app@@UEAA_NH@Z:
+    mov rax, 014079e090h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc27@UIOptionInputConfig@ui@app@@UEAAXHHD@Z
+?UOC_UnkFunc27@UIOptionInputConfig@ui@app@@UEAAXHHD@Z:
+    mov rax, 014079e0a0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc25@UIOptionConfig@ui@app@@UEAAXXZ
+?UOC_UnkFunc25@UIOptionConfig@ui@app@@UEAAXXZ:
+    mov rax, 014079e4a0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc28@UIOptionConfig@ui@app@@UEAAXXZ
+?UOC_UnkFunc28@UIOptionConfig@ui@app@@UEAAXXZ:
+    mov rax, 014079e9d0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc30@UIOptionInputConfig@ui@app@@UEAAXXZ
+?UOC_UnkFunc30@UIOptionInputConfig@ui@app@@UEAAXXZ:
+    mov rax, 014079ea50h
+    jmp rax
+
+PUBLIC ?InitUI@UIOptionInputConfig@ui@app@@UEAAXXZ
+?InitUI@UIOptionInputConfig@ui@app@@UEAAXXZ:
+    mov rax, 014079ece0h
     jmp rax
 
 PUBLIC ?Create@UIOptionInputConfig@ui@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -50888,6 +50963,26 @@ PUBLIC ?Create@UIOptionInputWindow@ui@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ??_GUIOptionKeyConfig@ui@app@@QEAAXXZ
 ??_GUIOptionKeyConfig@ui@app@@QEAAXXZ:
     mov rax, 01407a1340h
+    jmp rax
+
+PUBLIC ??_DUIOptionKeyConfig@ui@app@@QEAAXXZ
+??_DUIOptionKeyConfig@ui@app@@QEAAXXZ:
+    mov rax, 01407a1340h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc20@UIOptionKeyConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc20@UIOptionKeyConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 01407a13b0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc19@UIOptionKeyConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc19@UIOptionKeyConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 01407a13c0h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc17@UIOptionKeyConfig@ui@app@@UEAAPEADXZ
+?UOC_UnkFunc17@UIOptionKeyConfig@ui@app@@UEAAPEADXZ:
+    mov rax, 01407a13d0h
     jmp rax
 
 PUBLIC ?GetClass@UIOptionKeyConfig@ui@app@@SAPEBVGameObjectClass@game@hh@@XZ
@@ -50922,6 +51017,11 @@ PUBLIC ?UOC_UnkFunc22@UIOptionSoundConfig@ui@app@@UEAAXXZ
 
 PUBLIC ?OnValueChanged@UIOptionSoundConfig@ui@app@@UEAAXHD@Z
 ?OnValueChanged@UIOptionSoundConfig@ui@app@@UEAAXHD@Z:
+    mov rax, 01407a1620h
+    jmp rax
+
+PUBLIC ?OnValueChanged@UIOptionSoundConfig@ui@app@@UEAAXHD_N@Z
+?OnValueChanged@UIOptionSoundConfig@ui@app@@UEAAXHD_N@Z:
     mov rax, 01407a1620h
     jmp rax
 
@@ -51895,6 +51995,16 @@ PUBLIC ??0OptionControlsAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 01407fbe50h
     jmp rax
 
+PUBLIC ?GetOptionControlsAc@SystemAc@save@app@@QEAA?AVOptionControlsAc@23@XZ
+?GetOptionControlsAc@SystemAc@save@app@@QEAA?AVOptionControlsAc@23@XZ:
+    mov rax, 01407fbe50h
+    jmp rax
+
+PUBLIC ?GetDefaultSensitivity@OptionGamePlayAc@save@app@@QEBAEXZ
+?GetDefaultSensitivity@OptionGamePlayAc@save@app@@QEBAEXZ:
+    mov rax, 01407fbf20h
+    jmp rax
+
 PUBLIC ??0PlayLogAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0PlayLogAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01407fc640h
@@ -51903,6 +52013,31 @@ PUBLIC ??0PlayLogAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ??0QADataAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0QADataAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01407fc690h
+    jmp rax
+
+PUBLIC ?SetButtonImageKind@OptionControlsAc@save@app@@QEAAXW4InputButtonImageKind@OptionControlsData@23@@Z
+?SetButtonImageKind@OptionControlsAc@save@app@@QEAAXW4InputButtonImageKind@OptionControlsData@23@@Z:
+    mov rax, 01407fea50h
+    jmp rax
+
+PUBLIC ?SetGamepadStyle@OptionControlsAc@save@app@@QEAAXW4InputStyleKind@OptionControlsData@23@@Z
+?SetGamepadStyle@OptionControlsAc@save@app@@QEAAXW4InputStyleKind@OptionControlsData@23@@Z:
+    mov rax, 01407fea70h
+    jmp rax
+
+PUBLIC ?SetMouseSensitivity@OptionGamePlayAc@save@app@@QEAAXE@Z
+?SetMouseSensitivity@OptionGamePlayAc@save@app@@QEAAXE@Z:
+    mov rax, 01407fecb0h
+    jmp rax
+
+PUBLIC ?SetPadSensitivity@OptionControlsAc@save@app@@QEAAXD@Z
+?SetPadSensitivity@OptionControlsAc@save@app@@QEAAXD@Z:
+    mov rax, 01407fee70h
+    jmp rax
+
+PUBLIC ?SetPadSensitivity@OptionGamePlayAc@save@app@@QEAAXE@Z
+?SetPadSensitivity@OptionGamePlayAc@save@app@@QEAAXE@Z:
+    mov rax, 01407fee70h
     jmp rax
 
 PUBLIC ?Create@SaveDataLockImpl@save@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -89135,24 +89270,9 @@ PUBLIC ?gameObjectClass@UIOptionGraphicsConfig@ui@app@@0VGameObjectClass@game@hh
     mov rax, 0142924580h
     jmp rax
 
-PUBLIC ?gameObjectClass@UIOptionGamepadConfig@ui@app@@0VGameObjectClass@game@hh@@B
-?gameObjectClass@UIOptionGamepadConfig@ui@app@@0VGameObjectClass@game@hh@@B:
-    mov rax, 0142924600h
-    jmp rax
-
-PUBLIC ?gameObjectClass@UIOptionInputConfig@ui@app@@0VGameObjectClass@game@hh@@B
-?gameObjectClass@UIOptionInputConfig@ui@app@@0VGameObjectClass@game@hh@@B:
-    mov rax, 01429246f0h
-    jmp rax
-
 PUBLIC ?gameObjectClass@UIOptionInputWindow@ui@app@@0VGameObjectClass@game@hh@@B
 ?gameObjectClass@UIOptionInputWindow@ui@app@@0VGameObjectClass@game@hh@@B:
     mov rax, 0142924770h
-    jmp rax
-
-PUBLIC ?gameObjectClass@UIOptionKeyConfig@ui@app@@0VGameObjectClass@game@hh@@B
-?gameObjectClass@UIOptionKeyConfig@ui@app@@0VGameObjectClass@game@hh@@B:
-    mov rax, 01429247f0h
     jmp rax
 
 PUBLIC ?gameObjectClass@UIOptionSoundConfig@ui@app@@0VGameObjectClass@game@hh@@B
@@ -100915,6 +101035,11 @@ PUBLIC ?stateDesc@Finish@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@
     mov rax, 01429c8240h
     jmp rax
 
+PUBLIC ?gameServiceClass@TextManager@text@app@@0VGameServiceClass@game@hh@@B
+?gameServiceClass@TextManager@text@app@@0VGameServiceClass@game@hh@@B:
+    mov rax, 01429c8270h
+    jmp rax
+
 PUBLIC ?gameServiceClass@UIFilterService@ui@app@@0VGameServiceClass@game@hh@@B
 ?gameServiceClass@UIFilterService@ui@app@@0VGameServiceClass@game@hh@@B:
     mov rax, 01429cbcb8h
@@ -107760,6 +107885,21 @@ PUBLIC ??_DVisualModelCacheManager@gfx@app@@QEAAXXZ
     mov rax, 01488e7a50h
     jmp rax
 
+PUBLIC ?GetInputID@InputBinding@save@app@@SAHW4InputKey@OptionControlsData@23@@Z
+?GetInputID@InputBinding@save@app@@SAHW4InputKey@OptionControlsData@23@@Z:
+    mov rax, 01488f8b90h
+    jmp rax
+
+PUBLIC ?GetMapping@InputBinding@save@app@@SA?AW4InputKey@OptionControlsData@23@H@Z
+?GetMapping@InputBinding@save@app@@SA?AW4InputKey@OptionControlsData@23@H@Z:
+    mov rax, 0148932120h
+    jmp rax
+
+PUBLIC ?GetIconName@InputBinding@save@app@@SAPEBDH@Z
+?GetIconName@InputBinding@save@app@@SAPEBDH@Z:
+    mov rax, 0148935320h
+    jmp rax
+
 PUBLIC ??_DChallengeManager@level@app@@QEAAXXZ
 ??_DChallengeManager@level@app@@QEAAXXZ:
     mov rax, 0148a01c10h
@@ -111205,6 +111345,11 @@ PUBLIC ?Setup@UIOptionConfig@ui@app@@QEAAXAEBUDescription@123@@Z
     mov rax, 014bbeab10h
     jmp rax
 
+PUBLIC ?GetInputOption@UIOptionInputConfig@ui@app@@SAPEAUInputOption@123@D@Z
+?GetInputOption@UIOptionInputConfig@ui@app@@SAPEAUInputOption@123@D@Z:
+    mov rax, 014bbf7280h
+    jmp rax
+
 PUBLIC ??0UIOptionMenuBase@ui@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0UIOptionMenuBase@ui@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014bc48b40h
@@ -111230,6 +111375,31 @@ PUBLIC ?AddCallback@UIOptionSubConfig@ui@app@@UEAAXPEAVGameManager@game@hh@@@Z
     mov rax, 014bc777c0h
     jmp rax
 
+PUBLIC ?GetDescriptionText@UIOptionInputConfig@ui@app@@UEAAX_JPEAD@Z
+?GetDescriptionText@UIOptionInputConfig@ui@app@@UEAAX_JPEAD@Z:
+    mov rax, 014bd95920h
+    jmp rax
+
+PUBLIC ?GetOptionID@UIOptionInputConfig@ui@app@@UEAAHH@Z
+?GetOptionID@UIOptionInputConfig@ui@app@@UEAAHH@Z:
+    mov rax, 014bd972a0h
+    jmp rax
+
+PUBLIC ?GetOptionName@UIOptionInputConfig@ui@app@@UEAAPEADH@Z
+?GetOptionName@UIOptionInputConfig@ui@app@@UEAAPEADH@Z:
+    mov rax, 014bda9240h
+    jmp rax
+
+PUBLIC ?GetOptionCount@UIOptionInputConfig@ui@app@@UEAAHXZ
+?GetOptionCount@UIOptionInputConfig@ui@app@@UEAAHXZ:
+    mov rax, 014bdab950h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc21@UIOptionInputConfig@ui@app@@UEAAXH_J@Z
+?UOC_UnkFunc21@UIOptionInputConfig@ui@app@@UEAAXH_J@Z:
+    mov rax, 014bdb4940h
+    jmp rax
+
 PUBLIC ??_DObjPBDMeteoriteHockeyInfo@app@@QEAAXXZ
 ??_DObjPBDMeteoriteHockeyInfo@app@@QEAAXXZ:
     mov rax, 014bdd0680h
@@ -111240,9 +111410,29 @@ PUBLIC ??_DObjHintRingInfo@app@@QEAAXXZ
     mov rax, 014bdd0680h
     jmp rax
 
+PUBLIC ?UOC_UnkFunc12@UIOptionInputConfig@ui@app@@UEAADXZ
+?UOC_UnkFunc12@UIOptionInputConfig@ui@app@@UEAADXZ:
+    mov rax, 014bdda520h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc7@UIOptionInputConfig@ui@app@@UEAADH@Z
+?UOC_UnkFunc7@UIOptionInputConfig@ui@app@@UEAADH@Z:
+    mov rax, 014be04630h
+    jmp rax
+
 PUBLIC ?Create@DestroyLevel@states@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@DestroyLevel@states@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014be0c044h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc23@UIOptionInputConfig@ui@app@@UEAAXXZ
+?UOC_UnkFunc23@UIOptionInputConfig@ui@app@@UEAAXXZ:
+    mov rax, 014be19390h
+    jmp rax
+
+PUBLIC ?UOC_UnkFunc24@UIOptionInputConfig@ui@app@@UEAAXXZ
+?UOC_UnkFunc24@UIOptionInputConfig@ui@app@@UEAAXXZ:
+    mov rax, 014be1c110h
     jmp rax
 
 PUBLIC ??_DPrologue@State@GameModeTitle@game@app@@QEAAXXZ
@@ -111515,6 +111705,21 @@ PUBLIC ??0HeaderAc@save@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014c2a96e0h
     jmp rax
 
+PUBLIC ?GetPadMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z
+?GetPadMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z:
+    mov rax, 014c2b48f0h
+    jmp rax
+
+PUBLIC ?GetMainMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z
+?GetMainMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z:
+    mov rax, 014c2daa10h
+    jmp rax
+
+PUBLIC ?GetSubMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z
+?GetSubMapping@OptionControlsAc@save@app@@QEAA?AW4InputKey@OptionControlsData@23@H@Z:
+    mov rax, 014c2db370h
+    jmp rax
+
 PUBLIC ?GetMusicVolume@OptionAudioAc@save@app@@QEBAMXZ
 ?GetMusicVolume@OptionAudioAc@save@app@@QEBAMXZ:
     mov rax, 014c2f68a0h
@@ -111583,6 +111788,16 @@ PUBLIC ??_DSaveProcess@save@app@@QEAAXXZ
 PUBLIC ?GetSystemAccessor@save@app@@YA?AVSystemAc@12@PEAVGameManager@game@hh@@@Z
 ?GetSystemAccessor@save@app@@YA?AVSystemAc@12@PEAVGameManager@game@hh@@@Z:
     mov rax, 014c4e01b0h
+    jmp rax
+
+PUBLIC ?GetInputMainMapping@save@app@@YA?AW4InputKey@OptionControlsData@12@PEAVGameManager@game@hh@@DH@Z
+?GetInputMainMapping@save@app@@YA?AW4InputKey@OptionControlsData@12@PEAVGameManager@game@hh@@DH@Z:
+    mov rax, 014c4f37d0h
+    jmp rax
+
+PUBLIC ?GetInputSubMapping@save@app@@YA?AW4InputKey@OptionControlsData@12@PEAVGameManager@game@hh@@DH@Z
+?GetInputSubMapping@save@app@@YA?AW4InputKey@OptionControlsData@12@PEAVGameManager@game@hh@@DH@Z:
+    mov rax, 014c4fc3d0h
     jmp rax
 
 PUBLIC ??_GShareManagerNull@app@@QEAAXXZ
@@ -114797,7 +115012,7 @@ PUBLIC ??_DResObjectWorld@game@hh@@QEAAXXZ
 
 PUBLIC ?Load@ResMasterLevel@level@app@@UEAAXPEAX_K@Z
 ?Load@ResMasterLevel@level@app@@UEAAXPEAX_K@Z:
-    mov rax, 014f4034b0h
+    mov rax, 014f404e10h
     jmp rax
 
 PUBLIC ?Create@ResMasterLevel@level@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z

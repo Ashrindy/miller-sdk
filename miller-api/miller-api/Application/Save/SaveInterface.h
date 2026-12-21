@@ -44,4 +44,7 @@ namespace app::save {
     GameDataAc GetGameDataAccessor(hh::game::GameObject* gameObject);
     // ChallengeDataAc GetChallengeDataAccessor(hh::game::GameObject* gameObject);
     SystemAc GetSystemAccessor(hh::game::GameManager* gameManager);
+
+    app::save::OptionControlsData::InputKey GetInputMainMapping(hh::game::GameManager* gameManager, char unused, int index);
+    app::save::OptionControlsData::InputKey GetInputSubMapping(hh::game::GameManager* gameManager, char unused, int index);
 }
