@@ -115,13 +115,13 @@ PUBLIC ?UnkFunc1@?$AppMessage@VMsgUISetGameCockpitEnableRender@ui@app@@@fnd@app@
     mov rax, 014006e510h
     jmp rax
 
-PUBLIC ?EE_UnkFunc15@EventEnvironment@evt@app@@UEAAXXZ
-?EE_UnkFunc15@EventEnvironment@evt@app@@UEAAXXZ:
+PUBLIC ?UnkFunc1@?$AppMessage@VMsgDead@player@app@@@fnd@app@@UEAAIXZ
+?UnkFunc1@?$AppMessage@VMsgDead@player@app@@@fnd@app@@UEAAIXZ:
     mov rax, 014006e510h
     jmp rax
 
-PUBLIC ?UnkFunc1@?$AppMessage@VMsgDead@player@app@@@fnd@app@@UEAAIXZ
-?UnkFunc1@?$AppMessage@VMsgDead@player@app@@@fnd@app@@UEAAIXZ:
+PUBLIC ?EE_UnkFunc15@EventEnvironment@evt@app@@UEAAXXZ
+?EE_UnkFunc15@EventEnvironment@evt@app@@UEAAXXZ:
     mov rax, 014006e510h
     jmp rax
 
@@ -132,6 +132,11 @@ PUBLIC ?GetDependRefcountObject@NeedleRefcountObject@needle@hh@@MEAAPEAV123@XZ
 
 PUBLIC ?GetDependRefcountObject@NeedleRefcountObject@needle@hh@@UEAAPEAV123@XZ
 ?GetDependRefcountObject@NeedleRefcountObject@needle@hh@@UEAAPEAV123@XZ:
+    mov rax, 014006e510h
+    jmp rax
+
+PUBLIC ?UnkFunc24@HeapBase@fnd@csl@@UEAA_NXZ
+?UnkFunc24@HeapBase@fnd@csl@@UEAA_NXZ:
     mov rax, 014006e510h
     jmp rax
 
@@ -152,6 +157,11 @@ PUBLIC ?GetOptionCount@UIOptionConfig@ui@app@@UEAAHXZ
 
 PUBLIC ?GetOptionID@UIOptionConfig@ui@app@@UEAAHH@Z
 ?GetOptionID@UIOptionConfig@ui@app@@UEAAHH@Z:
+    mov rax, 014006e510h
+    jmp rax
+
+PUBLIC ?UnkFunc24@HeapBase@fnd@csl@@UEAAIXZ
+?UnkFunc24@HeapBase@fnd@csl@@UEAAIXZ:
     mov rax, 014006e510h
     jmp rax
 
@@ -15355,18 +15365,13 @@ PUBLIC ??_DAppDvElementBase@dv@app@@QEAAXXZ
     mov rax, 01400e9400h
     jmp rax
 
-PUBLIC ?UnkFunc4@DvElementFade@dv@app@@UEAAXXZ
-?UnkFunc4@DvElementFade@dv@app@@UEAAXXZ:
-    mov rax, 01400e9480h
-    jmp rax
-
-PUBLIC ?DeleteData@AppDvElementBase@dv@app@@UEAAXXZ
-?DeleteData@AppDvElementBase@dv@app@@UEAAXXZ:
-    mov rax, 01400e9480h
-    jmp rax
-
 PUBLIC ?UnkFunc4@AppDvElementBase@dv@app@@UEAAXXZ
 ?UnkFunc4@AppDvElementBase@dv@app@@UEAAXXZ:
+    mov rax, 01400e9480h
+    jmp rax
+
+PUBLIC ?UnkFunc4@DvElementFade@dv@app@@UEAAXXZ
+?UnkFunc4@DvElementFade@dv@app@@UEAAXXZ:
     mov rax, 01400e9480h
     jmp rax
 
@@ -15450,13 +15455,13 @@ PUBLIC ?RemoveCallback@DvElementAtmosphereHeightFogParam@dv@app@@UEAAXXZ
     mov rax, 01400e9920h
     jmp rax
 
-PUBLIC ?AppUnkFunc3@DvElementAtmosphereGodrayParam@dv@app@@UEAAPEAXPEAXI@Z
-?AppUnkFunc3@DvElementAtmosphereGodrayParam@dv@app@@UEAAPEAXPEAXI@Z:
+PUBLIC ?AppUnkFunc3@AppDvElementBase@dv@app@@UEAAPEAXPEAXI@Z
+?AppUnkFunc3@AppDvElementBase@dv@app@@UEAAPEAXPEAXI@Z:
     mov rax, 01400e9a10h
     jmp rax
 
-PUBLIC ?AppUnkFunc3@AppDvElementBase@dv@app@@UEAAPEAXPEAXI@Z
-?AppUnkFunc3@AppDvElementBase@dv@app@@UEAAPEAXPEAXI@Z:
+PUBLIC ?AppUnkFunc3@DvElementAtmosphereGodrayParam@dv@app@@UEAAPEAXPEAXI@Z
+?AppUnkFunc3@DvElementAtmosphereGodrayParam@dv@app@@UEAAPEAXPEAXI@Z:
     mov rax, 01400e9a10h
     jmp rax
 
@@ -15845,6 +15850,11 @@ PUBLIC ?Create@DvElementCameraBlurParam@dv@app@@SAPEAV123@PEAVIAllocator@fnd@csl
     mov rax, 01400eccb0h
     jmp rax
 
+PUBLIC ?AppUnkFunc4@AppDvElementBase@dv@app@@UEAAXPEAX@Z
+?AppUnkFunc4@AppDvElementBase@dv@app@@UEAAXPEAX@Z:
+    mov rax, 01400ecd10h
+    jmp rax
+
 PUBLIC ?AppUnkFunc4@DvElementCameraBlurParam@dv@app@@UEAAXPEAX@Z
 ?AppUnkFunc4@DvElementCameraBlurParam@dv@app@@UEAAXPEAX@Z:
     mov rax, 01400ecd10h
@@ -16165,6 +16175,11 @@ PUBLIC ?Create@DvElementColorContrast@dv@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@
     mov rax, 01400eec10h
     jmp rax
 
+PUBLIC ?AddCallback@DvElementBase@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z
+?AddCallback@DvElementBase@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z:
+    mov rax, 01400eeca0h
+    jmp rax
+
 PUBLIC ?AddCallback@DvElementColorContrast@dv@app@@UEAA_NHAEAVTransform@math@csl@@@Z
 ?AddCallback@DvElementColorContrast@dv@app@@UEAA_NHAEAVTransform@math@csl@@@Z:
     mov rax, 01400eeca0h
@@ -16290,8 +16305,18 @@ PUBLIC ?UnkFunc2@DvElementFade@dv@app@@UEAAPEAXXZ
     mov rax, 01400efa70h
     jmp rax
 
+PUBLIC ?UnkFunc2@DvElementBase@dv@hh@@UEAAPEAXXZ
+?UnkFunc2@DvElementBase@dv@hh@@UEAAPEAXXZ:
+    mov rax, 01400efa70h
+    jmp rax
+
 PUBLIC ?RemoveCallback@DvElementFade@dv@app@@UEAAPEAXXZ
 ?RemoveCallback@DvElementFade@dv@app@@UEAAPEAXXZ:
+    mov rax, 01400efa70h
+    jmp rax
+
+PUBLIC ?RemoveCallback@DvElementBase@dv@hh@@UEAAPEAXXZ
+?RemoveCallback@DvElementBase@dv@hh@@UEAAPEAXXZ:
     mov rax, 01400efa70h
     jmp rax
 
@@ -16300,18 +16325,13 @@ PUBLIC ?RemoveCallback@DvElementFade@dv@app@@UEAAXXZ
     mov rax, 01400efa70h
     jmp rax
 
+PUBLIC ?RemoveCallback@DvElementBase@dv@hh@@UEAAXXZ
+?RemoveCallback@DvElementBase@dv@hh@@UEAAXXZ:
+    mov rax, 01400efa70h
+    jmp rax
+
 PUBLIC ?RemoveCallback@DvElementCrossFade@dv@app@@UEAAXXZ
 ?RemoveCallback@DvElementCrossFade@dv@app@@UEAAXXZ:
-    mov rax, 01400efa70h
-    jmp rax
-
-PUBLIC ?UnkFunc2@DvElementBase@dv@hh@@UEAAPEAXXZ
-?UnkFunc2@DvElementBase@dv@hh@@UEAAPEAXXZ:
-    mov rax, 01400efa70h
-    jmp rax
-
-PUBLIC ?RemoveCallback@DvElementBase@dv@hh@@UEAAPEAXXZ
-?RemoveCallback@DvElementBase@dv@hh@@UEAAPEAXXZ:
     mov rax, 01400efa70h
     jmp rax
 
@@ -16925,8 +16945,8 @@ PUBLIC ?AppUnkFunc0@DvElementFootIk@dv@app@@UEAAXXZ
     mov rax, 01400f2d00h
     jmp rax
 
-PUBLIC ?OnDataUpdated@DvElementFootIk@dv@app@@UEAAXXZ
-?OnDataUpdated@DvElementFootIk@dv@app@@UEAAXXZ:
+PUBLIC ?AppUnkFunc0@AppDvElementBase@dv@app@@UEAAXXZ
+?AppUnkFunc0@AppDvElementBase@dv@app@@UEAAXXZ:
     mov rax, 01400f2d00h
     jmp rax
 
@@ -16935,13 +16955,13 @@ PUBLIC ?OnDataUpdated@AppDvElementBase@dv@app@@UEAAXXZ
     mov rax, 01400f2d00h
     jmp rax
 
-PUBLIC ?OnDataUpdated@DvElementOverrideAsm@dv@app@@UEAAXXZ
-?OnDataUpdated@DvElementOverrideAsm@dv@app@@UEAAXXZ:
+PUBLIC ?OnDataUpdated@DvElementFootIk@dv@app@@UEAAXXZ
+?OnDataUpdated@DvElementFootIk@dv@app@@UEAAXXZ:
     mov rax, 01400f2d00h
     jmp rax
 
-PUBLIC ?AppUnkFunc0@AppDvElementBase@dv@app@@UEAAXXZ
-?AppUnkFunc0@AppDvElementBase@dv@app@@UEAAXXZ:
+PUBLIC ?OnDataUpdated@DvElementOverrideAsm@dv@app@@UEAAXXZ
+?OnDataUpdated@DvElementOverrideAsm@dv@app@@UEAAXXZ:
     mov rax, 01400f2d00h
     jmp rax
 
@@ -17170,11 +17190,6 @@ PUBLIC ?Update@DvElementLetterBox@dv@app@@UEAAXHAEAVTransform@math@csl@@@Z
     mov rax, 01400f39f0h
     jmp rax
 
-PUBLIC ?RemoveCallback@DvElementBase@dv@hh@@UEAAXXZ
-?RemoveCallback@DvElementBase@dv@hh@@UEAAXXZ:
-    mov rax, 01400f3a60h
-    jmp rax
-
 PUBLIC ?RemoveCallback@DvElementLetterBox@dv@app@@UEAAXXZ
 ?RemoveCallback@DvElementLetterBox@dv@app@@UEAAXXZ:
     mov rax, 01400f3a60h
@@ -17273,11 +17288,6 @@ PUBLIC ??_DDvElementLookAtIK@dv@app@@QEAAXXZ
 PUBLIC ?Create@DvElementLookAtIK@dv@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@DvElementLookAtIK@dv@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01400f4050h
-    jmp rax
-
-PUBLIC ?AppUnkFunc4@AppDvElementBase@dv@app@@UEAAXPEAX@Z
-?AppUnkFunc4@AppDvElementBase@dv@app@@UEAAXPEAX@Z:
-    mov rax, 01400f40b0h
     jmp rax
 
 PUBLIC ?AppUnkFunc4@DvElementLookAtIK@dv@app@@UEAAXPEAX@Z
@@ -18175,6 +18185,21 @@ PUBLIC ?UnkUpdate@DvElementVariablePointLight@dv@app@@UEAAXHAEAVTransform@math@c
     mov rax, 01400fafa0h
     jmp rax
 
+PUBLIC ?AllocBottom@HeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?AllocBottom@HeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 01400fafa0h
+    jmp rax
+
+PUBLIC ?AllocBottom@TlsfHeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?AllocBottom@TlsfHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 01400fafa0h
+    jmp rax
+
+PUBLIC ?UnkFunc25@HeapBase@fnd@csl@@UEAAXXZ
+?UnkFunc25@HeapBase@fnd@csl@@UEAAXXZ:
+    mov rax, 01400fafa0h
+    jmp rax
+
 PUBLIC ?Create@VariablePointLightObject@DvElementVariablePointLight@dv@app@@CAPEAV1234@PEAVIAllocator@fnd@csl@@@Z
 ?Create@VariablePointLightObject@DvElementVariablePointLight@dv@app@@CAPEAV1234@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01400fafb0h
@@ -18550,11 +18575,6 @@ PUBLIC ??_DEffectLookAt@player@app@@QEAAXXZ
     mov rax, 0140101f70h
     jmp rax
 
-PUBLIC ?SetLookAtTarget@CameraInfo@EventSetupData@evt@app@@QEAAXAEAVVector3@math@csl@@@Z
-?SetLookAtTarget@CameraInfo@EventSetupData@evt@app@@QEAAXAEAVVector3@math@csl@@@Z:
-    mov rax, 01401030d0h
-    jmp rax
-
 PUBLIC ?SetTransform@EventSetupData@evt@app@@QEAAXPEAVVector4@math@csl@@@Z
 ?SetTransform@EventSetupData@evt@app@@QEAAXPEAVVector4@math@csl@@@Z:
     mov rax, 0140103140h
@@ -18598,11 +18618,6 @@ PUBLIC ?GetRuntimeTypeInfo@EventPlayer@evt@app@@UEBAPEAXXZ
 PUBLIC ?DSCL_UnkFunc3@EventPlayer@evt@app@@UEAA_NXZ
 ?DSCL_UnkFunc3@EventPlayer@evt@app@@UEAA_NXZ:
     mov rax, 0140104bb0h
-    jmp rax
-
-PUBLIC ?Free@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEAX@Z
-?Free@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEAX@Z:
-    mov rax, 0140104ea0h
     jmp rax
 
 PUBLIC ?EventPlayerProcessMessage@MyDvSceneControlListener@EventPlayer@evt@app@@UEAAPEAXXZ
@@ -18707,6 +18722,11 @@ PUBLIC ??_DOptionAudioAc@save@app@@QEAAXXZ
 
 PUBLIC ?GetSetupData@EventScene@evt@app@@QEBAAEAUEventSetupData@23@XZ
 ?GetSetupData@EventScene@evt@app@@QEBAAEAUEventSetupData@23@XZ:
+    mov rax, 014010b300h
+    jmp rax
+
+PUBLIC ?getLocalScaling@btCompoundShape@@UEBAAEBVbtVector3@@XZ
+?getLocalScaling@btCompoundShape@@UEBAAEBVbtVector3@@XZ:
     mov rax, 014010b300h
     jmp rax
 
@@ -19015,9 +19035,44 @@ PUBLIC ??_DThreadSafeTlsfHeapAllocator@fnd@hh@@QEAAXXZ
     mov rax, 014011b4e0h
     jmp rax
 
+PUBLIC ?GetBufferEnd@TlsfHeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferEnd@TlsfHeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b540h
+    jmp rax
+
+PUBLIC ?GetBufferEnd@FreeListLikeHeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferEnd@FreeListLikeHeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b540h
+    jmp rax
+
+PUBLIC ?GetBufferEnd@FreeListHeapCommonBase@fnd@csl@@UEBA_KXZ
+?GetBufferEnd@FreeListHeapCommonBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b540h
+    jmp rax
+
+PUBLIC ?GetBufferTop@TlsfHeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferTop@TlsfHeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b550h
+    jmp rax
+
+PUBLIC ?GetBufferTop@FreeListLikeHeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferTop@FreeListLikeHeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b550h
+    jmp rax
+
+PUBLIC ?GetBufferTop@FreeListHeapCommonBase@fnd@csl@@UEBA_KXZ
+?GetBufferTop@FreeListHeapCommonBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 014011b550h
+    jmp rax
+
 PUBLIC ?GetTotalAllocateCount@TlsfHeapBase@fnd@csl@@UEBAIXZ
 ?GetTotalAllocateCount@TlsfHeapBase@fnd@csl@@UEBAIXZ:
     mov rax, 014011b560h
+    jmp rax
+
+PUBLIC ?GetBlockCount@TlsfHeapBase@fnd@csl@@UEBAHXZ
+?GetBlockCount@TlsfHeapBase@fnd@csl@@UEBAHXZ:
+    mov rax, 014011b5a0h
     jmp rax
 
 PUBLIC ?GetHeapTypeName@TlsfHeapBase@fnd@csl@@UEBAPEBDXZ
@@ -19035,13 +19090,13 @@ PUBLIC ?GetRuntimeTypeInfo@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEBAPEAX
     mov rax, 014011b600h
     jmp rax
 
-PUBLIC ?GetBlockCount@TlsfHeapBase@fnd@csl@@UEBAHXZ
-?GetBlockCount@TlsfHeapBase@fnd@csl@@UEBAHXZ:
+PUBLIC ?UnkFunc20@TlsfHeapBase@fnd@csl@@UEAA_JXZ
+?UnkFunc20@TlsfHeapBase@fnd@csl@@UEAA_JXZ:
     mov rax, 014011b860h
     jmp rax
 
-PUBLIC ?UnkFunc20@TlsfHeapBase@fnd@csl@@UEAA_JXZ
-?UnkFunc20@TlsfHeapBase@fnd@csl@@UEAA_JXZ:
+PUBLIC ?Lock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ
+?Lock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ:
     mov rax, 014011b860h
     jmp rax
 
@@ -19057,6 +19112,11 @@ PUBLIC ?NeedleFreeDefaultMemory@needle@hh@@YAXPEAX@Z
 
 PUBLIC ?UnkFunc21@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAA_NXZ
 ?UnkFunc21@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAA_NXZ:
+    mov rax, 014011b8e0h
+    jmp rax
+
+PUBLIC ?Unlock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ
+?Unlock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ:
     mov rax, 014011b8e0h
     jmp rax
 
@@ -19133,11 +19193,6 @@ PUBLIC ??_DComboBoxResourceVibration@?A0x0bcb3f54@fnd@app@@QEAAXXZ
 PUBLIC ??_DComboBoxResourceObjectEffect@?A0x0bcb3f54@fnd@app@@QEAAXXZ
 ??_DComboBoxResourceObjectEffect@?A0x0bcb3f54@fnd@app@@QEAAXXZ:
     mov rax, 014011c6f0h
-    jmp rax
-
-PUBLIC ??0ObjectWorldChunk@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAVGameManager@12@@Z
-??0ObjectWorldChunk@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAVGameManager@12@@Z:
-    mov rax, 014011c8d0h
     jmp rax
 
 PUBLIC ??0ComboBoxResourcePath@?A0x0bcb3f54@fnd@app@@QEAA@PEAVIAllocator@2csl@@@Z
@@ -19825,13 +19880,13 @@ PUBLIC ?GetRuntimeTypeInfo@GOCGrind@game@app@@UEBAPEAXXZ
     mov rax, 0140145320h
     jmp rax
 
-PUBLIC ?HFrameUpdatedCallback@GOCGrind@game@app@@UEAAXPEBVHFrame@fnd@hh@@_N@Z
-?HFrameUpdatedCallback@GOCGrind@game@app@@UEAAXPEBVHFrame@fnd@hh@@_N@Z:
+PUBLIC ?HFrameUpdatedCallback@HFrameListener@fnd@hh@@UEAAXPEBVHFrame@23@_N@Z
+?HFrameUpdatedCallback@HFrameListener@fnd@hh@@UEAAXPEBVHFrame@23@_N@Z:
     mov rax, 0140145330h
     jmp rax
 
-PUBLIC ?HFrameUpdatedCallback@HFrameListener@fnd@hh@@UEAAXPEBVHFrame@23@_N@Z
-?HFrameUpdatedCallback@HFrameListener@fnd@hh@@UEAAXPEBVHFrame@23@_N@Z:
+PUBLIC ?HFrameUpdatedCallback@GOCGrind@game@app@@UEAAXPEBVHFrame@fnd@hh@@_N@Z
+?HFrameUpdatedCallback@GOCGrind@game@app@@UEAAXPEBVHFrame@fnd@hh@@_N@Z:
     mov rax, 0140145330h
     jmp rax
 
@@ -42120,6 +42175,11 @@ PUBLIC ??0Unk4@GOCPlayerKinematicParams@player@app@@QEAA@XZ
     mov rax, 0140619790h
     jmp rax
 
+PUBLIC ?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ
+?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ:
+    mov rax, 014061adb0h
+    jmp rax
+
 PUBLIC ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140620850h
@@ -42180,8 +42240,8 @@ PUBLIC ?GetTransform@GOCPlayerKinematicParams@player@app@@QEBAAEBVTransform@math
     mov rax, 014062caf0h
     jmp rax
 
-PUBLIC ?SetPosition@GOCPlayerKinematicParams@player@app@@QEAAXAEBVVector4@math@csl@@@Z
-?SetPosition@GOCPlayerKinematicParams@player@app@@QEAAXAEBVVector4@math@csl@@@Z:
+PUBLIC ?SetPosition@GOCPlayerKinematicParams@player@app@@QEAAXAEBVVector3@math@csl@@@Z
+?SetPosition@GOCPlayerKinematicParams@player@app@@QEAAXAEBVVector3@math@csl@@@Z:
     mov rax, 014062cf50h
     jmp rax
 
@@ -42488,6 +42548,36 @@ PUBLIC ??_DPlayerReplayService@player@app@@QEAAXXZ
 PUBLIC ?PreStepCallback@PlayerReplayService@player@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z
 ?PreStepCallback@PlayerReplayService@player@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z:
     mov rax, 014063a670h
+    jmp rax
+
+PUBLIC ?UnkFunc17@HeapBase@fnd@csl@@UEAAXXZ
+?UnkFunc17@HeapBase@fnd@csl@@UEAAXXZ:
+    mov rax, 014063ab20h
+    jmp rax
+
+PUBLIC ?GetBlockCount@FreeListHeapCommonBase@fnd@csl@@UEBAHXZ
+?GetBlockCount@FreeListHeapCommonBase@fnd@csl@@UEBAHXZ:
+    mov rax, 014063ab20h
+    jmp rax
+
+PUBLIC ?GetHeapTypeName@OptimizedFreeListHeapBase@fnd@csl@@UEBAPEBDXZ
+?GetHeapTypeName@OptimizedFreeListHeapBase@fnd@csl@@UEBAPEBDXZ:
+    mov rax, 014063ab30h
+    jmp rax
+
+PUBLIC ?ForEachAllocatedBlock@FreeListLikeHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
+?ForEachAllocatedBlock@FreeListLikeHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
+    mov rax, 014063ab40h
+    jmp rax
+
+PUBLIC ?ForEachAllocatedBlock@HeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
+?ForEachAllocatedBlock@HeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
+    mov rax, 014063ab40h
+    jmp rax
+
+PUBLIC ?UnkFunc18@HeapBase@fnd@csl@@UEAA_JXZ
+?UnkFunc18@HeapBase@fnd@csl@@UEAA_JXZ:
+    mov rax, 014063ab40h
     jmp rax
 
 PUBLIC ?GetRuntimeTypeInfo@PlayerReplayService@player@app@@UEBAPEAXXZ
@@ -52215,6 +52305,11 @@ PUBLIC ?UnkFunc31@SoundPlayer@snd@hh@@UEBAHAEBVSoundHandle@23@@Z
     mov rax, 01408158a0h
     jmp rax
 
+PUBLIC ?GetBlockCount@HeapBase@fnd@csl@@UEBAHXZ
+?GetBlockCount@HeapBase@fnd@csl@@UEBAHXZ:
+    mov rax, 01408158a0h
+    jmp rax
+
 PUBLIC ?GetCellProbably@Cast@SurfRide@@UEBAPEAXXZ
 ?GetCellProbably@Cast@SurfRide@@UEBAPEAXXZ:
     mov rax, 0140815d50h
@@ -52237,26 +52332,6 @@ PUBLIC ?UnkFunc33@NVMeFileSystem@fnd@hh@@UEAAIXZ
 
 PUBLIC ?OpenFileForWritingByPath@NVMeFileSystem@fnd@hh@@UEAAPEAVStreamWriter@23@PEBDPEAVIAllocator@2csl@@@Z
 ?OpenFileForWritingByPath@NVMeFileSystem@fnd@hh@@UEAAPEAVStreamWriter@23@PEBDPEAVIAllocator@2csl@@@Z:
-    mov rax, 0140815d50h
-    jmp rax
-
-PUBLIC ?UnkFunc12@GOCPhysicalAnimation@pba@hh@@UEAAXXZ
-?UnkFunc12@GOCPhysicalAnimation@pba@hh@@UEAAXXZ:
-    mov rax, 0140815d50h
-    jmp rax
-
-PUBLIC ?UnkFunc14@GOCPhysicalAnimation@pba@hh@@UEAAHXZ
-?UnkFunc14@GOCPhysicalAnimation@pba@hh@@UEAAHXZ:
-    mov rax, 0140815d50h
-    jmp rax
-
-PUBLIC ?UnkFunc15@GOCPhysicalAnimation@pba@hh@@UEAAXXZ
-?UnkFunc15@GOCPhysicalAnimation@pba@hh@@UEAAXXZ:
-    mov rax, 0140815d50h
-    jmp rax
-
-PUBLIC ?GetNumManifolds@GOCPhysicalAnimation@pba@hh@@UEAAHXZ
-?GetNumManifolds@GOCPhysicalAnimation@pba@hh@@UEAAHXZ:
     mov rax, 0140815d50h
     jmp rax
 
@@ -52295,6 +52370,26 @@ PUBLIC ?UnkFunc57@SoundPlayer@snd@hh@@UEBAIXZ
     mov rax, 0140815d50h
     jmp rax
 
+PUBLIC ?UnkFunc12@GOCPhysicalAnimation@pba@hh@@UEAAXXZ
+?UnkFunc12@GOCPhysicalAnimation@pba@hh@@UEAAXXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
+PUBLIC ?UnkFunc14@GOCPhysicalAnimation@pba@hh@@UEAAHXZ
+?UnkFunc14@GOCPhysicalAnimation@pba@hh@@UEAAHXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
+PUBLIC ?UnkFunc15@GOCPhysicalAnimation@pba@hh@@UEAAXXZ
+?UnkFunc15@GOCPhysicalAnimation@pba@hh@@UEAAXXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
+PUBLIC ?GetNumManifolds@GOCPhysicalAnimation@pba@hh@@UEAAHXZ
+?GetNumManifolds@GOCPhysicalAnimation@pba@hh@@UEAAHXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
 PUBLIC ?getNumPreferredPenetrationDirections@btConvexInternalShape@@UEBAHXZ
 ?getNumPreferredPenetrationDirections@btConvexInternalShape@@UEBAHXZ:
     mov rax, 0140815d50h
@@ -52327,6 +52422,16 @@ PUBLIC ?GetIterationCount@GOCPhysicalAnimation@pba@hh@@UEBAHXZ
 
 PUBLIC ?GetManifoldCount@GOCPhysicalAnimation@pba@hh@@UEBAHXZ
 ?GetManifoldCount@GOCPhysicalAnimation@pba@hh@@UEBAHXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
+PUBLIC ?UnkFunc64@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc64@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140815d50h
+    jmp rax
+
+PUBLIC ?UnkFunc63@ManagerImpl@Cyan@@UEBAHXZ
+?UnkFunc63@ManagerImpl@Cyan@@UEBAHXZ:
     mov rax, 0140815d50h
     jmp rax
 
@@ -52465,6 +52570,11 @@ PUBLIC ?UnkFunc65@SoundPlayer@snd@hh@@UEBAMXZ
     mov rax, 0140830da0h
     jmp rax
 
+PUBLIC ?GetName@EffectImpl@Cyan@@UEBAPEBDXZ
+?GetName@EffectImpl@Cyan@@UEBAPEBDXZ:
+    mov rax, 01408311a0h
+    jmp rax
+
 PUBLIC ?GetDeviceId@Vibration@hid@hh@@UEBAIXZ
 ?GetDeviceId@Vibration@hid@hh@@UEBAIXZ:
     mov rax, 0140831500h
@@ -52525,13 +52635,18 @@ PUBLIC ?GetGUID@DvNodeBase@dv@hh@@QEAAPEADXZ
     mov rax, 0140839040h
     jmp rax
 
+PUBLIC ?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ
+?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ:
+    mov rax, 0140839040h
+    jmp rax
+
 PUBLIC ?GetGUID@DvNodeBase@dv@hh@@QEBAPEADXZ
 ?GetGUID@DvNodeBase@dv@hh@@QEBAPEADXZ:
     mov rax, 0140839040h
     jmp rax
 
-PUBLIC ?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ
-?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ:
+PUBLIC ?UnkFunc7@ManagerImpl@Cyan@@UEBAPEAXXZ
+?UnkFunc7@ManagerImpl@Cyan@@UEBAPEAXXZ:
     mov rax, 0140839040h
     jmp rax
 
@@ -52598,6 +52713,66 @@ PUBLIC ?GetClass@GOCCamera@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ
 PUBLIC ?GetClass@GOCMovement@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ
 ?GetClass@GOCMovement@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ:
     mov rax, 014083e5b0h
+    jmp rax
+
+PUBLIC ?GetName@CyanAllocator@Impl@EffectManager@eff@hh@@UEBAPEBDXZ
+?GetName@CyanAllocator@Impl@EffectManager@eff@hh@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?GetName@?$ArrayAllocator@$0BA@@System@Cyan@@UEBAPEBDXZ
+?GetName@?$ArrayAllocator@$0BA@@System@Cyan@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?GetName@?$ArrayAllocator@$0BEA@@System@Cyan@@UEBAPEBDXZ
+?GetName@?$ArrayAllocator@$0BEA@@System@Cyan@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?GetName@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEBAPEBDXZ
+?GetName@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?GetName@?$ArrayAllocator@$0HGA@@System@Cyan@@UEBAPEBDXZ
+?GetName@?$ArrayAllocator@$0HGA@@System@Cyan@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?GetName@?$ArrayAllocator@$0EKA@@System@Cyan@@UEBAPEBDXZ
+?GetName@?$ArrayAllocator@$0EKA@@System@Cyan@@UEBAPEBDXZ:
+    mov rax, 014083e900h
+    jmp rax
+
+PUBLIC ?SetName@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEBD@Z
+?SetName@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
+    jmp rax
+
+PUBLIC ?SetName@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEBD@Z
+?SetName@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
+    jmp rax
+
+PUBLIC ?SetName@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEBD@Z
+?SetName@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
+    jmp rax
+
+PUBLIC ?SetName@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEBD@Z
+?SetName@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
+    jmp rax
+
+PUBLIC ?SetName@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEBD@Z
+?SetName@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
+    jmp rax
+
+PUBLIC ?SetName@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEBD@Z
+?SetName@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEBD@Z:
+    mov rax, 014083e980h
     jmp rax
 
 PUBLIC ??_DGOCMotorConstantApp@game@app@@QEAAXXZ
@@ -52775,61 +52950,6 @@ PUBLIC ?UpdateInput@GOCCharacterInput@hid@app_cmn@@QEAAXAEBUSUpdateInfo@fnd@hh@@
     mov rax, 0140843870h
     jmp rax
 
-PUBLIC ?GetPlayTime@SoundHandle@snd@hh@@QEBAMXZ
-?GetPlayTime@SoundHandle@snd@hh@@QEBAMXZ:
-    mov rax, 01408440f0h
-    jmp rax
-
-PUBLIC ?OnAddedToGame@PathManager@path@hh@@UEAAXXZ
-?OnAddedToGame@PathManager@path@hh@@UEAAXXZ:
-    mov rax, 0140845950h
-    jmp rax
-
-PUBLIC ?OnAddedToGame@MovieManager@fmv@hh@@UEAAXXZ
-?OnAddedToGame@MovieManager@fmv@hh@@UEAAXXZ:
-    mov rax, 0140845950h
-    jmp rax
-
-PUBLIC ?OnAddedToGame@VibrationManager@game@hh@@UEAAXXZ
-?OnAddedToGame@VibrationManager@game@hh@@UEAAXXZ:
-    mov rax, 0140845950h
-    jmp rax
-
-PUBLIC ?OnAddedToGame@SoundManager@snd@hh@@UEAAXXZ
-?OnAddedToGame@SoundManager@snd@hh@@UEAAXXZ:
-    mov rax, 0140845950h
-    jmp rax
-
-PUBLIC ?OnAddedToGame@UIManager@ui@hh@@UEAAXXZ
-?OnAddedToGame@UIManager@ui@hh@@UEAAXXZ:
-    mov rax, 0140845950h
-    jmp rax
-
-PUBLIC ?OnRemovedFromGame@PathManager@path@hh@@UEAAXXZ
-?OnRemovedFromGame@PathManager@path@hh@@UEAAXXZ:
-    mov rax, 0140845a10h
-    jmp rax
-
-PUBLIC ?OnRemovedFromGame@MovieManager@fmv@hh@@UEAAXXZ
-?OnRemovedFromGame@MovieManager@fmv@hh@@UEAAXXZ:
-    mov rax, 0140845a10h
-    jmp rax
-
-PUBLIC ?OnRemovedFromGame@VibrationManager@game@hh@@UEAAXXZ
-?OnRemovedFromGame@VibrationManager@game@hh@@UEAAXXZ:
-    mov rax, 0140845a10h
-    jmp rax
-
-PUBLIC ?OnRemovedFromGame@SoundManager@snd@hh@@UEAAXXZ
-?OnRemovedFromGame@SoundManager@snd@hh@@UEAAXXZ:
-    mov rax, 0140845a10h
-    jmp rax
-
-PUBLIC ?OnRemovedFromGame@UIManager@ui@hh@@UEAAXXZ
-?OnRemovedFromGame@UIManager@ui@hh@@UEAAXXZ:
-    mov rax, 0140845a10h
-    jmp rax
-
 PUBLIC ?AddListener@UIManager@ui@hh@@QEAAXPEAVUIManagerListener@23@@Z
 ?AddListener@UIManager@ui@hh@@QEAAXPEAVUIManagerListener@23@@Z:
     mov rax, 01408464d0h
@@ -52910,6 +53030,11 @@ PUBLIC ?Reload@ResEffect@eff@hh@@UEAAXPEAX_K@Z
     mov rax, 014084bfd0h
     jmp rax
 
+PUBLIC ?UnkFunc6@DvElementBase@dv@hh@@UEAAXXZ
+?UnkFunc6@DvElementBase@dv@hh@@UEAAXXZ:
+    mov rax, 014084bfd0h
+    jmp rax
+
 PUBLIC ?UnkFunc6@DvElementPointLight@dv@hh@@UEAAXXZ
 ?UnkFunc6@DvElementPointLight@dv@hh@@UEAAXXZ:
     mov rax, 014084bfd0h
@@ -52917,6 +53042,11 @@ PUBLIC ?UnkFunc6@DvElementPointLight@dv@hh@@UEAAXXZ
 
 PUBLIC ?UnkFunc6@DvElementSpotlight@dv@hh@@UEAAXXZ
 ?UnkFunc6@DvElementSpotlight@dv@hh@@UEAAXXZ:
+    mov rax, 014084bfd0h
+    jmp rax
+
+PUBLIC ?UnkFunc6@DvElementBase@dv@hh@@UEAAXHVTransform@math@csl@@@Z
+?UnkFunc6@DvElementBase@dv@hh@@UEAAXHVTransform@math@csl@@@Z:
     mov rax, 014084bfd0h
     jmp rax
 
@@ -52942,16 +53072,6 @@ PUBLIC ?UnkUpdate@DvElementPointLight@dv@hh@@UEAAXHAEAVTransform@math@csl@@@Z
 
 PUBLIC ?UnkUpdate@DvElementSpotlight@dv@hh@@UEAAXHAEAVTransform@math@csl@@@Z
 ?UnkUpdate@DvElementSpotlight@dv@hh@@UEAAXHAEAVTransform@math@csl@@@Z:
-    mov rax, 014084bfd0h
-    jmp rax
-
-PUBLIC ?UnkFunc6@DvElementBase@dv@hh@@UEAAXXZ
-?UnkFunc6@DvElementBase@dv@hh@@UEAAXXZ:
-    mov rax, 014084bfd0h
-    jmp rax
-
-PUBLIC ?UnkFunc6@DvElementBase@dv@hh@@UEAAXHVTransform@math@csl@@@Z
-?UnkFunc6@DvElementBase@dv@hh@@UEAAXHVTransform@math@csl@@@Z:
     mov rax, 014084bfd0h
     jmp rax
 
@@ -53010,23 +53130,23 @@ PUBLIC ?CopyLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLaye
     mov rax, 0140857ea0h
     jmp rax
 
-PUBLIC ?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z
-?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z:
-    mov rax, 0140858000h
-    jmp rax
-
 PUBLIC ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z
 ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z:
     mov rax, 0140858000h
     jmp rax
 
-PUBLIC ?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z
-?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z:
-    mov rax, 0140858150h
+PUBLIC ?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z
+?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z:
+    mov rax, 0140858000h
     jmp rax
 
 PUBLIC ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z
 ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z:
+    mov rax, 0140858150h
+    jmp rax
+
+PUBLIC ?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z
+?GetLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z:
     mov rax, 0140858150h
     jmp rax
 
@@ -53095,13 +53215,13 @@ PUBLIC ?GetCast@LayerController@ui@hh@@QEBAPEAVCast@SurfRide@@PEBD@Z
     mov rax, 014085a220h
     jmp rax
 
-PUBLIC ?GetLayer@LayerController@ui@hh@@QEAAPEAVLayer@SurfRide@@XZ
-?GetLayer@LayerController@ui@hh@@QEAAPEAVLayer@SurfRide@@XZ:
+PUBLIC ?GetLayer@LayerController@ui@hh@@QEBAPEAVLayer@SurfRide@@XZ
+?GetLayer@LayerController@ui@hh@@QEBAPEAVLayer@SurfRide@@XZ:
     mov rax, 014085a3f0h
     jmp rax
 
-PUBLIC ?GetLayer@LayerController@ui@hh@@QEBAPEAVLayer@SurfRide@@XZ
-?GetLayer@LayerController@ui@hh@@QEBAPEAVLayer@SurfRide@@XZ:
+PUBLIC ?GetLayer@LayerController@ui@hh@@QEAAPEAVLayer@SurfRide@@XZ
+?GetLayer@LayerController@ui@hh@@QEAAPEAVLayer@SurfRide@@XZ:
     mov rax, 014085a3f0h
     jmp rax
 
@@ -53135,13 +53255,13 @@ PUBLIC ?SetParameterNormalized@LayerController@ui@hh@@QEAAXPEBDM@Z
     mov rax, 014085b180h
     jmp rax
 
-PUBLIC ?SetVisibility@LayerController@ui@hh@@QEAAX_N@Z
-?SetVisibility@LayerController@ui@hh@@QEAAX_N@Z:
+PUBLIC ?SetVisible@LayerController@ui@hh@@QEAAX_N@Z
+?SetVisible@LayerController@ui@hh@@QEAAX_N@Z:
     mov rax, 014085b5d0h
     jmp rax
 
-PUBLIC ?SetVisible@LayerController@ui@hh@@QEAAX_N@Z
-?SetVisible@LayerController@ui@hh@@QEAAX_N@Z:
+PUBLIC ?SetVisibility@LayerController@ui@hh@@QEAAX_N@Z
+?SetVisibility@LayerController@ui@hh@@QEAAX_N@Z:
     mov rax, 014085b5d0h
     jmp rax
 
@@ -53245,11 +53365,6 @@ PUBLIC ?LoadTextParameters@TextObjectUpdater@ui@hh@@QEAA_NAEAVVariableString@str
     mov rax, 014086dfd0h
     jmp rax
 
-PUBLIC ?FindGroup@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElementGroup@23@PEBD@Z
-?FindGroup@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElementGroup@23@PEBD@Z:
-    mov rax, 014086f0e0h
-    jmp rax
-
 PUBLIC ?FindChildContainer@UIElementGroupContainer@ui@hh@@QEAAPEAV123@PEBD@Z
 ?FindChildContainer@UIElementGroupContainer@ui@hh@@QEAAPEAV123@PEBD@Z:
     mov rax, 014086f0e0h
@@ -53258,6 +53373,11 @@ PUBLIC ?FindChildContainer@UIElementGroupContainer@ui@hh@@QEAAPEAV123@PEBD@Z
 PUBLIC ?FindElement@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElement@23@PEBD@Z
 ?FindElement@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElement@23@PEBD@Z:
     mov rax, 014086f1a0h
+    jmp rax
+
+PUBLIC ?FindGroup@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElementGroup@23@PEBD@Z
+?FindGroup@UIElementGroupContainer@ui@hh@@QEAAPEAVUIElementGroup@23@PEBD@Z:
+    mov rax, 014086f240h
     jmp rax
 
 PUBLIC ??_GGOCUIEffect@gocs@heur@@QEAAXXZ
@@ -53552,7 +53672,12 @@ PUBLIC ?GetCueName@SoundHandle@snd@hh@@QEBAPEBDXZ
 
 PUBLIC ?GetDistance@SoundHandle@snd@hh@@QEAAMAEBVSoundListenerHandle@23@@Z
 ?GetDistance@SoundHandle@snd@hh@@QEAAMAEBVSoundListenerHandle@23@@Z:
-    mov rax, 0140896f40h
+    mov rax, 0140896d30h
+    jmp rax
+
+PUBLIC ?GetPlayTime@SoundHandle@snd@hh@@QEBAMXZ
+?GetPlayTime@SoundHandle@snd@hh@@QEBAMXZ:
+    mov rax, 0140896ef0h
     jmp rax
 
 PUBLIC ?GetPosition@SoundHandle@snd@hh@@QEBA?AVVector3@math@csl@@XZ
@@ -54160,11 +54285,6 @@ PUBLIC ?UnkFunc64@SoundPlayerCri@snd@hh@@UEAAXXZ
     mov rax, 01408a3780h
     jmp rax
 
-PUBLIC ?SetListenerIdMap@SoundPlayerCri@snd@hh@@UEAAXAEBUListenerIdMapArgs@SoundPlayer@23@@Z
-?SetListenerIdMap@SoundPlayerCri@snd@hh@@UEAAXAEBUListenerIdMapArgs@SoundPlayer@23@@Z:
-    mov rax, 01408a3800h
-    jmp rax
-
 PUBLIC ?UnkFunc61@SoundPlayerCri@snd@hh@@UEAAXXZ
 ?UnkFunc61@SoundPlayerCri@snd@hh@@UEAAXXZ:
     mov rax, 01408a3840h
@@ -54420,6 +54540,11 @@ PUBLIC ?OnLifeCycleChange@PhysicsPickedObjectViewer@physics@hh@@UEAAH_N@Z
     mov rax, 01408d5c10h
     jmp rax
 
+PUBLIC ??0btSphereShape@@QEAA@M@Z
+??0btSphereShape@@QEAA@M@Z:
+    mov rax, 01408d6b60h
+    jmp rax
+
 PUBLIC ??_DbtConvexInternalShape@@QEAAXXZ
 ??_DbtConvexInternalShape@@QEAAXXZ:
     mov rax, 01408d70a0h
@@ -54428,6 +54553,131 @@ PUBLIC ??_DbtConvexInternalShape@@QEAAXXZ
 PUBLIC ??_DbtSphereShape@@QEAAXXZ
 ??_DbtSphereShape@@QEAAXXZ:
     mov rax, 01408d70a0h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc10@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc10@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 01408d76f0h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc2@ResPhysicsMeshBullet@physics@hh@@UEAA_NHH_J@Z
+?PM_UnkFunc2@ResPhysicsMeshBullet@physics@hh@@UEAA_NHH_J@Z:
+    mov rax, 01408d7990h
+    jmp rax
+
+PUBLIC ?CreateId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIIAEAI@Z
+?CreateId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIIAEAI@Z:
+    mov rax, 01408d7990h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc1@ResPhysicsMeshBullet@physics@hh@@UEAA_NH_J0@Z
+?PM_UnkFunc1@ResPhysicsMeshBullet@physics@hh@@UEAA_NH_J0@Z:
+    mov rax, 01408d79f0h
+    jmp rax
+
+PUBLIC ?HasFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBA_NHAEAHAEAI@Z
+?HasFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBA_NHAEAHAEAI@Z:
+    mov rax, 01408d79f0h
+    jmp rax
+
+PUBLIC ?HasFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z
+?HasFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z:
+    mov rax, 01408d79f0h
+    jmp rax
+
+PUBLIC ?ResolveId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z
+?ResolveId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z:
+    mov rax, 01408d79f0h
+    jmp rax
+
+PUBLIC ?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NHAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z
+?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NHAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z:
+    mov rax, 01408d7d50h
+    jmp rax
+
+PUBLIC ?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z
+?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z:
+    mov rax, 01408d7d50h
+    jmp rax
+
+PUBLIC ?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z
+?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z:
+    mov rax, 01408d7d50h
+    jmp rax
+
+PUBLIC ?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEAA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z
+?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEAA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z:
+    mov rax, 01408d8080h
+    jmp rax
+
+PUBLIC ?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEBA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z
+?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEBA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z:
+    mov rax, 01408d8080h
+    jmp rax
+
+PUBLIC ?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHI@Z
+?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHI@Z:
+    mov rax, 01408d9460h
+    jmp rax
+
+PUBLIC ?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHH@Z
+?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHH@Z:
+    mov rax, 01408d9460h
+    jmp rax
+
+PUBLIC ?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z
+?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z:
+    mov rax, 01408d9460h
+    jmp rax
+
+PUBLIC ?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z
+?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z:
+    mov rax, 01408d9460h
+    jmp rax
+
+PUBLIC ?GetTypeInfo@ResPhysicsMeshBullet@physics@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ
+?GetTypeInfo@ResPhysicsMeshBullet@physics@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ:
+    mov rax, 01408d98b0h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z:
+    mov rax, 01408d98c0h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z:
+    mov rax, 01408d98c0h
+    jmp rax
+
+PUBLIC ?GetFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z
+?GetFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBAHHI@Z:
+    mov rax, 01408d98c0h
+    jmp rax
+
+PUBLIC ?GetFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z
+?GetFaceMaterial@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z:
+    mov rax, 01408d98c0h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NXZ
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NXZ:
+    mov rax, 01408da630h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NH@Z
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NH@Z:
+    mov rax, 01408da670h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NI@Z
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NI@Z:
+    mov rax, 01408da670h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc12@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc12@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 01408da900h
     jmp rax
 
 PUBLIC ?calculateSerializeBufferSize@btConvexInternalShape@@UEBAHXZ
@@ -54495,9 +54745,29 @@ PUBLIC ??_GResHeightField@resources@heur@@QEAAXXZ
     mov rax, 01408dc8c0h
     jmp rax
 
+PUBLIC ??_DResHeightField@physics@hh@@QEAAXXZ
+??_DResHeightField@physics@hh@@QEAAXXZ:
+    mov rax, 01408dc8c0h
+    jmp rax
+
 PUBLIC ?GetTypeInfo@ResHeightField@resources@heur@@SAPEBUResourceTypeInfo@fnd@hh@@XZ
 ?GetTypeInfo@ResHeightField@resources@heur@@SAPEBUResourceTypeInfo@fnd@hh@@XZ:
     mov rax, 01408dcc60h
+    jmp rax
+
+PUBLIC ?GetTypeInfo@ResHeightField@physics@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ
+?GetTypeInfo@ResHeightField@physics@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ:
+    mov rax, 01408dcc60h
+    jmp rax
+
+PUBLIC ?Load@ResHeightField@physics@hh@@UEAAXPEAX_K@Z
+?Load@ResHeightField@physics@hh@@UEAAXPEAX_K@Z:
+    mov rax, 01408dcd20h
+    jmp rax
+
+PUBLIC ?Unload@ResHeightField@physics@hh@@UEAAXXZ
+?Unload@ResHeightField@physics@hh@@UEAAXXZ:
+    mov rax, 01408ddda0h
     jmp rax
 
 PUBLIC ?Create@ResHeightField@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -54507,6 +54777,11 @@ PUBLIC ?Create@ResHeightField@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@
 
 PUBLIC ?Create@ResHeightField@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@ResHeightField@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01408dddf0h
+    jmp rax
+
+PUBLIC ?Create@ResHeightField@physics@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z
+?Create@ResHeightField@physics@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z:
     mov rax, 01408dddf0h
     jmp rax
 
@@ -54655,13 +54930,38 @@ PUBLIC ??_GGOCHeightFieldCollider@gocs@heur@@QEAAXXZ
     mov rax, 01408e0650h
     jmp rax
 
+PUBLIC ??_DGOCHeightFieldCollider@physics@hh@@QEAAXXZ
+??_DGOCHeightFieldCollider@physics@hh@@QEAAXXZ:
+    mov rax, 01408e0650h
+    jmp rax
+
 PUBLIC ?Create@GOCHeightFieldCollider@gocs@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCHeightFieldCollider@gocs@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01408e0860h
     jmp rax
 
+PUBLIC ?Create@GOCHeightFieldCollider@physics@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z
+?Create@GOCHeightFieldCollider@physics@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01408e0860h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCHeightFieldCollider@physics@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCHeightFieldCollider@physics@hh@@UEBAPEAXXZ:
+    mov rax, 01408e0920h
+    jmp rax
+
+PUBLIC ?GetShape@GOCHeightFieldCollider@physics@hh@@UEBAXAEAUColliShape@23@@Z
+?GetShape@GOCHeightFieldCollider@physics@hh@@UEBAXAEAUColliShape@23@@Z:
+    mov rax, 01408e0930h
+    jmp rax
+
 PUBLIC ?GetClass@GOCHeightFieldCollider@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ
 ?GetClass@GOCHeightFieldCollider@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ:
+    mov rax, 01408e0960h
+    jmp rax
+
+PUBLIC ?GetClass@GOCHeightFieldCollider@physics@hh@@SAPEBVGOComponentClass@game@3@XZ
+?GetClass@GOCHeightFieldCollider@physics@hh@@SAPEBVGOComponentClass@game@3@XZ:
     mov rax, 01408e0960h
     jmp rax
 
@@ -54770,9 +55070,29 @@ PUBLIC ??_DEventQueue@physics@hh@@QEAAXXZ
     mov rax, 01408e6320h
     jmp rax
 
-PUBLIC ?UnkFunc3@CyanRenderHandler@eff@hh@@UEAAXPEAXI@Z
-?UnkFunc3@CyanRenderHandler@eff@hh@@UEAAXPEAXI@Z:
-    mov rax, 01408e98d0h
+PUBLIC ??_DIAllocator@fnd@csl@@QEAAXXZ
+??_DIAllocator@fnd@csl@@QEAAXXZ:
+    mov rax, 01408e98f0h
+    jmp rax
+
+PUBLIC ??_DResolver@EffectManager@eff@hh@@QEAAXXZ
+??_DResolver@EffectManager@eff@hh@@QEAAXXZ:
+    mov rax, 01408ebb50h
+    jmp rax
+
+PUBLIC ?UnpackId@ResPhysicsMesh@physics@hh@@SAXIAEAHAEAI@Z
+?UnpackId@ResPhysicsMesh@physics@hh@@SAXIAEAHAEAI@Z:
+    mov rax, 01408f04e0h
+    jmp rax
+
+PUBLIC ?UnpackId@ResPhysicsMesh@physics@hh@@SAXIAEAI0@Z
+?UnpackId@ResPhysicsMesh@physics@hh@@SAXIAEAI0@Z:
+    mov rax, 01408f04e0h
+    jmp rax
+
+PUBLIC ?PackId@ResPhysicsMesh@physics@hh@@SAIII@Z
+?PackId@ResPhysicsMesh@physics@hh@@SAIII@Z:
+    mov rax, 01408f1010h
     jmp rax
 
 PUBLIC ??_GGOCCharacterRigidBody@gocs@heur@@QEAAXXZ
@@ -55078,6 +55398,111 @@ PUBLIC ?serialize@btCapsuleShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z
 PUBLIC ?setLocalScaling@btCapsuleShape@@UEAAXAEBVbtVector3@@@Z
 ?setLocalScaling@btCapsuleShape@@UEAAXAEBVbtVector3@@@Z:
     mov rax, 0140911560h
+    jmp rax
+
+PUBLIC ??0btCylinderShape@@QEAA@AEBVbtVector3@@@Z
+??0btCylinderShape@@QEAA@AEBVbtVector3@@@Z:
+    mov rax, 01409115e0h
+    jmp rax
+
+PUBLIC ?localGetSupportingVertex@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z
+?localGetSupportingVertex@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z:
+    mov rax, 0140912ec0h
+    jmp rax
+
+PUBLIC ?localGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z
+?localGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z:
+    mov rax, 0140912fc0h
+    jmp rax
+
+PUBLIC ?project@btConvexHullShape@@UEBAXAEBVbtTransform@@AEBVbtVector3@@AEAM2AEAV3@3@Z
+?project@btConvexHullShape@@UEBAXAEBVbtTransform@@AEBVbtVector3@@AEAM2AEAV3@3@Z:
+    mov rax, 0140913450h
+    jmp rax
+
+PUBLIC ?getNumVertices@btConvexHullShape@@UEBAHXZ
+?getNumVertices@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140913860h
+    jmp rax
+
+PUBLIC ?getNumEdges@btConvexHullShape@@UEBAHXZ
+?getNumEdges@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140913870h
+    jmp rax
+
+PUBLIC ?getEdge@btConvexHullShape@@UEBAXHAEAVbtVector3@@0@Z
+?getEdge@btConvexHullShape@@UEBAXHAEAVbtVector3@@0@Z:
+    mov rax, 0140913880h
+    jmp rax
+
+PUBLIC ?getVertex@btConvexHullShape@@UEBAXHAEAVbtVector3@@@Z
+?getVertex@btConvexHullShape@@UEBAXHAEAVbtVector3@@@Z:
+    mov rax, 01409138f0h
+    jmp rax
+
+PUBLIC ?getNumPlanes@btConvexHullShape@@UEBAHXZ
+?getNumPlanes@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140913920h
+    jmp rax
+
+PUBLIC ?setLocalScaling@btConvexHullShape@@UEAAXAEBVbtVector3@@@Z
+?setLocalScaling@btConvexHullShape@@UEAAXAEBVbtVector3@@@Z:
+    mov rax, 0140913950h
+    jmp rax
+
+PUBLIC ?serialize@btConvexHullShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z
+?serialize@btConvexHullShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z:
+    mov rax, 0140913970h
+    jmp rax
+
+PUBLIC ?getName@btConvexHullShape@@UEBAPEBDXZ
+?getName@btConvexHullShape@@UEBAPEBDXZ:
+    mov rax, 0140913b50h
+    jmp rax
+
+PUBLIC ?removeChildShape@btCompoundShape@@UEAAXPEAVbtCollisionShape@@@Z
+?removeChildShape@btCompoundShape@@UEAAXPEAVbtCollisionShape@@@Z:
+    mov rax, 014091cff0h
+    jmp rax
+
+PUBLIC ?recalculateLocalAabb@btCompoundShape@@UEAAXXZ
+?recalculateLocalAabb@btCompoundShape@@UEAAXXZ:
+    mov rax, 014091d570h
+    jmp rax
+
+PUBLIC ?setLocalScaling@btCompoundShape@@UEAAXAEBVbtVector3@@@Z
+?setLocalScaling@btCompoundShape@@UEAAXAEBVbtVector3@@@Z:
+    mov rax, 014091d670h
+    jmp rax
+
+PUBLIC ?calculateLocalInertia@btCompoundShape@@UEBAXMAEAVbtVector3@@@Z
+?calculateLocalInertia@btCompoundShape@@UEBAXMAEAVbtVector3@@@Z:
+    mov rax, 014091d800h
+    jmp rax
+
+PUBLIC ?serialize@btCompoundShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z
+?serialize@btCompoundShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z:
+    mov rax, 014091ded0h
+    jmp rax
+
+PUBLIC ?calculateSerializeBufferSize@btCompoundShape@@UEBAHXZ
+?calculateSerializeBufferSize@btCompoundShape@@UEBAHXZ:
+    mov rax, 014091e180h
+    jmp rax
+
+PUBLIC ?getMargin@btCompoundShape@@UEBAMXZ
+?getMargin@btCompoundShape@@UEBAMXZ:
+    mov rax, 014091e540h
+    jmp rax
+
+PUBLIC ?getName@btCompoundShape@@UEBAPEBDXZ
+?getName@btCompoundShape@@UEBAPEBDXZ:
+    mov rax, 014091e550h
+    jmp rax
+
+PUBLIC ?setMargin@btCompoundShape@@UEAAXM@Z
+?setMargin@btCompoundShape@@UEAAXM@Z:
+    mov rax, 014091e560h
     jmp rax
 
 PUBLIC ??0btPolyhedralConvexShape@@QEAA@XZ
@@ -57315,6 +57740,11 @@ PUBLIC ??_DResPointcloud@gfx@hh@@QEAAXXZ
     mov rax, 01409eb9d0h
     jmp rax
 
+PUBLIC ?Load@ResPointcloud@gfx@hh@@UEAAXPEAX_K@Z
+?Load@ResPointcloud@gfx@hh@@UEAAXPEAX_K@Z:
+    mov rax, 01409eba80h
+    jmp rax
+
 PUBLIC ?Create@ResPointcloud@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@ResPointcloud@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01409ebaa0h
@@ -57445,6 +57875,16 @@ PUBLIC ?Create@ResClipmapOcean@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@
     mov rax, 01409ec8b0h
     jmp rax
 
+PUBLIC ??_DGOCVisual@gfx@hh@@QEAAXXZ
+??_DGOCVisual@gfx@hh@@QEAAXXZ:
+    mov rax, 01409ec960h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCVisual@gfx@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCVisual@gfx@hh@@UEBAPEAXXZ:
+    mov rax, 01409ec9c0h
+    jmp rax
+
 PUBLIC ?SetVisible@GOCVisual@gfx@hh@@QEAAX_N@Z
 ?SetVisible@GOCVisual@gfx@hh@@QEAAX_N@Z:
     mov rax, 01409ec9d0h
@@ -57465,6 +57905,16 @@ PUBLIC ??_GGOCVisualModel@gocs@heur@@QEAAXXZ
     mov rax, 01409ecce0h
     jmp rax
 
+PUBLIC ??_DGOCVisualModel@gfx@hh@@QEAAXXZ
+??_DGOCVisualModel@gfx@hh@@QEAAXXZ:
+    mov rax, 01409ecce0h
+    jmp rax
+
+PUBLIC ?LoadReflection@GOCVisualModel@gfx@hh@@UEAAXAEBULoadReflectionInfo@GOComponent@game@3@@Z
+?LoadReflection@GOCVisualModel@gfx@hh@@UEAAXAEBULoadReflectionInfo@GOComponent@game@3@@Z:
+    mov rax, 01409ecec0h
+    jmp rax
+
 PUBLIC ?SetPose@GOCVisualModel@gfx@hh@@QEAAXPEAVPose@anim@3@@Z
 ?SetPose@GOCVisualModel@gfx@hh@@QEAAXPEAVPose@anim@3@@Z:
     mov rax, 01409ed0c0h
@@ -57473,6 +57923,11 @@ PUBLIC ?SetPose@GOCVisualModel@gfx@hh@@QEAAXPEAVPose@anim@3@@Z
 PUBLIC ?GetNodeIndex@GOCVisualModel@gfx@hh@@QEBAHPEBD@Z
 ?GetNodeIndex@GOCVisualModel@gfx@hh@@QEBAHPEBD@Z:
     mov rax, 01409eed40h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCVisualModel@gfx@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCVisualModel@gfx@hh@@UEBAPEAXXZ:
+    mov rax, 01409ef590h
     jmp rax
 
 PUBLIC ?OnGOCEvent@GOCVisualModel@gfx@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
@@ -57505,9 +57960,19 @@ PUBLIC ?UpdateAsync@GOCVisualModel@gfx@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdat
     mov rax, 01409f0ce0h
     jmp rax
 
+PUBLIC ??_DGOCVisualTransformed@gfx@hh@@QEAAXXZ
+??_DGOCVisualTransformed@gfx@hh@@QEAAXXZ:
+    mov rax, 01409f0ef0h
+    jmp rax
+
 PUBLIC ?Update@GOCVisualTransformed@gfx@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@@Z
 ?Update@GOCVisualTransformed@gfx@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@@Z:
     mov rax, 01409f0f80h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCVisualTransformed@gfx@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCVisualTransformed@gfx@hh@@UEBAPEAXXZ:
+    mov rax, 01409f0fb0h
     jmp rax
 
 PUBLIC ?HFrameUpdatedCallback@GOCVisualTransformed@gfx@hh@@UEAAXPEBVHFrame@fnd@3@_N@Z
@@ -57623,6 +58088,11 @@ PUBLIC ?Create@GOCVisualDebugDraw@gfx@hh@@CAPEAVGOComponent@game@3@PEAVIAllocato
 PUBLIC ?GetRuntimeTypeInfo@GOCVisualDebugDraw@gfx@hh@@UEBAPEAXXZ
 ?GetRuntimeTypeInfo@GOCVisualDebugDraw@gfx@hh@@UEBAPEAXXZ:
     mov rax, 01409f4480h
+    jmp rax
+
+PUBLIC ?Setup@GOCVisualDebugDraw@gfx@hh@@QEAAXAEBUSetupInfo@123@@Z
+?Setup@GOCVisualDebugDraw@gfx@hh@@QEAAXAEBUSetupInfo@123@@Z:
+    mov rax, 01409f44a0h
     jmp rax
 
 PUBLIC ?GetClass@GOCVisualDebugDraw@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ
@@ -58530,6 +59000,11 @@ PUBLIC ?LoadLevel@LevelLoader@game@hh@@QEAAXPEBDAEBULoadInfo@Level@23@@Z
     mov rax, 0140a34530h
     jmp rax
 
+PUBLIC ??0ObjectWorldChunk@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAVGameManager@12@@Z
+??0ObjectWorldChunk@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAVGameManager@12@@Z:
+    mov rax, 0140a35540h
+    jmp rax
+
 PUBLIC ?AddWorldObjectStatus@ObjectWorldChunk@game@hh@@QEAAXPEAVObjectWorldChunkLayer@23@PEAUObjectData@23@_NH@Z
 ?AddWorldObjectStatus@ObjectWorldChunk@game@hh@@QEAAXPEAVObjectWorldChunkLayer@23@PEAUObjectData@23@_NH@Z:
     mov rax, 0140a36010h
@@ -58633,6 +59108,11 @@ PUBLIC ?FFL_UnkFunc1@LevelManager@game@hh@@UEAAXXZ
 PUBLIC ?GetLevelByName@LevelManager@game@hh@@QEBAPEAVLevel@23@PEBD@Z
 ?GetLevelByName@LevelManager@game@hh@@QEBAPEAVLevel@23@PEBD@Z:
     mov rax, 0140a38930h
+    jmp rax
+
+PUBLIC ?GetParam@EffectImpl@Cyan@@UEBAPEAUEffectParam@Resource@2@XZ
+?GetParam@EffectImpl@Cyan@@UEBAPEAUEffectParam@Resource@2@XZ:
+    mov rax, 0140a389a0h
     jmp rax
 
 PUBLIC ?GetRuntimeTypeInfo@LevelManager@game@hh@@EEBAPEAXXZ
@@ -58912,7 +59392,7 @@ PUBLIC ?GetResourceByIndex@StaticResourceContainer@fnd@hh@@UEBAPEAVManagedResour
 
 PUBLIC ?GetLevel@MasterLevel@game@hh@@QEBAPEAVLevel@23@PEBD@Z
 ?GetLevel@MasterLevel@game@hh@@QEBAPEAVLevel@23@PEBD@Z:
-    mov rax, 0140a498d0h
+    mov rax, 0140a49850h
     jmp rax
 
 PUBLIC ?LoadLevel@MasterLevel@game@hh@@QEAA_NPEBD@Z
@@ -59035,11 +59515,6 @@ PUBLIC ?UnkFunc1@WindowD3D11@fw@hh@@UEAA_KXZ
     mov rax, 0140a58470h
     jmp rax
 
-PUBLIC ?Is3D@Layer@SurfRide@@QEAA_NXZ
-?Is3D@Layer@SurfRide@@QEAA_NXZ:
-    mov rax, 0140a588e0h
-    jmp rax
-
 PUBLIC ?UnkFunc9@WindowD3D11@fw@hh@@UEAA_NXZ
 ?UnkFunc9@WindowD3D11@fw@hh@@UEAA_NXZ:
     mov rax, 0140a589b0h
@@ -59110,14 +59585,74 @@ PUBLIC ?FireOnKeyDown@EventStack@fw@hh@@QEAAXAEAUKeyEventArgs@23@AEAE@Z
     mov rax, 0140a5ff70h
     jmp rax
 
+PUBLIC ??_D?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@QEAAXXZ
+??_D?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@QEAAXXZ:
+    mov rax, 0140a60630h
+    jmp rax
+
+PUBLIC ?GetTotalAllocateCount@FreeListHeapCommonBase@fnd@csl@@UEBAIXZ
+?GetTotalAllocateCount@FreeListHeapCommonBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140a606b0h
+    jmp rax
+
+PUBLIC ?GetCurrentAllocateCount@FreeListHeapCommonBase@fnd@csl@@UEBAIXZ
+?GetCurrentAllocateCount@FreeListHeapCommonBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140a606c0h
+    jmp rax
+
+PUBLIC ?GetHeapTypeName@FreeListHeapBase@fnd@csl@@UEBAPEBDXZ
+?GetHeapTypeName@FreeListHeapBase@fnd@csl@@UEBAPEBDXZ:
+    mov rax, 0140a606d0h
+    jmp rax
+
 PUBLIC ?GetMemoryRouter@LocalHeap@heap@fw@hh@@QEAAPEAVMemoryRouter@fnd@4@XZ
 ?GetMemoryRouter@LocalHeap@heap@fw@hh@@QEAAPEAVMemoryRouter@fnd@4@XZ:
     mov rax, 0140a606e0h
     jmp rax
 
+PUBLIC ?GetRuntimeTypeInfo@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEBAPEAXXZ
+?GetRuntimeTypeInfo@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEBAPEAXXZ:
+    mov rax, 0140a606f0h
+    jmp rax
+
+PUBLIC ?Lock@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXXZ
+?Lock@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXXZ:
+    mov rax, 0140a60700h
+    jmp rax
+
 PUBLIC ?setup@LocalHeap@heap@fw@hh@@QEAAXPEBUSystemMemoryParam@234@PEBUMemoryParam@234@_K@Z
 ?setup@LocalHeap@heap@fw@hh@@QEAAXPEBUSystemMemoryParam@234@PEBUMemoryParam@234@_K@Z:
     mov rax, 0140a60710h
+    jmp rax
+
+PUBLIC ?Unlock@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXXZ
+?Unlock@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXXZ:
+    mov rax, 0140a60e00h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAPEAX_K@Z
+?Alloc@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAPEAX_K@Z:
+    mov rax, 0140a62960h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAPEAX_K@Z
+?Alloc@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAPEAX_K@Z:
+    mov rax, 0140a62960h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAPEAX_K@Z
+?Alloc@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAPEAX_K@Z:
+    mov rax, 0140a62960h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAPEAX_K@Z
+?Alloc@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAPEAX_K@Z:
+    mov rax, 0140a62960h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAPEAX_K@Z
+?Alloc@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAPEAX_K@Z:
+    mov rax, 0140a62960h
     jmp rax
 
 PUBLIC ??_DMovieRenderObject@fmv@hh@@QEAAXXZ
@@ -59610,11 +60145,6 @@ PUBLIC ?GetRigidBodyTransInfos@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$Mov
     mov rax, 0140a7c930h
     jmp rax
 
-PUBLIC ?GetRigidBodyPositions@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@UWorldPosition@fnd@hh@@@ut@csl@@@Z
-?GetRigidBodyPositions@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@UWorldPosition@fnd@hh@@@ut@csl@@@Z:
-    mov rax, 0140a7cc00h
-    jmp rax
-
 PUBLIC ?UnkFunc7@GOCPhysicalAnimationBullet@pba@hh@@UEAAXXZ
 ?UnkFunc7@GOCPhysicalAnimationBullet@pba@hh@@UEAAXXZ:
     mov rax, 0140a7cc00h
@@ -59627,6 +60157,11 @@ PUBLIC ?UnkFunc7@GOCPhysicalAnimationBullet@pba@hh@@UEAAX_J@Z
 
 PUBLIC ?GetRigidBodyTransforms@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@VTransform@math@csl@@@ut@csl@@@Z
 ?GetRigidBodyTransforms@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@VTransform@math@csl@@@ut@csl@@@Z:
+    mov rax, 0140a7cc00h
+    jmp rax
+
+PUBLIC ?GetRigidBodyPositions@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@UWorldPosition@fnd@hh@@@ut@csl@@@Z
+?GetRigidBodyPositions@GOCPhysicalAnimationBullet@pba@hh@@UEAAXAEAV?$MoveArray@UWorldPosition@fnd@hh@@@ut@csl@@@Z:
     mov rax, 0140a7cc00h
     jmp rax
 
@@ -61705,23 +62240,23 @@ PUBLIC ?SetData@DvElementControllerVibration@dv@hh@@UEAAXPEAX@Z
     mov rax, 0140aa48a0h
     jmp rax
 
-PUBLIC ?UnkFunc7@DvElementControllerVibration@dv@hh@@UEAAXXZ
-?UnkFunc7@DvElementControllerVibration@dv@hh@@UEAAXXZ:
-    mov rax, 0140aa4900h
-    jmp rax
-
 PUBLIC ?UnkFunc7@DvElementBase@dv@hh@@UEAAXXZ
 ?UnkFunc7@DvElementBase@dv@hh@@UEAAXXZ:
     mov rax, 0140aa4900h
     jmp rax
 
-PUBLIC ?UnkFunc8@DvElementControllerVibration@dv@hh@@UEAAXXZ
-?UnkFunc8@DvElementControllerVibration@dv@hh@@UEAAXXZ:
-    mov rax, 0140aa4910h
+PUBLIC ?UnkFunc7@DvElementControllerVibration@dv@hh@@UEAAXXZ
+?UnkFunc7@DvElementControllerVibration@dv@hh@@UEAAXXZ:
+    mov rax, 0140aa4900h
     jmp rax
 
 PUBLIC ?UnkFunc8@DvElementBase@dv@hh@@UEAAXXZ
 ?UnkFunc8@DvElementBase@dv@hh@@UEAAXXZ:
+    mov rax, 0140aa4910h
+    jmp rax
+
+PUBLIC ?UnkFunc8@DvElementControllerVibration@dv@hh@@UEAAXXZ
+?UnkFunc8@DvElementControllerVibration@dv@hh@@UEAAXXZ:
     mov rax, 0140aa4910h
     jmp rax
 
@@ -61825,11 +62360,6 @@ PUBLIC ?Update@DvElementMaterialParam@dv@hh@@UEAAXHAEAVTransform@math@csl@@@Z
     mov rax, 0140aa4e20h
     jmp rax
 
-PUBLIC ?AddCallback@DvElementBase@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z
-?AddCallback@DvElementBase@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z:
-    mov rax, 0140aa4ea0h
-    jmp rax
-
 PUBLIC ?AddCallback@DvElementMaterialParam@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z
 ?AddCallback@DvElementMaterialParam@dv@hh@@UEAA_NHAEAVTransform@math@csl@@@Z:
     mov rax, 0140aa4ea0h
@@ -61905,6 +62435,11 @@ PUBLIC ?Construct@DecoTechParams@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 0140aa5460h
     jmp rax
 
+PUBLIC ?TransitState@FSM@System@Cyan@@QEAAXPEAVFSMState@23@@Z
+?TransitState@FSM@System@Cyan@@QEAAXPEAVFSMState@23@@Z:
+    mov rax, 0140aa77d0h
+    jmp rax
+
 PUBLIC ?GetTypeInfo@ResEffect@eff@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ
 ?GetTypeInfo@ResEffect@eff@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ:
     mov rax, 0140aaa5f0h
@@ -61930,9 +62465,49 @@ PUBLIC ?Create@ResEffect@eff@hh@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 0140aaafa0h
     jmp rax
 
+PUBLIC ??0Impl@EffectManager@eff@hh@@QEAA@PEAVIAllocator@fnd@csl@@AEBUSetupInfo@123@@Z
+??0Impl@EffectManager@eff@hh@@QEAA@PEAVIAllocator@fnd@csl@@AEBUSetupInfo@123@@Z:
+    mov rax, 0140aab070h
+    jmp rax
+
+PUBLIC ??0SceneParameter@Manager@Cyan@@QEAA@XZ
+??0SceneParameter@Manager@Cyan@@QEAA@XZ:
+    mov rax, 0140aab450h
+    jmp rax
+
+PUBLIC ??_DResourceListener@Impl@EffectManager@eff@hh@@QEAAXXZ
+??_DResourceListener@Impl@EffectManager@eff@hh@@QEAAXXZ:
+    mov rax, 0140aabd80h
+    jmp rax
+
+PUBLIC ?Alloc@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K@Z
+?Alloc@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K@Z:
+    mov rax, 0140aac040h
+    jmp rax
+
+PUBLIC ?Alloc@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_KPEBD0@Z
+?Alloc@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140aac040h
+    jmp rax
+
+PUBLIC ?Alloc3@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K0@Z
+?Alloc3@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K0@Z:
+    mov rax, 0140aac040h
+    jmp rax
+
+PUBLIC ?Alloc4@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K0@Z
+?Alloc4@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAPEAX_K0@Z:
+    mov rax, 0140aac040h
+    jmp rax
+
 PUBLIC ?PreStepCallback@EffectManager@eff@hh@@UEAAXPEAVGameManager@game@3@AEBUGameStepInfo@53@@Z
 ?PreStepCallback@EffectManager@eff@hh@@UEAAXPEAVGameManager@game@3@AEBUGameStepInfo@53@@Z:
     mov rax, 0140aac060h
+    jmp rax
+
+PUBLIC ?CreateEffect@EffectManager@eff@hh@@QEAA?AVEffectHandle@23@PEBDAEBVMatrix34@math@csl@@PEBVGameObject@game@3@IIIMPEAX@Z
+?CreateEffect@EffectManager@eff@hh@@QEAA?AVEffectHandle@23@PEBDAEBVMatrix34@math@csl@@PEBVGameObject@game@3@IIIMPEAX@Z:
+    mov rax, 0140aac210h
     jmp rax
 
 PUBLIC ?CreateModelInstance@CyanRenderHandler@eff@hh@@UEAAPEAVPBRModelInstance@needle@3@PEAVModel@53@@Z
@@ -61940,13 +62515,58 @@ PUBLIC ?CreateModelInstance@CyanRenderHandler@eff@hh@@UEAAPEAVPBRModelInstance@n
     mov rax, 0140aac560h
     jmp rax
 
+PUBLIC ?UnkFunc4@CyanRenderHandler@eff@hh@@UEAA_NPEAX@Z
+?UnkFunc4@CyanRenderHandler@eff@hh@@UEAA_NPEAX@Z:
+    mov rax, 0140aacea0h
+    jmp rax
+
+PUBLIC ?PostGameUpdateCallback@EffectManager@eff@hh@@UEAAXPEAVGameManager@game@3@AEBUSUpdateInfo@fnd@3@@Z
+?PostGameUpdateCallback@EffectManager@eff@hh@@UEAAXPEAVGameManager@game@3@AEBUSUpdateInfo@fnd@3@@Z:
+    mov rax, 0140aad280h
+    jmp rax
+
+PUBLIC ?Free@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEAX@Z
+?Free@CyanAllocator@Impl@EffectManager@eff@hh@@UEAAXPEAX@Z:
+    mov rax, 0140aad790h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@EffectManager@eff@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@EffectManager@eff@hh@@UEBAPEAXXZ:
+    mov rax, 0140aad810h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@EffectManager@eff@hh@@UEAAXXZ
+?OnAddedToGame@EffectManager@eff@hh@@UEAAXXZ:
+    mov rax, 0140aaddd0h
+    jmp rax
+
+PUBLIC ?UnkFunc6@CyanRenderHandler@eff@hh@@UEAAXPEAVPBRModelInstance@needle@3@PEAX1@Z
+?UnkFunc6@CyanRenderHandler@eff@hh@@UEAAXPEAVPBRModelInstance@needle@3@PEAX1@Z:
+    mov rax, 0140aadea0h
+    jmp rax
+
+PUBLIC ?RequestComputeShaderCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VComputeShader@Resource@Cyan@@@Resource@6@PEAX@Z
+?RequestComputeShaderCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VComputeShader@Resource@Cyan@@@Resource@6@PEAX@Z:
+    mov rax, 0140aaf540h
+    jmp rax
+
 PUBLIC ?Resolve@Resolver@EffectManager@eff@hh@@UEAAPEAVManagedResource@fnd@4@PEAVIAllocator@6csl@@PEBDPEBUResourceTypeInfo@64@@Z
 ?Resolve@Resolver@EffectManager@eff@hh@@UEAAPEAVManagedResource@fnd@4@PEAVIAllocator@6csl@@PEBDPEBUResourceTypeInfo@64@@Z:
     mov rax, 0140aaf990h
     jmp rax
 
+PUBLIC ?SetVisible@CyanRenderHandler@eff@hh@@UEAAXPEAVPBRModelInstance@needle@3@_N@Z
+?SetVisible@CyanRenderHandler@eff@hh@@UEAAXPEAVPBRModelInstance@needle@3@_N@Z:
+    mov rax, 0140aafca0h
+    jmp rax
+
 PUBLIC ?GetClass@EffectManager@services@heur@@SAPEBVGameServiceClass@game@hh@@XZ
 ?GetClass@EffectManager@services@heur@@SAPEBVGameServiceClass@game@hh@@XZ:
+    mov rax, 0140ab0cb0h
+    jmp rax
+
+PUBLIC ?GetClass@EffectManager@eff@hh@@SAPEBVGameServiceClass@game@3@XZ
+?GetClass@EffectManager@eff@hh@@SAPEBVGameServiceClass@game@3@XZ:
     mov rax, 0140ab0cb0h
     jmp rax
 
@@ -62240,8 +62860,8 @@ PUBLIC ??_DGatlingShotBullet@app@@QEAAXXZ
     mov rax, 0140ab1400h
     jmp rax
 
-PUBLIC ?Stop@EffectHandle@eff@hh@@QEAAXXZ
-?Stop@EffectHandle@eff@hh@@QEAAXXZ:
+PUBLIC ?Stop@EffectHandle@eff@hh@@QEAAX_N@Z
+?Stop@EffectHandle@eff@hh@@QEAAX_N@Z:
     mov rax, 0140ab1400h
     jmp rax
 
@@ -62250,14 +62870,24 @@ PUBLIC ?CalcEffectMatrix@GOCEffect@eff@hh@@QEAA?AVMatrix34@math@csl@@AEBUEffectT
     mov rax, 0140ab2bc0h
     jmp rax
 
-PUBLIC ?StopEffectAll@GOCEffect@eff@hh@@QEAAXXZ
-?StopEffectAll@GOCEffect@eff@hh@@QEAAXXZ:
+PUBLIC ?ClearEffects@GOCEffect@eff@hh@@QEAAXXZ
+?ClearEffects@GOCEffect@eff@hh@@QEAAXXZ:
     mov rax, 0140ab3a80h
+    jmp rax
+
+PUBLIC ?GetEffects@GOCEffect@eff@hh@@QEBAXAEAV?$MoveArray@VEffectHandle@eff@hh@@@ut@csl@@@Z
+?GetEffects@GOCEffect@eff@hh@@QEBAXAEAV?$MoveArray@VEffectHandle@eff@hh@@@ut@csl@@@Z:
+    mov rax, 0140ab3c70h
     jmp rax
 
 PUBLIC ?GetRuntimeTypeInfo@GOCEffect@eff@hh@@UEBAPEAXXZ
 ?GetRuntimeTypeInfo@GOCEffect@eff@hh@@UEBAPEAXXZ:
     mov rax, 0140ab3e30h
+    jmp rax
+
+PUBLIC ?SetAttachTime@GOCEffect@eff@hh@@QEAAXPEAVEffectHandle@23@M@Z
+?SetAttachTime@GOCEffect@eff@hh@@QEAAXPEAVEffectHandle@23@M@Z:
+    mov rax, 0140ab40a0h
     jmp rax
 
 PUBLIC ?SetupTransInfo@GOCEffect@eff@hh@@QEAA_NAEBUEffectCreateInfo@23@PEAUEffectTransInfo@123@@Z
@@ -62273,6 +62903,26 @@ PUBLIC ?GetClass@GOCEffect@gocs@heur@@SAPEBVGOComponentClass@game@hh@@XZ
 PUBLIC ?GetClass@GOCEffect@eff@hh@@SAPEBVGOComponentClass@game@3@XZ
 ?GetClass@GOCEffect@eff@hh@@SAPEBVGOComponentClass@game@3@XZ:
     mov rax, 0140ab45d0h
+    jmp rax
+
+PUBLIC ?StopAttachedEffect@GOCEffect@eff@hh@@QEAA_NVEffectHandle@23@_N@Z
+?StopAttachedEffect@GOCEffect@eff@hh@@QEAA_NVEffectHandle@23@_N@Z:
+    mov rax, 0140ab45e0h
+    jmp rax
+
+PUBLIC ?StopAttachedEffectAll@GOCEffect@eff@hh@@QEAAX_N@Z
+?StopAttachedEffectAll@GOCEffect@eff@hh@@QEAAX_N@Z:
+    mov rax, 0140ab4680h
+    jmp rax
+
+PUBLIC ?StopEffect@GOCEffect@eff@hh@@QEAA_NVEffectHandle@23@_N@Z
+?StopEffect@GOCEffect@eff@hh@@QEAA_NVEffectHandle@23@_N@Z:
+    mov rax, 0140ab4710h
+    jmp rax
+
+PUBLIC ?StopEffectAll@GOCEffect@eff@hh@@QEAAX_N@Z
+?StopEffectAll@GOCEffect@eff@hh@@QEAAX_N@Z:
+    mov rax, 0140ab47f0h
     jmp rax
 
 PUBLIC ?UpdateAsync@GOCEffect@eff@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@PEAX@Z
@@ -62347,6 +62997,11 @@ PUBLIC ?GetTypeInfo@ResParticleLocation@animeff@hh@@SAPEBUResourceTypeInfo@fnd@3
 
 PUBLIC ?EventCallback@GOCParticleLocator@animeff@hh@@UEAAXAEBUTrigger@TriggerListener@anim@3@@Z
 ?EventCallback@GOCParticleLocator@animeff@hh@@UEAAXAEBUTrigger@TriggerListener@anim@3@@Z:
+    mov rax, 0140ba4a00h
+    jmp rax
+
+PUBLIC ?EventCallback@GOCParticleLocator@animeff@hh@@UEAAXAEBUTrigger@anim@3@@Z
+?EventCallback@GOCParticleLocator@animeff@hh@@UEAAXAEBUTrigger@anim@3@@Z:
     mov rax, 0140ba4a00h
     jmp rax
 
@@ -62572,7 +63227,7 @@ PUBLIC ?ChangeState@GOCAnimator@anim@hh@@QEAA_NPEBD@Z
 
 PUBLIC ?ChangeToNull@GOCAnimator@anim@hh@@QEAA_NH@Z
 ?ChangeToNull@GOCAnimator@anim@hh@@QEAA_NH@Z:
-    mov rax, 0140bae910h
+    mov rax, 0140bae970h
     jmp rax
 
 PUBLIC ?GetCurrentState@GOCAnimator@anim@hh@@QEBAPEAVImpl@AnimationState@23@H@Z
@@ -62620,19 +63275,14 @@ PUBLIC ?UnkFunc3@GOCAnimator@anim@hh@@UEAAXXZ
     mov rax, 0140baefb0h
     jmp rax
 
-PUBLIC ?SetPlaybackSpeedForAllLayers@GOCAnimator@anim@hh@@QEAAXM@Z
-?SetPlaybackSpeedForAllLayers@GOCAnimator@anim@hh@@QEAAXM@Z:
-    mov rax, 0140baefb0h
-    jmp rax
-
 PUBLIC ?SetTime@GOCAnimator@anim@hh@@QEAAXMH@Z
 ?SetTime@GOCAnimator@anim@hh@@QEAAXMH@Z:
     mov rax, 0140baefb0h
     jmp rax
 
-PUBLIC ?SetPlaybackSpeed@GOCAnimator@anim@hh@@QEAAXHM@Z
-?SetPlaybackSpeed@GOCAnimator@anim@hh@@QEAAXHM@Z:
-    mov rax, 0140baefb0h
+PUBLIC ?SetPlaybackSpeedForAllLayers@GOCAnimator@anim@hh@@QEAAXM@Z
+?SetPlaybackSpeedForAllLayers@GOCAnimator@anim@hh@@QEAAXM@Z:
+    mov rax, 0140baefd0h
     jmp rax
 
 PUBLIC ?SetActiveStateLocalTime@GOCAnimator@anim@hh@@QEAAXMH@Z
@@ -62643,6 +63293,11 @@ PUBLIC ?SetActiveStateLocalTime@GOCAnimator@anim@hh@@QEAAXMH@Z
 PUBLIC ?SetFloat@GOCAnimator@anim@hh@@QEAA_NPEBDM@Z
 ?SetFloat@GOCAnimator@anim@hh@@QEAA_NPEBDM@Z:
     mov rax, 0140baf010h
+    jmp rax
+
+PUBLIC ?SetPlaybackSpeed@GOCAnimator@anim@hh@@QEAAXHM@Z
+?SetPlaybackSpeed@GOCAnimator@anim@hh@@QEAAXHM@Z:
+    mov rax, 0140baf040h
     jmp rax
 
 PUBLIC ?SetPlaybackSpeed@GOCAnimator@anim@hh@@QEAAXM@Z
@@ -63675,11 +64330,6 @@ PUBLIC ??_DNVMeFileSystemNull@fnd@hh@@QEAAXXZ
     mov rax, 0140bea920h
     jmp rax
 
-PUBLIC ?OpenFile@FileSystem@fnd@hh@@UEAA_KAEBVUri@23@@Z
-?OpenFile@FileSystem@fnd@hh@@UEAA_KAEBVUri@23@@Z:
-    mov rax, 0140bea9d0h
-    jmp rax
-
 PUBLIC ?Delete@FileSystem@fnd@hh@@UEAA_NAEBVUri@23@@Z
 ?Delete@FileSystem@fnd@hh@@UEAA_NAEBVUri@23@@Z:
     mov rax, 0140bea9d0h
@@ -63723,11 +64373,6 @@ PUBLIC ?IsDirectory@FileSystem@fnd@hh@@UEAA_NAEBVUri@23@@Z
 PUBLIC ?UnkFunc24@FileSystem@fnd@hh@@UEAA_K_K@Z
 ?UnkFunc24@FileSystem@fnd@hh@@UEAA_K_K@Z:
     mov rax, 0140bead40h
-    jmp rax
-
-PUBLIC ?UnkFunc17@FileSystem@fnd@hh@@UEAA_N_K@Z
-?UnkFunc17@FileSystem@fnd@hh@@UEAA_N_K@Z:
-    mov rax, 0140bead70h
     jmp rax
 
 PUBLIC ?IsDirectoryByPath@FileSystem@fnd@hh@@UEAA_NPEBD@Z
@@ -63800,11 +64445,6 @@ PUBLIC ?UnkFunc4@FileSystem@fnd@hh@@UEAA_N_K@Z
     mov rax, 0140beb270h
     jmp rax
 
-PUBLIC ?UnkFunc12@FileSystem@fnd@hh@@UEAA_K_K0@Z
-?UnkFunc12@FileSystem@fnd@hh@@UEAA_K_K0@Z:
-    mov rax, 0140beb400h
-    jmp rax
-
 PUBLIC ?ListDirectory@FileSystem@fnd@hh@@UEAA_NAEBVUri@23@AEAVFileSet@23@@Z
 ?ListDirectory@FileSystem@fnd@hh@@UEAA_NAEBVUri@23@AEAVFileSet@23@@Z:
     mov rax, 0140beb400h
@@ -63845,6 +64485,11 @@ PUBLIC ?CreateDirectoryByPath@FileSystem@fnd@hh@@UEAA_NPEBD@Z
     mov rax, 0140beb5e0h
     jmp rax
 
+PUBLIC ?UnkFunc17@FileSystem@fnd@hh@@UEAA_N_K@Z
+?UnkFunc17@FileSystem@fnd@hh@@UEAA_N_K@Z:
+    mov rax, 0140beb5e0h
+    jmp rax
+
 PUBLIC ?UnkFunc5@FileSystem@fnd@hh@@UEAAIAEBVUri@23@@Z
 ?UnkFunc5@FileSystem@fnd@hh@@UEAAIAEBVUri@23@@Z:
     mov rax, 0140beb770h
@@ -63865,6 +64510,11 @@ PUBLIC ?OpenFileForReading@FileSystem@fnd@hh@@UEAAPEAVStreamReader@23@AEBVUri@23
     mov rax, 0140beb920h
     jmp rax
 
+PUBLIC ?OpenFile@FileSystem@fnd@hh@@UEAA_KAEBVUri@23@@Z
+?OpenFile@FileSystem@fnd@hh@@UEAA_KAEBVUri@23@@Z:
+    mov rax, 0140beb920h
+    jmp rax
+
 PUBLIC ?OpenFileForReadingByPath@FileSystem@fnd@hh@@UEAAPEAVStreamReader@23@PEBD@Z
 ?OpenFileForReadingByPath@FileSystem@fnd@hh@@UEAAPEAVStreamReader@23@PEBD@Z:
     mov rax, 0140beb950h
@@ -63877,6 +64527,11 @@ PUBLIC ?UnkFunc8@FileSystem@fnd@hh@@UEAA_KPEBD@Z
 
 PUBLIC ?OpenFileForWriting@FileSystem@fnd@hh@@UEAAPEAVStreamWriter@23@AEBVUri@23@PEAVIAllocator@2csl@@@Z
 ?OpenFileForWriting@FileSystem@fnd@hh@@UEAAPEAVStreamWriter@23@AEBVUri@23@PEAVIAllocator@2csl@@@Z:
+    mov rax, 0140bebad0h
+    jmp rax
+
+PUBLIC ?UnkFunc12@FileSystem@fnd@hh@@UEAA_K_K0@Z
+?UnkFunc12@FileSystem@fnd@hh@@UEAA_K_K0@Z:
     mov rax, 0140bebad0h
     jmp rax
 
@@ -64540,13 +65195,13 @@ PUBLIC ?GetBottomStateId@HsmBase@ut@hh@@QEBAHXZ
     mov rax, 0140bfa300h
     jmp rax
 
-PUBLIC ?GetParentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z
-?GetParentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z:
+PUBLIC ?GetCurrentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z
+?GetCurrentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z:
     mov rax, 0140bfa320h
     jmp rax
 
-PUBLIC ?GetCurrentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z
-?GetCurrentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z:
+PUBLIC ?GetParentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z
+?GetParentState@HsmBase@ut@hh@@QEBAPEAVStateImpl@internal@23@H@Z:
     mov rax, 0140bfa320h
     jmp rax
 
@@ -64608,6 +65263,11 @@ PUBLIC ??0ResourceLoader@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
 PUBLIC ?LoadResource@ResourceLoader@fnd@hh@@QEAAXAEBVUri@23@PEBUResourceTypeInfo@23@AEBUUnk1@123@AEBULocale@123@@Z
 ?LoadResource@ResourceLoader@fnd@hh@@QEAAXAEBVUri@23@PEBUResourceTypeInfo@23@AEBUUnk1@123@AEBULocale@123@@Z:
     mov rax, 0140bfe7a0h
+    jmp rax
+
+PUBLIC ?UnkFunc9@ManagerImpl@Cyan@@UEBAPEAXXZ
+?UnkFunc9@ManagerImpl@Cyan@@UEBAPEAXXZ:
+    mov rax, 0140c09080h
     jmp rax
 
 PUBLIC ?GetResource@ResourceManager@fnd@hh@@QEAAPEAVManagedResource@23@PEBDPEBUResourceTypeInfo@23@@Z
@@ -64860,6 +65520,16 @@ PUBLIC ?Free@IAllocator@memory@ucsl@@UEAAXPEAX@Z
     mov rax, 0140c12550h
     jmp rax
 
+PUBLIC ?UnkFunc5@IAllocator@fnd@csl@@UEAAXXZ
+?UnkFunc5@IAllocator@fnd@csl@@UEAAXXZ:
+    mov rax, 0140c125c0h
+    jmp rax
+
+PUBLIC ?UnkFunc4@IAllocator@fnd@csl@@UEAAXXZ
+?UnkFunc4@IAllocator@fnd@csl@@UEAAXXZ:
+    mov rax, 0140c125d0h
+    jmp rax
+
 PUBLIC ?IntersectionRay3Aabb@ut@hh@@YA_NAEBVVector3@math@csl@@0MAEBVAabb@geom@5@PEAM2@Z
 ?IntersectionRay3Aabb@ut@hh@@YA_NAEBVVector3@math@csl@@0MAEBVAabb@geom@5@PEAM2@Z:
     mov rax, 0140c151d0h
@@ -64938,6 +65608,11 @@ PUBLIC ?Alloc@IAllocator@memory@ucsl@@UEAAPEAX_K0@Z
 PUBLIC ?GetTypeInfos@ResourceTypeRegistry@fnd@hh@@QEAAXAEAV?$MoveArray@PEBUResourceTypeInfo@fnd@hh@@@ut@csl@@@Z
 ?GetTypeInfos@ResourceTypeRegistry@fnd@hh@@QEAAXAEAV?$MoveArray@PEBUResourceTypeInfo@fnd@hh@@@ut@csl@@@Z:
     mov rax, 0140c23780h
+    jmp rax
+
+PUBLIC ?UnkFunc8@ManagerImpl@Cyan@@UEBAPEAXXZ
+?UnkFunc8@ManagerImpl@Cyan@@UEBAPEAXXZ:
+    mov rax, 0140c27110h
     jmp rax
 
 PUBLIC ??_DVibrationContainer@hid@hh@@QEAAXXZ
@@ -65685,6 +66360,11 @@ PUBLIC ??_DLocaleKey@icu_72@@QEAAXXZ
     mov rax, 0140cbb120h
     jmp rax
 
+PUBLIC ?Free@SystemAllocator@HeapBase@fnd@csl@@UEAAXPEAX@Z
+?Free@SystemAllocator@HeapBase@fnd@csl@@UEAAXPEAX@Z:
+    mov rax, 0140cbda60h
+    jmp rax
+
 PUBLIC ??_DUStringSet@icu_72@@QEAAXXZ
 ??_DUStringSet@icu_72@@QEAAXXZ:
     mov rax, 0140ccff20h
@@ -66030,9 +66710,1119 @@ PUBLIC ?SetParameter@?$ArrayParameterContainer@Ufloat_vector4@needle@hh@@@Materi
     mov rax, 0140dca430h
     jmp rax
 
+PUBLIC ?CopyName@?$ResObject@VEffect@Resource@Cyan@@@Resource@Cyan@@AEAAXPEBD@Z
+?CopyName@?$ResObject@VEffect@Resource@Cyan@@@Resource@Cyan@@AEAAXPEBD@Z:
+    mov rax, 0140df38e0h
+    jmp rax
+
+PUBLIC ??0ManagerImpl@Cyan@@QEAA@IAEBUConfig@01@@Z
+??0ManagerImpl@Cyan@@QEAA@IAEBUConfig@01@@Z:
+    mov rax, 0140df38f0h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAPEAX_KPEBD0@Z
+?Alloc@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140df4a00h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAPEAX_KPEBD0@Z
+?Alloc@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140df4b70h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAPEAX_KPEBD0@Z
+?Alloc@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140df4bc0h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAPEAX_KPEBD0@Z
+?Alloc@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140df4c10h
+    jmp rax
+
+PUBLIC ?Alloc@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAPEAX_KPEBD0@Z
+?Alloc@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAPEAX_KPEBD0@Z:
+    mov rax, 0140df4c60h
+    jmp rax
+
+PUBLIC ?UnkFunc17@ManagerImpl@Cyan@@UEAAX_N@Z
+?UnkFunc17@ManagerImpl@Cyan@@UEAAX_N@Z:
+    mov rax, 0140df4cb0h
+    jmp rax
+
+PUBLIC ?BeginProcess@ManagerImpl@Cyan@@UEAAXMI_N@Z
+?BeginProcess@ManagerImpl@Cyan@@UEAAXMI_N@Z:
+    mov rax, 0140df4ce0h
+    jmp rax
+
+PUBLIC ?UnkFunc14@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc14@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df4df0h
+    jmp rax
+
+PUBLIC ?Bind@ManagerImpl@Cyan@@UEAAXPEAUEffectParam@Resource@2@@Z
+?Bind@ManagerImpl@Cyan@@UEAAXPEAUEffectParam@Resource@2@@Z:
+    mov rax, 0140df4e10h
+    jmp rax
+
+PUBLIC ?CreateEffect@ManagerImpl@Cyan@@QEAA?AVEffectHandle@2@PEAUEffectParam@Resource@2@AEBUEffectInstanceParam@2@PEBUInheritChildParam@2@PEAVEffectImpl@2@_NHM@Z
+?CreateEffect@ManagerImpl@Cyan@@QEAA?AVEffectHandle@2@PEAUEffectParam@Resource@2@AEBUEffectInstanceParam@2@PEBUInheritChildParam@2@PEAVEffectImpl@2@_NHM@Z:
+    mov rax, 0140df5080h
+    jmp rax
+
+PUBLIC ?CreateEffect@ManagerImpl@Cyan@@UEAA?AVEffectHandle@2@PEAUEffectParam@Resource@2@AEBUEffectInstanceParam@2@_NHM@Z
+?CreateEffect@ManagerImpl@Cyan@@UEAA?AVEffectHandle@2@PEAUEffectParam@Resource@2@AEBUEffectInstanceParam@2@_NHM@Z:
+    mov rax, 0140df5470h
+    jmp rax
+
+PUBLIC ?CreateElement@ManagerImpl@Cyan@@QEAAPEAVElement@2@PEBUElementParam@Resource@2@@Z
+?CreateElement@ManagerImpl@Cyan@@QEAAPEAVElement@2@PEBUElementParam@Resource@2@@Z:
+    mov rax, 0140df54e0h
+    jmp rax
+
+PUBLIC ?DestroyEffect@ManagerImpl@Cyan@@UEAAHAEBVEffectHandle@2@@Z
+?DestroyEffect@ManagerImpl@Cyan@@UEAAHAEBVEffectHandle@2@@Z:
+    mov rax, 0140df5670h
+    jmp rax
+
+PUBLIC ?UnkFunc18@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc18@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df57d0h
+    jmp rax
+
+PUBLIC ?EndProcess@ManagerImpl@Cyan@@UEAAXXZ
+?EndProcess@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df57f0h
+    jmp rax
+
+PUBLIC ?UnkFunc15@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc15@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df5810h
+    jmp rax
+
+PUBLIC ?Free@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEAX@Z
+?Free@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df5830h
+    jmp rax
+
+PUBLIC ?Free@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEAX@Z
+?Free@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df5a50h
+    jmp rax
+
+PUBLIC ?Free@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEAX@Z
+?Free@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df5a90h
+    jmp rax
+
+PUBLIC ?Free@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEAX@Z
+?Free@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df5ae0h
+    jmp rax
+
+PUBLIC ?Free@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEAX@Z
+?Free@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df5b30h
+    jmp rax
+
+PUBLIC ?UnkFunc59@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc59@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df5b80h
+    jmp rax
+
+PUBLIC ?GetRenderAllocator@ManagerImpl@Cyan@@UEBAPEAVIAllocator@System@2@XZ
+?GetRenderAllocator@ManagerImpl@Cyan@@UEBAPEAVIAllocator@System@2@XZ:
+    mov rax, 0140df5b80h
+    jmp rax
+
+PUBLIC ?GetDirectionalLight@ManagerImpl@Cyan@@UEBAXPEAM0@Z
+?GetDirectionalLight@ManagerImpl@Cyan@@UEBAXPEAM0@Z:
+    mov rax, 0140df5b90h
+    jmp rax
+
+PUBLIC ?GetDropPriority@ManagerImpl@Cyan@@UEBADXZ
+?GetDropPriority@ManagerImpl@Cyan@@UEBADXZ:
+    mov rax, 0140df5c30h
+    jmp rax
+
+PUBLIC ?GetSceneParameter@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ
+?GetSceneParameter@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ:
+    mov rax, 0140df5c90h
+    jmp rax
+
+PUBLIC ?GetSceneParameter2@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ
+?GetSceneParameter2@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ:
+    mov rax, 0140df5c90h
+    jmp rax
+
+PUBLIC ?SetDeviceContainer@ManagerImpl@Cyan@@UEAAXAEBVDeviceContainer@Graphics@2@@Z
+?SetDeviceContainer@ManagerImpl@Cyan@@UEAAXAEBVDeviceContainer@Graphics@2@@Z:
+    mov rax, 0140df5cc0h
+    jmp rax
+
+PUBLIC ?IsFinishedProcess@ManagerImpl@Cyan@@UEBA_NXZ
+?IsFinishedProcess@ManagerImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140df5dd0h
+    jmp rax
+
+PUBLIC ?UnkFunc16@ManagerImpl@Cyan@@UEBA_NXZ
+?UnkFunc16@ManagerImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140df5de0h
+    jmp rax
+
+PUBLIC ?IsReadyRender@ManagerImpl@Cyan@@UEBA_NXZ
+?IsReadyRender@ManagerImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140df5e00h
+    jmp rax
+
+PUBLIC ?IsSleeping@ManagerImpl@Cyan@@UEBA_NXZ
+?IsSleeping@ManagerImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140df5e10h
+    jmp rax
+
+PUBLIC ?PrepareRender@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z
+?PrepareRender@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z:
+    mov rax, 0140df6260h
+    jmp rax
+
+PUBLIC ?PostRender@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z
+?PostRender@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z:
+    mov rax, 0140df62c0h
+    jmp rax
+
+PUBLIC ?Render@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z
+?Render@ManagerImpl@Cyan@@UEAAXAEAVDeviceContainer@Graphics@2@@Z:
+    mov rax, 0140df6320h
+    jmp rax
+
+PUBLIC ?UnkFunc2@ManagerImpl@Cyan@@UEAAHPEBDPEAX@Z
+?UnkFunc2@ManagerImpl@Cyan@@UEAAHPEBDPEAX@Z:
+    mov rax, 0140df6440h
+    jmp rax
+
+PUBLIC ?UnkFunc23@ManagerImpl@Cyan@@UEAAHPEAXIHHH0@Z
+?UnkFunc23@ManagerImpl@Cyan@@UEAAHPEAXIHHH0@Z:
+    mov rax, 0140df6660h
+    jmp rax
+
+PUBLIC ??$RequestResource@VEffect@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@1@@Z
+??$RequestResource@VEffect@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@1@@Z:
+    mov rax, 0140df6720h
+    jmp rax
+
+PUBLIC ??$RequestResource@VModel@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VModel@Resource@Cyan@@@Resource@1@@Z
+??$RequestResource@VModel@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VModel@Resource@Cyan@@@Resource@1@@Z:
+    mov rax, 0140df6750h
+    jmp rax
+
+PUBLIC ??$RequestResource@VNodeAnim@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VNodeAnim@Resource@Cyan@@@Resource@1@@Z
+??$RequestResource@VNodeAnim@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VNodeAnim@Resource@Cyan@@@Resource@1@@Z:
+    mov rax, 0140df6780h
+    jmp rax
+
+PUBLIC ??$RequestResource@VSkeleton@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VSkeleton@Resource@Cyan@@@Resource@1@@Z
+??$RequestResource@VSkeleton@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VSkeleton@Resource@Cyan@@@Resource@1@@Z:
+    mov rax, 0140df67e0h
+    jmp rax
+
+PUBLIC ??$RequestResource@VTexture@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@1@@Z
+??$RequestResource@VTexture@Resource@Cyan@@@ManagerImpl@Cyan@@QEAAXPEAVEffectImpl@1@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@1@@Z:
+    mov rax, 0140df6810h
+    jmp rax
+
+PUBLIC ?ResetNotifyCallback@ManagerImpl@Cyan@@UEAAXXZ
+?ResetNotifyCallback@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df6840h
+    jmp rax
+
+PUBLIC ?SetupMemory@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEAX_K@Z
+?SetupMemory@?$ArrayAllocator@$0EKA@@System@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6930h
+    jmp rax
+
+PUBLIC ?SetupMemory@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEAX_K@Z
+?SetupMemory@?$ArrayAllocator@$0BA@@System@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df69c0h
+    jmp rax
+
+PUBLIC ?SetupMemory@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEAX_K@Z
+?SetupMemory@?$ArrayAllocator@$0BEA@@System@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6a20h
+    jmp rax
+
+PUBLIC ?SetupMemory@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEAX_K@Z
+?SetupMemory@?$ArrayAllocator@$0BLMA@@System@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6a80h
+    jmp rax
+
+PUBLIC ?SetupMemory@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEAX_K@Z
+?SetupMemory@?$ArrayAllocator@$0HGA@@System@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6af0h
+    jmp rax
+
+PUBLIC ?UnkFunc56b@ManagerImpl@Cyan@@UEAAXPEAX_K@Z
+?UnkFunc56b@ManagerImpl@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6b60h
+    jmp rax
+
+PUBLIC ?UnkFunc6@ManagerImpl@Cyan@@UEAAXPEAX@Z
+?UnkFunc6@ManagerImpl@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140df6bb0h
+    jmp rax
+
+PUBLIC ?SetDirectionalLight@ManagerImpl@Cyan@@UEAAXPEBM0@Z
+?SetDirectionalLight@ManagerImpl@Cyan@@UEAAXPEBM0@Z:
+    mov rax, 0140df6be0h
+    jmp rax
+
+PUBLIC ?SetDropPriority@ManagerImpl@Cyan@@UEAAXD@Z
+?SetDropPriority@ManagerImpl@Cyan@@UEAAXD@Z:
+    mov rax, 0140df6c30h
+    jmp rax
+
+PUBLIC ?UnkFunc28@ManagerImpl@Cyan@@UEAAXIMM@Z
+?UnkFunc28@ManagerImpl@Cyan@@UEAAXIMM@Z:
+    mov rax, 0140df6c40h
+    jmp rax
+
+PUBLIC ?UnkFunc55@ManagerImpl@Cyan@@UEAAXPEAX0@Z
+?UnkFunc55@ManagerImpl@Cyan@@UEAAXPEAX0@Z:
+    mov rax, 0140df6c70h
+    jmp rax
+
+PUBLIC ?SetGammaCorrect@ManagerImpl@Cyan@@UEAAXI_N@Z
+?SetGammaCorrect@ManagerImpl@Cyan@@UEAAXI_N@Z:
+    mov rax, 0140df6c80h
+    jmp rax
+
+PUBLIC ?SetGammaCorrect2@ManagerImpl@Cyan@@UEAAXI_N@Z
+?SetGammaCorrect2@ManagerImpl@Cyan@@UEAAXI_N@Z:
+    mov rax, 0140df6ca0h
+    jmp rax
+
+PUBLIC ?SetViewProjection@ManagerImpl@Cyan@@UEAA_NIPEBM0MM@Z
+?SetViewProjection@ManagerImpl@Cyan@@UEAA_NIPEBM0MM@Z:
+    mov rax, 0140df6d00h
+    jmp rax
+
+PUBLIC ?UnkFunc57@ManagerImpl@Cyan@@UEAAXPEAX_K@Z
+?UnkFunc57@ManagerImpl@Cyan@@UEAAXPEAX_K@Z:
+    mov rax, 0140df6d40h
+    jmp rax
+
+PUBLIC ?SetNotifyCallback@ManagerImpl@Cyan@@UEAAXP6AXPEAXVEffectHandle@2@UNotifyData@2@@Z0@Z
+?SetNotifyCallback@ManagerImpl@Cyan@@UEAAXP6AXPEAXVEffectHandle@2@UNotifyData@2@@Z0@Z:
+    mov rax, 0140df6dd0h
+    jmp rax
+
+PUBLIC ?UnkFunc56@ManagerImpl@Cyan@@UEAAXPEAX0@Z
+?UnkFunc56@ManagerImpl@Cyan@@UEAAXPEAX0@Z:
+    mov rax, 0140df6de0h
+    jmp rax
+
+PUBLIC ?SetComputeShaderRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VComputeShader@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetComputeShaderRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VComputeShader@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6df0h
+    jmp rax
+
+PUBLIC ?SetEffectRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetEffectRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e10h
+    jmp rax
+
+PUBLIC ?SetModelRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VModel@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetModelRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VModel@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e20h
+    jmp rax
+
+PUBLIC ?SetNodeAnimRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VNodeAnim@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetNodeAnimRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VNodeAnim@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e30h
+    jmp rax
+
+PUBLIC ?SetShaderRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VShader@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetShaderRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VShader@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e40h
+    jmp rax
+
+PUBLIC ?SetSkeletonRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VSkeleton@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetSkeletonRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VSkeleton@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e50h
+    jmp rax
+
+PUBLIC ?SetTextureRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@2@PEAX@Z2@Z
+?SetTextureRequestResourceHandler@ManagerImpl@Cyan@@UEAAXP6A_NPEAVEffect@2@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@2@PEAX@Z2@Z:
+    mov rax, 0140df6e60h
+    jmp rax
+
+PUBLIC ?UnkFunc53@ManagerImpl@Cyan@@UEAAXPEAX0@Z
+?UnkFunc53@ManagerImpl@Cyan@@UEAAXPEAX0@Z:
+    mov rax, 0140df6e70h
+    jmp rax
+
+PUBLIC ?SetSceneParameter@ManagerImpl@Cyan@@UEAAXAEBUSceneParameter@Manager@2@@Z
+?SetSceneParameter@ManagerImpl@Cyan@@UEAAXAEBUSceneParameter@Manager@2@@Z:
+    mov rax, 0140df6e80h
+    jmp rax
+
+PUBLIC ?SetUpdateLightHandler@ManagerImpl@Cyan@@UEAAXPEAX0@Z
+?SetUpdateLightHandler@ManagerImpl@Cyan@@UEAAXPEAX0@Z:
+    mov rax, 0140df6e90h
+    jmp rax
+
+PUBLIC ?UnkFunc24@ManagerImpl@Cyan@@UEAA_NIHHHH@Z
+?UnkFunc24@ManagerImpl@Cyan@@UEAA_NIHHHH@Z:
+    mov rax, 0140df6ea0h
+    jmp rax
+
+PUBLIC ?SetWorldScale@ManagerImpl@Cyan@@UEAAXM@Z
+?SetWorldScale@ManagerImpl@Cyan@@UEAAXM@Z:
+    mov rax, 0140df7190h
+    jmp rax
+
+PUBLIC ?Sleep@ManagerImpl@Cyan@@UEAAXXZ
+?Sleep@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df71a0h
+    jmp rax
+
+PUBLIC ?Step@ManagerImpl@Cyan@@UEAAXXZ
+?Step@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df71b0h
+    jmp rax
+
+PUBLIC ?Update@ManagerImpl@Cyan@@UEAAXXZ
+?Update@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df72b0h
+    jmp rax
+
+PUBLIC ?UpdateLight@ManagerImpl@Cyan@@QEAA_NAEAUUpdateLightParam@2@@Z
+?UpdateLight@ManagerImpl@Cyan@@QEAA_NAEAUUpdateLightParam@2@@Z:
+    mov rax, 0140df74c0h
+    jmp rax
+
+PUBLIC ?Wake@ManagerImpl@Cyan@@UEAAXXZ
+?Wake@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140df75a0h
+    jmp rax
+
 PUBLIC ??0EffectHandle@eff@hh@@QEAA@XZ
 ??0EffectHandle@eff@hh@@QEAA@XZ:
     mov rax, 0140df75b0h
+    jmp rax
+
+PUBLIC ?SetDevice@DeviceContainer@Graphics@Cyan@@QEAAXPEAVRenderingDevice@needle@hh@@PEAVRenderingDeviceContext@56@@Z
+?SetDevice@DeviceContainer@Graphics@Cyan@@QEAAXPEAVRenderingDevice@needle@hh@@PEAVRenderingDeviceContext@56@@Z:
+    mov rax, 0140df75d0h
+    jmp rax
+
+PUBLIC ??0DeviceContainer@Graphics@Cyan@@QEAA@XZ
+??0DeviceContainer@Graphics@Cyan@@QEAA@XZ:
+    mov rax, 0140df75e0h
+    jmp rax
+
+PUBLIC ??0FreeListAllocator@System@Cyan@@QEAA@XZ
+??0FreeListAllocator@System@Cyan@@QEAA@XZ:
+    mov rax, 0140dfc620h
+    jmp rax
+
+PUBLIC ??_D?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@QEAAXXZ
+??_D?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@QEAAXXZ:
+    mov rax, 0140dfc6c0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140dfc7b0h
+    jmp rax
+
+PUBLIC ?UnkFunc20@FreeListLikeHeapBase@fnd@csl@@UEAA_JXZ
+?UnkFunc20@FreeListLikeHeapBase@fnd@csl@@UEAA_JXZ:
+    mov rax, 0140dfc7c0h
+    jmp rax
+
+PUBLIC ?UnkFunc20@FreeListHeapCommonBase@fnd@csl@@UEAA_JXZ
+?UnkFunc20@FreeListHeapCommonBase@fnd@csl@@UEAA_JXZ:
+    mov rax, 0140dfc7c0h
+    jmp rax
+
+PUBLIC ?Lock@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ
+?Lock@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ:
+    mov rax, 0140dfc7c0h
+    jmp rax
+
+PUBLIC ?UnkFunc21@HeapBase@fnd@csl@@UEAA_NXZ
+?UnkFunc21@HeapBase@fnd@csl@@UEAA_NXZ:
+    mov rax, 0140dfc860h
+    jmp rax
+
+PUBLIC ?Unlock@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ
+?Unlock@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ:
+    mov rax, 0140dfc860h
+    jmp rax
+
+PUBLIC ??0Random@System@Cyan@@QEAA@XZ
+??0Random@System@Cyan@@QEAA@XZ:
+    mov rax, 0140dfc890h
+    jmp rax
+
+PUBLIC ?Get@Random@System@Cyan@@QEAAHXZ
+?Get@Random@System@Cyan@@QEAAHXZ:
+    mov rax, 0140dfc8d0h
+    jmp rax
+
+PUBLIC ?GetFloat@Random@System@Cyan@@QEAAMXZ
+?GetFloat@Random@System@Cyan@@QEAAMXZ:
+    mov rax, 0140dfc8f0h
+    jmp rax
+
+PUBLIC ?GetAlpha@EffectImpl@Cyan@@UEBAEXZ
+?GetAlpha@EffectImpl@Cyan@@UEBAEXZ:
+    mov rax, 0140dfcf90h
+    jmp rax
+
+PUBLIC ?GetColor@EffectImpl@Cyan@@UEBA?AUColor8@ut@csl@@XZ
+?GetColor@EffectImpl@Cyan@@UEBA?AUColor8@ut@csl@@XZ:
+    mov rax, 0140dfcfb0h
+    jmp rax
+
+PUBLIC ?GetData@EffectImpl@Cyan@@UEAAPEAXXZ
+?GetData@EffectImpl@Cyan@@UEAAPEAXXZ:
+    mov rax, 0140dfcfe0h
+    jmp rax
+
+PUBLIC ?GetElementScale@EffectImpl@Cyan@@UEBA?AVVector3@math@csl@@XZ
+?GetElementScale@EffectImpl@Cyan@@UEBA?AVVector3@math@csl@@XZ:
+    mov rax, 0140dfd040h
+    jmp rax
+
+PUBLIC ?GetEmitRatio@EffectImpl@Cyan@@UEBAMXZ
+?GetEmitRatio@EffectImpl@Cyan@@UEBAMXZ:
+    mov rax, 0140dfd060h
+    jmp rax
+
+PUBLIC ?GetUnk2@EffectImpl@Cyan@@UEBAIXZ
+?GetUnk2@EffectImpl@Cyan@@UEBAIXZ:
+    mov rax, 0140dfd080h
+    jmp rax
+
+PUBLIC ??_DEffectImpl@Cyan@@QEAAXXZ
+??_DEffectImpl@Cyan@@QEAAXXZ:
+    mov rax, 0140dfd0c0h
+    jmp rax
+
+PUBLIC ?GetMatrix@EffectImpl@Cyan@@UEBA?AVMatrix34@math@csl@@XZ
+?GetMatrix@EffectImpl@Cyan@@UEBA?AVMatrix34@math@csl@@XZ:
+    mov rax, 0140dfd0e0h
+    jmp rax
+
+PUBLIC ?GetScale@EffectImpl@Cyan@@UEBA?AVVector3@math@csl@@XZ
+?GetScale@EffectImpl@Cyan@@UEBA?AVVector3@math@csl@@XZ:
+    mov rax, 0140dfd160h
+    jmp rax
+
+PUBLIC ?GetUnk1@EffectImpl@Cyan@@UEBAPEAXXZ
+?GetUnk1@EffectImpl@Cyan@@UEBAPEAXXZ:
+    mov rax, 0140dfd180h
+    jmp rax
+
+PUBLIC ?GetInstanceParam@EffectImpl@Cyan@@UEBAAEAUEffectInstanceParam@2@XZ
+?GetInstanceParam@EffectImpl@Cyan@@UEBAAEAUEffectInstanceParam@2@XZ:
+    mov rax, 0140dfd1a0h
+    jmp rax
+
+PUBLIC ?GetViewMask@EffectImpl@Cyan@@UEBAIXZ
+?GetViewMask@EffectImpl@Cyan@@UEBAIXZ:
+    mov rax, 0140dfd1b0h
+    jmp rax
+
+PUBLIC ?GetVisibility@EffectImpl@Cyan@@UEBA_NXZ
+?GetVisibility@EffectImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140dfd1c0h
+    jmp rax
+
+PUBLIC ?GetWorldScale@EffectImpl@Cyan@@QEBAMXZ
+?GetWorldScale@EffectImpl@Cyan@@QEBAMXZ:
+    mov rax, 0140dfd1d0h
+    jmp rax
+
+PUBLIC ?GetUnk6@EffectImpl@Cyan@@UEBA_NXZ
+?GetUnk6@EffectImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140dfd220h
+    jmp rax
+
+PUBLIC ?GetUnk5@EffectImpl@Cyan@@UEBA_NXZ
+?GetUnk5@EffectImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140dfd240h
+    jmp rax
+
+PUBLIC ?IsPaused@EffectImpl@Cyan@@UEBA_NXZ
+?IsPaused@EffectImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140dfd260h
+    jmp rax
+
+PUBLIC ?GetUnk7@EffectImpl@Cyan@@UEBA_NXZ
+?GetUnk7@EffectImpl@Cyan@@UEBA_NXZ:
+    mov rax, 0140dfd270h
+    jmp rax
+
+PUBLIC ?Pause@EffectImpl@Cyan@@UEAAXXZ
+?Pause@EffectImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140dfd280h
+    jmp rax
+
+PUBLIC ?Resume@EffectImpl@Cyan@@UEAAXXZ
+?Resume@EffectImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140dfd3c0h
+    jmp rax
+
+PUBLIC ?SetAlpha@EffectImpl@Cyan@@UEAAXE@Z
+?SetAlpha@EffectImpl@Cyan@@UEAAXE@Z:
+    mov rax, 0140dfd3f0h
+    jmp rax
+
+PUBLIC ?SetBillboardViewportID@EffectImpl@Cyan@@UEAAXI@Z
+?SetBillboardViewportID@EffectImpl@Cyan@@UEAAXI@Z:
+    mov rax, 0140dfd410h
+    jmp rax
+
+PUBLIC ?SetColor@EffectImpl@Cyan@@UEAAXUColor8@ut@csl@@@Z
+?SetColor@EffectImpl@Cyan@@UEAAXUColor8@ut@csl@@@Z:
+    mov rax, 0140dfd430h
+    jmp rax
+
+PUBLIC ?SetElementScale@EffectImpl@Cyan@@UEAAXVVector3@math@csl@@@Z
+?SetElementScale@EffectImpl@Cyan@@UEAAXVVector3@math@csl@@@Z:
+    mov rax, 0140dfd460h
+    jmp rax
+
+PUBLIC ?SetEmitRatio@EffectImpl@Cyan@@UEAAXM@Z
+?SetEmitRatio@EffectImpl@Cyan@@UEAAXM@Z:
+    mov rax, 0140dfd480h
+    jmp rax
+
+PUBLIC ?SetUnk2@EffectImpl@Cyan@@UEAAXI@Z
+?SetUnk2@EffectImpl@Cyan@@UEAAXI@Z:
+    mov rax, 0140dfd4a0h
+    jmp rax
+
+PUBLIC ?SetMatrix@EffectImpl@Cyan@@UEAAXAEBVMatrix34@math@csl@@@Z
+?SetMatrix@EffectImpl@Cyan@@UEAAXAEBVMatrix34@math@csl@@@Z:
+    mov rax, 0140dfd4c0h
+    jmp rax
+
+PUBLIC ?SetElementLifetimeScale@EffectImpl@Cyan@@UEAAXM@Z
+?SetElementLifetimeScale@EffectImpl@Cyan@@UEAAXM@Z:
+    mov rax, 0140dfd4e0h
+    jmp rax
+
+PUBLIC ?SetPlaybackSpeed@EffectImpl@Cyan@@UEAAXM@Z
+?SetPlaybackSpeed@EffectImpl@Cyan@@UEAAXM@Z:
+    mov rax, 0140dfd500h
+    jmp rax
+
+PUBLIC ?SetUnk8@EffectImpl@Cyan@@UEAAX_N@Z
+?SetUnk8@EffectImpl@Cyan@@UEAAX_N@Z:
+    mov rax, 0140dfd540h
+    jmp rax
+
+PUBLIC ?Setup@EffectImpl@Cyan@@UEAAXAEAUSetupInfo@Effect@2@@Z
+?Setup@EffectImpl@Cyan@@UEAAXAEAUSetupInfo@Effect@2@@Z:
+    mov rax, 0140dfd550h
+    jmp rax
+
+PUBLIC ?SetVisibility@EffectImpl@Cyan@@UEAAX_N@Z
+?SetVisibility@EffectImpl@Cyan@@UEAAX_N@Z:
+    mov rax, 0140dfd5e0h
+    jmp rax
+
+PUBLIC ?SetViewMask@EffectImpl@Cyan@@UEAAXI@Z
+?SetViewMask@EffectImpl@Cyan@@UEAAXI@Z:
+    mov rax, 0140dfd620h
+    jmp rax
+
+PUBLIC ?Start@EffectImpl@Cyan@@UEAAXXZ
+?Start@EffectImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140dfd640h
+    jmp rax
+
+PUBLIC ?Step@EffectImpl@Cyan@@UEAAXXZ
+?Step@EffectImpl@Cyan@@UEAAXXZ:
+    mov rax, 0140dfd670h
+    jmp rax
+
+PUBLIC ?Stop@EffectImpl@Cyan@@UEAAX_N@Z
+?Stop@EffectImpl@Cyan@@UEAAX_N@Z:
+    mov rax, 0140dfd6a0h
+    jmp rax
+
+PUBLIC ?CreateAnimCtrl@Emitter@Cyan@@QEAAPEAVAnimCtrl@System@2@AEBV?$PtrData@UAnimationParam@Resource@Cyan@@@Resource@2@I@Z
+?CreateAnimCtrl@Emitter@Cyan@@QEAAPEAVAnimCtrl@System@2@AEBV?$PtrData@UAnimationParam@Resource@Cyan@@@Resource@2@I@Z:
+    mov rax, 0140dfd780h
+    jmp rax
+
+PUBLIC ??0?$LinkPool@VEffectHandle@Cyan@@$0CA@@System@Cyan@@AEAA@XZ
+??0?$LinkPool@VEffectHandle@Cyan@@$0CA@@System@Cyan@@AEAA@XZ:
+    mov rax, 0140dfd950h
+    jmp rax
+
+PUBLIC ??_DAliveState@Emitter@Cyan@@QEAAXXZ
+??_DAliveState@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfe2b0h
+    jmp rax
+
+PUBLIC ??_DWaitingState@Emitter@Cyan@@QEAAXXZ
+??_DWaitingState@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfe2e0h
+    jmp rax
+
+PUBLIC ??_DDeadState@Emitter@Cyan@@QEAAXXZ
+??_DDeadState@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfe2e0h
+    jmp rax
+
+PUBLIC ??_DEmitter@Cyan@@QEAAXXZ
+??_DEmitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfe310h
+    jmp rax
+
+PUBLIC ??_DFSMEmitter@Emitter@Cyan@@QEAAXXZ
+??_DFSMEmitter@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfe430h
+    jmp rax
+
+PUBLIC ?CalcLocalMatrix@Emitter@Cyan@@QEAAXXZ
+?CalcLocalMatrix@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfecf0h
+    jmp rax
+
+PUBLIC ?GetState@Emitter@Cyan@@UEAAPEAVFSMState@System@2@I@Z
+?GetState@Emitter@Cyan@@UEAAPEAVFSMState@System@2@I@Z:
+    mov rax, 0140dffd70h
+    jmp rax
+
+PUBLIC ?DeleteAllAnimation@Emitter@Cyan@@QEAAXXZ
+?DeleteAllAnimation@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dffda0h
+    jmp rax
+
+PUBLIC ?DeleteAllElements@Emitter@Cyan@@QEAAXXZ
+?DeleteAllElements@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140dfff70h
+    jmp rax
+
+PUBLIC ?UnkFunc8@Emitter@Cyan@@UEAAXM@Z
+?UnkFunc8@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e00750h
+    jmp rax
+
+PUBLIC ?EmitElements2@Emitter@Cyan@@UEAAXM@Z
+?EmitElements2@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e007d0h
+    jmp rax
+
+PUBLIC ?EmitElements@Emitter@Cyan@@UEAAXM@Z
+?EmitElements@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e00a50h
+    jmp rax
+
+PUBLIC ?EntryElement@Emitter@Cyan@@QEAAXPEAVElement@2@@Z
+?EntryElement@Emitter@Cyan@@QEAAXPEAVElement@2@@Z:
+    mov rax, 0140e011f0h
+    jmp rax
+
+PUBLIC ?GetMatrix@Emitter@Cyan@@QEBA?AVMatrix34@math@csl@@XZ
+?GetMatrix@Emitter@Cyan@@QEBA?AVMatrix34@math@csl@@XZ:
+    mov rax, 0140e01680h
+    jmp rax
+
+PUBLIC ?InitEmitter@Emitter@Cyan@@UEAAX_N@Z
+?InitEmitter@Emitter@Cyan@@UEAAX_N@Z:
+    mov rax, 0140e01740h
+    jmp rax
+
+PUBLIC ?OnEnter@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?OnEnter@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e02ec0h
+    jmp rax
+
+PUBLIC ?OnEnter@DeadState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?OnEnter@DeadState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e02ed0h
+    jmp rax
+
+PUBLIC ?OnExit@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?OnExit@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e02fd0h
+    jmp rax
+
+PUBLIC ?OnUpdate@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?OnUpdate@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e02fe0h
+    jmp rax
+
+PUBLIC ?OnUpdate@WaitingState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?OnUpdate@WaitingState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e030f0h
+    jmp rax
+
+PUBLIC ?PrepareRender@Emitter@Cyan@@UEAAXPEAVRenderer@Graphics@2@AEBVDeviceContainer@42@@Z
+?PrepareRender@Emitter@Cyan@@UEAAXPEAVRenderer@Graphics@2@AEBVDeviceContainer@42@@Z:
+    mov rax, 0140e03380h
+    jmp rax
+
+PUBLIC ?UnkFunc3@Emitter@Cyan@@UEAA_KPEAX@Z
+?UnkFunc3@Emitter@Cyan@@UEAA_KPEAX@Z:
+    mov rax, 0140e03510h
+    jmp rax
+
+PUBLIC ?Process@Emitter@Cyan@@UEAAXM@Z
+?Process@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e03920h
+    jmp rax
+
+PUBLIC ?ProcessEmitter@Emitter@Cyan@@UEAAXM@Z
+?ProcessEmitter@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e039c0h
+    jmp rax
+
+PUBLIC ?DeleteAllChildren@Emitter@Cyan@@QEAAXXZ
+?DeleteAllChildren@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140e03b00h
+    jmp rax
+
+PUBLIC ?Reset@Emitter@Cyan@@UEAAXPEBUEmitterParam@Resource@2@@Z
+?Reset@Emitter@Cyan@@UEAAXPEBUEmitterParam@Resource@2@@Z:
+    mov rax, 0140e03c80h
+    jmp rax
+
+PUBLIC ?SetAlpha@Emitter@Cyan@@QEAAXD@Z
+?SetAlpha@Emitter@Cyan@@QEAAXD@Z:
+    mov rax, 0140e046b0h
+    jmp rax
+
+PUBLIC ?SetColor@Emitter@Cyan@@QEAAXUColor8@ut@csl@@@Z
+?SetColor@Emitter@Cyan@@QEAAXUColor8@ut@csl@@@Z:
+    mov rax, 0140e04710h
+    jmp rax
+
+PUBLIC ?SetElementScale@Emitter@Cyan@@QEAAXAEBVVector3@math@csl@@@Z
+?SetElementScale@Emitter@Cyan@@QEAAXAEBVVector3@math@csl@@@Z:
+    mov rax, 0140e04780h
+    jmp rax
+
+PUBLIC ?SetEmitRatio@Emitter@Cyan@@QEAAXM@Z
+?SetEmitRatio@Emitter@Cyan@@QEAAXM@Z:
+    mov rax, 0140e047e0h
+    jmp rax
+
+PUBLIC ?SetMatrix@Emitter@Cyan@@QEAAXAEBVMatrix34@math@csl@@@Z
+?SetMatrix@Emitter@Cyan@@QEAAXAEBVMatrix34@math@csl@@@Z:
+    mov rax, 0140e048b0h
+    jmp rax
+
+PUBLIC ?UnkFunc1@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z
+?UnkFunc1@AliveState@Emitter@Cyan@@UEAAXPEAVFSMContext@System@3@@Z:
+    mov rax, 0140e05370h
+    jmp rax
+
+PUBLIC ?ProcessAnimations@Emitter@Cyan@@QEAAXM@Z
+?ProcessAnimations@Emitter@Cyan@@QEAAXM@Z:
+    mov rax, 0140e056c0h
+    jmp rax
+
+PUBLIC ?UnkFunc2@Emitter@Cyan@@UEAA_KM@Z
+?UnkFunc2@Emitter@Cyan@@UEAA_KM@Z:
+    mov rax, 0140e05b50h
+    jmp rax
+
+PUBLIC ?UnkFunc9@Emitter@Cyan@@UEAAXPEAX@Z
+?UnkFunc9@Emitter@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140e05d30h
+    jmp rax
+
+PUBLIC ?UpdateEmitter@Emitter@Cyan@@UEAAXM@Z
+?UpdateEmitter@Emitter@Cyan@@UEAAXM@Z:
+    mov rax, 0140e05d80h
+    jmp rax
+
+PUBLIC ?RandomizeStartAndEndAngles@Emitter@Cyan@@QEAAXXZ
+?RandomizeStartAndEndAngles@Emitter@Cyan@@QEAAXXZ:
+    mov rax, 0140e06d50h
+    jmp rax
+
+PUBLIC ?GetState@EmitterGpu@Cyan@@UEAAPEAVFSMState@System@2@I@Z
+?GetState@EmitterGpu@Cyan@@UEAAPEAVFSMState@System@2@I@Z:
+    mov rax, 0140e076e0h
+    jmp rax
+
+PUBLIC ?EmitElements2@EmitterGpu@Cyan@@UEAAXM@Z
+?EmitElements2@EmitterGpu@Cyan@@UEAAXM@Z:
+    mov rax, 0140e07960h
+    jmp rax
+
+PUBLIC ?EmitElements@EmitterGpu@Cyan@@UEAAXM@Z
+?EmitElements@EmitterGpu@Cyan@@UEAAXM@Z:
+    mov rax, 0140e07ae0h
+    jmp rax
+
+PUBLIC ?PrepareRender@EmitterGpu@Cyan@@UEAAXPEAVRenderer@Graphics@2@AEBVDeviceContainer@42@@Z
+?PrepareRender@EmitterGpu@Cyan@@UEAAXPEAVRenderer@Graphics@2@AEBVDeviceContainer@42@@Z:
+    mov rax, 0140e080a0h
+    jmp rax
+
+PUBLIC ?UnkFunc3@EmitterGpu@Cyan@@UEAA_KPEAX@Z
+?UnkFunc3@EmitterGpu@Cyan@@UEAA_KPEAX@Z:
+    mov rax, 0140e08240h
+    jmp rax
+
+PUBLIC ?ProcessEmitter@EmitterGpu@Cyan@@UEAAXM@Z
+?ProcessEmitter@EmitterGpu@Cyan@@UEAAXM@Z:
+    mov rax, 0140e08280h
+    jmp rax
+
+PUBLIC ?UnkFunc9@EmitterGpu@Cyan@@UEAAXPEAX@Z
+?UnkFunc9@EmitterGpu@Cyan@@UEAAXPEAX@Z:
+    mov rax, 0140e083a0h
+    jmp rax
+
+PUBLIC ?UpdateEmitter@EmitterGpu@Cyan@@UEAAXM@Z
+?UpdateEmitter@EmitterGpu@Cyan@@UEAAXM@Z:
+    mov rax, 0140e084a0h
+    jmp rax
+
+PUBLIC ??4EmitterDecl@Graphics@Cyan@@QEAAAEAU012@AEBU012@@Z
+??4EmitterDecl@Graphics@Cyan@@QEAAAEAU012@AEBU012@@Z:
+    mov rax, 0140e0b2e0h
+    jmp rax
+
+PUBLIC ??0Element@Cyan@@QEAA@PEAVEmitter@1@PEBUElementParam@Resource@1@@Z
+??0Element@Cyan@@QEAA@PEAVEmitter@1@PEBUElementParam@Resource@1@@Z:
+    mov rax, 0140e0ea90h
+    jmp rax
+
+PUBLIC ??_DElement@Cyan@@QEAAXXZ
+??_DElement@Cyan@@QEAAXXZ:
+    mov rax, 0140e0ed30h
+    jmp rax
+
+PUBLIC ?CalcInitVelocity@Element@Cyan@@QEAAXAEBVVector3@math@csl@@00@Z
+?CalcInitVelocity@Element@Cyan@@QEAAXAEBVVector3@math@csl@@00@Z:
+    mov rax, 0140e0f0b0h
+    jmp rax
+
+PUBLIC ?CalcSphericalVector@Element@Cyan@@SAXPEAVVector3@math@csl@@PEAVRandom@System@2@@Z
+?CalcSphericalVector@Element@Cyan@@SAXPEAVVector3@math@csl@@PEAVRandom@System@2@@Z:
+    mov rax, 0140e0f6e0h
+    jmp rax
+
+PUBLIC ?CalcTexcoordImpl@Element@Cyan@@QEAAXMPEBUTextureParam@Resource@2@PEAU_Texcoord@12@PEAVMatrix23@2@PEAM3I@Z
+?CalcTexcoordImpl@Element@Cyan@@QEAAXMPEBUTextureParam@Resource@2@PEAU_Texcoord@12@PEAVMatrix23@2@PEAM3I@Z:
+    mov rax, 0140e0fb30h
+    jmp rax
+
+PUBLIC ?GetHistoricalStripeBufferSize@Element@Cyan@@UEBAHXZ
+?GetHistoricalStripeBufferSize@Element@Cyan@@UEBAHXZ:
+    mov rax, 0140e10700h
+    jmp rax
+
+PUBLIC ?GetHistoricalStripeBufferSize@Particle@Elements@Cyan@@UEBAHXZ
+?GetHistoricalStripeBufferSize@Particle@Elements@Cyan@@UEBAHXZ:
+    mov rax, 0140e10700h
+    jmp rax
+
+PUBLIC ?Process@Element@Cyan@@UEAAXMPEAV12@@Z
+?Process@Element@Cyan@@UEAAXMPEAV12@@Z:
+    mov rax, 0140e109e0h
+    jmp rax
+
+PUBLIC ?UpdateChildren@Element@Cyan@@UEAAXM@Z
+?UpdateChildren@Element@Cyan@@UEAAXM@Z:
+    mov rax, 0140e10a00h
+    jmp rax
+
+PUBLIC ?UpdateChildren@Particle@Elements@Cyan@@UEAAXM@Z
+?UpdateChildren@Particle@Elements@Cyan@@UEAAXM@Z:
+    mov rax, 0140e10a00h
+    jmp rax
+
+PUBLIC ?UpdatePattern@Element@Cyan@@QEAAXMPEBUTextureParam@Resource@2@IPEAM1@Z
+?UpdatePattern@Element@Cyan@@QEAAXMPEBUTextureParam@Resource@2@IPEAM1@Z:
+    mov rax, 0140e10aa0h
+    jmp rax
+
+PUBLIC ??0AnimCtrl@System@Cyan@@QEAA@PEBUAnimationParam@Resource@2@AEBUCreateParam@012@@Z
+??0AnimCtrl@System@Cyan@@QEAA@PEBUAnimationParam@Resource@2@AEBUCreateParam@012@@Z:
+    mov rax, 0140e115b0h
+    jmp rax
+
+PUBLIC ?GetCurveNum@AnimCtrl@System@Cyan@@QEBAIXZ
+?GetCurveNum@AnimCtrl@System@Cyan@@QEBAIXZ:
+    mov rax, 0140e11610h
+    jmp rax
+
+PUBLIC ?GetValue@AnimCtrl@System@Cyan@@QEBAMH@Z
+?GetValue@AnimCtrl@System@Cyan@@QEBAMH@Z:
+    mov rax, 0140e11790h
+    jmp rax
+
+PUBLIC ?GetValues@AnimCtrl@System@Cyan@@QEBAIPEAMH@Z
+?GetValues@AnimCtrl@System@Cyan@@QEBAIPEAMH@Z:
+    mov rax, 0140e117b0h
+    jmp rax
+
+PUBLIC ?GetValuesJittered@AnimCtrl@System@Cyan@@QEBAXPEAUJitteredValue@Resource@3@@Z
+?GetValuesJittered@AnimCtrl@System@Cyan@@QEBAXPEAUJitteredValue@Resource@3@@Z:
+    mov rax, 0140e11860h
+    jmp rax
+
+PUBLIC ?Update@AnimCtrl@System@Cyan@@QEAAXM@Z
+?Update@AnimCtrl@System@Cyan@@QEAAXM@Z:
+    mov rax, 0140e128c0h
+    jmp rax
+
+PUBLIC ?UpdateJittered@AnimCtrl@System@Cyan@@QEAAXM@Z
+?UpdateJittered@AnimCtrl@System@Cyan@@QEAAXM@Z:
+    mov rax, 0140e12b30h
+    jmp rax
+
+PUBLIC ??0EmissionPoint@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionPoint@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e12de0h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionPoint@Cyan@@UEAA_NXZ
+?EmitElement@EmissionPoint@Cyan@@UEAA_NXZ:
+    mov rax, 0140e12e10h
+    jmp rax
+
+PUBLIC ??0EmissionSphere@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionSphere@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e12ef0h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionSphere@Cyan@@UEAA_NXZ
+?EmitElement@EmissionSphere@Cyan@@UEAA_NXZ:
+    mov rax, 0140e12f20h
+    jmp rax
+
+PUBLIC ??0EmissionDisc@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionDisc@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e13420h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionDisc@Cyan@@UEAA_NXZ
+?EmitElement@EmissionDisc@Cyan@@UEAA_NXZ:
+    mov rax, 0140e13450h
+    jmp rax
+
+PUBLIC ??0EmissionCylinder@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionCylinder@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e13790h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionCylinder@Cyan@@UEAA_NXZ
+?EmitElement@EmissionCylinder@Cyan@@UEAA_NXZ:
+    mov rax, 0140e137c0h
+    jmp rax
+
+PUBLIC ??0EmissionLine@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionLine@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e13ba0h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionLine@Cyan@@UEAA_NXZ
+?EmitElement@EmissionLine@Cyan@@UEAA_NXZ:
+    mov rax, 0140e13bd0h
+    jmp rax
+
+PUBLIC ??0EmissionTorus@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionTorus@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e14070h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionTorus@Cyan@@UEAA_NXZ
+?EmitElement@EmissionTorus@Cyan@@UEAA_NXZ:
+    mov rax, 0140e140a0h
+    jmp rax
+
+PUBLIC ??0EmissionCube@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionCube@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e157b0h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionCube@Cyan@@UEAA_NXZ
+?EmitElement@EmissionCube@Cyan@@UEAA_NXZ:
+    mov rax, 0140e157e0h
+    jmp rax
+
+PUBLIC ?CalcSize@HistoricalStripe@Cyan@@SAII@Z
+?CalcSize@HistoricalStripe@Cyan@@SAII@Z:
+    mov rax, 0140e1c530h
+    jmp rax
+
+PUBLIC ??0EmissionBase@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionBase@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 0140e1dd70h
+    jmp rax
+
+PUBLIC ?EntryElement@EmissionBase@Cyan@@QEAA_NPEAUEmitParam@2@PEBUElementParam@Resource@2@@Z
+?EntryElement@EmissionBase@Cyan@@QEAA_NPEAUEmitParam@2@PEBUElementParam@Resource@2@@Z:
+    mov rax, 0140e1ddf0h
+    jmp rax
+
+PUBLIC ??0Particle@Elements@Cyan@@QEAA@PEAVEmitter@2@PEBUElementParam@Resource@2@PEBUEmitParam@2@@Z
+??0Particle@Elements@Cyan@@QEAA@PEAVEmitter@2@PEBUElementParam@Resource@2@PEBUEmitParam@2@@Z:
+    mov rax, 0140e1ec20h
+    jmp rax
+
+PUBLIC ??_DParticle@Elements@Cyan@@QEAAXXZ
+??_DParticle@Elements@Cyan@@QEAAXXZ:
+    mov rax, 0140e1ece0h
+    jmp rax
+
+PUBLIC ?CalcField@Particle@Elements@Cyan@@QEAAXMPEAVVector3@math@csl@@0@Z
+?CalcField@Particle@Elements@Cyan@@QEAAXMPEAVVector3@math@csl@@0@Z:
+    mov rax, 0140e1f8a0h
+    jmp rax
+
+PUBLIC ?CalcFieldRandom@Particle@Elements@Cyan@@QEAAXPEAUFieldArgs@23@AEBVVector3@math@csl@@1AEBVMatrix34@67@_N@Z
+?CalcFieldRandom@Particle@Elements@Cyan@@QEAAXPEAUFieldArgs@23@AEBVVector3@math@csl@@1AEBVMatrix34@67@_N@Z:
+    mov rax, 0140e208e0h
+    jmp rax
+
+PUBLIC ?InitColor@Element@Cyan@@QEAAXPEAVRandom@System@2@@Z
+?InitColor@Element@Cyan@@QEAAXPEAVRandom@System@2@@Z:
+    mov rax, 0140e21fe0h
+    jmp rax
+
+PUBLIC ?InitDirection@Particle@Elements@Cyan@@QEAAXPEAVRandom@System@3@@Z
+?InitDirection@Particle@Elements@Cyan@@QEAAXPEAVRandom@System@3@@Z:
+    mov rax, 0140e22780h
+    jmp rax
+
+PUBLIC ?InitParameter@Particle@Elements@Cyan@@UEAAXXZ
+?InitParameter@Particle@Elements@Cyan@@UEAAXXZ:
+    mov rax, 0140e22ca0h
+    jmp rax
+
+PUBLIC ?InitScale@Particle@Elements@Cyan@@QEAAXPEAVRandom@System@3@@Z
+?InitScale@Particle@Elements@Cyan@@QEAAXPEAVRandom@System@3@@Z:
+    mov rax, 0140e23400h
+    jmp rax
+
+PUBLIC ?PrepareRender@Particle@Elements@Cyan@@UEAAXPEAVRenderer@Graphics@3@PEAVEffectObject@53@@Z
+?PrepareRender@Particle@Elements@Cyan@@UEAAXPEAVRenderer@Graphics@3@PEAVEffectObject@53@@Z:
+    mov rax, 0140e239e0h
+    jmp rax
+
+PUBLIC ?Process@Particle@Elements@Cyan@@UEAAXMPEAVElement@3@@Z
+?Process@Particle@Elements@Cyan@@UEAAXMPEAVElement@3@@Z:
+    mov rax, 0140e23ff0h
+    jmp rax
+
+PUBLIC ?Update@Particle@Elements@Cyan@@UEAAXMPEAVElement@3@@Z
+?Update@Particle@Elements@Cyan@@UEAAXMPEAVElement@3@@Z:
+    mov rax, 0140e24570h
     jmp rax
 
 PUBLIC ??0RenderTargetReference@needle@hh@@QEAA@PEAVRenderTarget@12@@Z
@@ -66052,17 +67842,17 @@ PUBLIC ?GetDepthStencil@RenderTargetManager@needle@hh@@QEBAPEAVRenderTarget@23@A
 
 PUBLIC ?GetRenderTargetHeight@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z
 ?GetRenderTargetHeight@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z:
-    mov rax, 0140e345d0h
+    mov rax, 0140e343b0h
+    jmp rax
+
+PUBLIC ?GetRenderTargetWidth@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z
+?GetRenderTargetWidth@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z:
+    mov rax, 0140e34420h
     jmp rax
 
 PUBLIC ?GetRenderTargetView@RenderTargetManager@needle@hh@@QEBAPEAVTexture@23@AEBURenderTargetReference@23@@Z
 ?GetRenderTargetView@RenderTargetManager@needle@hh@@QEBAPEAVTexture@23@AEBURenderTargetReference@23@@Z:
     mov rax, 0140e34660h
-    jmp rax
-
-PUBLIC ?GetRenderTargetWidth@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z
-?GetRenderTargetWidth@RenderTargetManager@needle@hh@@QEBAIAEBURenderTargetReference@23@@Z:
-    mov rax, 0140e34680h
     jmp rax
 
 PUBLIC ?GetRenderTargetManager@SupportFX@needle@hh@@QEBAPEAVRenderTargetManager@23@XZ
@@ -66435,19 +68225,9 @@ PUBLIC ??1NeedleRefcountObject@needle@hh@@UEAA@XZ
     mov rax, 0140ed65b0h
     jmp rax
 
-PUBLIC ?AddRef@NeedleRefcountObject@needle@hh@@IEAAXXZ
-?AddRef@NeedleRefcountObject@needle@hh@@IEAAXXZ:
-    mov rax, 0140ed6600h
-    jmp rax
-
 PUBLIC ?AddRef@NeedleRefcountObject@needle@hh@@QEAAXXZ
 ?AddRef@NeedleRefcountObject@needle@hh@@QEAAXXZ:
     mov rax, 0140ed6600h
-    jmp rax
-
-PUBLIC ?Release@NeedleRefcountObject@needle@hh@@IEAAXXZ
-?Release@NeedleRefcountObject@needle@hh@@IEAAXXZ:
-    mov rax, 0140ed6610h
     jmp rax
 
 PUBLIC ?Release@NeedleRefcountObject@needle@hh@@QEAAXXZ
@@ -66457,11 +68237,6 @@ PUBLIC ?Release@NeedleRefcountObject@needle@hh@@QEAAXXZ
 
 PUBLIC ?GetInputElementCount@VertexLayoutImpl@ImplDX11@needle@hh@@UEBA_KXZ
 ?GetInputElementCount@VertexLayoutImpl@ImplDX11@needle@hh@@UEBA_KXZ:
-    mov rax, 0140ed6630h
-    jmp rax
-
-PUBLIC ?ReleasePostDestroyInternal@NeedleRefcountObject@needle@hh@@MEAAXXZ
-?ReleasePostDestroyInternal@NeedleRefcountObject@needle@hh@@MEAAXXZ:
     mov rax, 0140ed6630h
     jmp rax
 
@@ -66493,6 +68268,11 @@ PUBLIC ??_DCNameIDObjectStatic@needle@hh@@QEAAXXZ
 PUBLIC ?RegisterUniqueObject@CNameIDObject@needle@hh@@SAPEAV123@PEBDPEAV123@@Z
 ?RegisterUniqueObject@CNameIDObject@needle@hh@@SAPEAV123@PEBDPEAV123@@Z:
     mov rax, 0140ed6a20h
+    jmp rax
+
+PUBLIC ?ReleasePostDestroyInternal@NeedleRefcountObject@needle@hh@@MEAAXXZ
+?ReleasePostDestroyInternal@NeedleRefcountObject@needle@hh@@MEAAXXZ:
+    mov rax, 0140ed6c40h
     jmp rax
 
 PUBLIC ??0CScratchMemoryContext@needle@hh@@QEAA@AEAV012@_N@Z
@@ -67093,6 +68873,11 @@ PUBLIC ?InitializeAnimation@Layer@SurfRide@@AEAAXXZ
 PUBLIC ?CreateCast@Layer@SurfRide@@AEAAXHPEAVCast@2@@Z
 ?CreateCast@Layer@SurfRide@@AEAAXHPEAVCast@2@@Z:
     mov rax, 0140f40bf0h
+    jmp rax
+
+PUBLIC ?Is3D@Layer@SurfRide@@QEAA_NXZ
+?Is3D@Layer@SurfRide@@QEAA_NXZ:
+    mov rax, 0140f40e40h
     jmp rax
 
 PUBLIC ?SetCurrentFrame@Layer@SurfRide@@QEAAXM@Z
@@ -67830,6 +69615,11 @@ PUBLIC ?Vector3Dot@math@csl@@YAMVVector3@12@0@Z
     mov rax, 0140f4f270h
     jmp rax
 
+PUBLIC ?Vector3Normalize@math@csl@@YAXAEBVVector3@12@PEAV312@@Z
+?Vector3Normalize@math@csl@@YAXAEBVVector3@12@PEAV312@@Z:
+    mov rax, 0140f4f4f0h
+    jmp rax
+
 PUBLIC ?CreateOrthogonalProjectionMatrix@math@csl@@YA?AVMatrix44@12@MMMMMM@Z
 ?CreateOrthogonalProjectionMatrix@math@csl@@YA?AVMatrix44@12@MMMMMM@Z:
     mov rax, 0140f51fb0h
@@ -67845,14 +69635,49 @@ PUBLIC ?DistanceSq@Cylinder@geom@csl@@AEBAMAEBVVector3@math@3@PEAM@Z
     mov rax, 0140f535e0h
     jmp rax
 
+PUBLIC ??_DHeapBase@fnd@csl@@QEAAXXZ
+??_DHeapBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f53dc0h
+    jmp rax
+
+PUBLIC ??_DSystemAllocator@HeapBase@fnd@csl@@QEAAXXZ
+??_DSystemAllocator@HeapBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f53ec0h
+    jmp rax
+
+PUBLIC ?Alloc@SystemAllocator@HeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?Alloc@SystemAllocator@HeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 0140f541a0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@HeapBase@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@HeapBase@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140f545a0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@FreeListHeapCommonBase@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@FreeListHeapCommonBase@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140f545a0h
+    jmp rax
+
+PUBLIC ??0TlsfHeapBase@fnd@csl@@QEAA@PEBD@Z
+??0TlsfHeapBase@fnd@csl@@QEAA@PEBD@Z:
+    mov rax, 0140f55510h
+    jmp rax
+
+PUBLIC ??_DTlsfHeapBase@fnd@csl@@QEAAXXZ
+??_DTlsfHeapBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f55690h
+    jmp rax
+
 PUBLIC ?Alloc@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z
 ?Alloc@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z:
     mov rax, 0140f55970h
     jmp rax
 
-PUBLIC ?UnkFunc25@HeapBase@fnd@csl@@UEAAXXZ
-?UnkFunc25@HeapBase@fnd@csl@@UEAAXXZ:
-    mov rax, 0140f559d0h
+PUBLIC ?Alloc@TlsfHeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?Alloc@TlsfHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 0140f55970h
     jmp rax
 
 PUBLIC ?Free@TlsfHeapBase@fnd@csl@@UEAAXPEAX@Z
@@ -67880,19 +69705,14 @@ PUBLIC ?GetStatistics@TlsfHeapBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z
     mov rax, 0140f56430h
     jmp rax
 
-PUBLIC ?ForEachAllocatedBlock@TlsfHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
-?ForEachAllocatedBlock@TlsfHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
+PUBLIC ?UnkFunc18@TlsfHeapBase@fnd@csl@@UEAA_JXZ
+?UnkFunc18@TlsfHeapBase@fnd@csl@@UEAA_JXZ:
     mov rax, 0140f564c0h
     jmp rax
 
-PUBLIC ?Unlock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ
-?Unlock@?$TlsfHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXXZ:
-    mov rax, 0140f56560h
-    jmp rax
-
-PUBLIC ?UnkFunc24@HeapBase@fnd@csl@@UEAA_NXZ
-?UnkFunc24@HeapBase@fnd@csl@@UEAA_NXZ:
-    mov rax, 0140f56560h
+PUBLIC ?GetRuntimeTypeInfo@TlsfHeapBase@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@TlsfHeapBase@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140f56540h
     jmp rax
 
 PUBLIC ?SetDebugFillOnAlloc@HeapBase@fnd@csl@@UEAAX_N@Z
@@ -67900,13 +69720,18 @@ PUBLIC ?SetDebugFillOnAlloc@HeapBase@fnd@csl@@UEAAX_N@Z
     mov rax, 0140f571b0h
     jmp rax
 
-PUBLIC ?SetDebugFillOnFree@HeapBase@fnd@csl@@UEAAX_N@Z
-?SetDebugFillOnFree@HeapBase@fnd@csl@@UEAAX_N@Z:
+PUBLIC ?ForEachAllocatedBlock@TlsfHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
+?ForEachAllocatedBlock@TlsfHeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
     mov rax, 0140f571b0h
     jmp rax
 
 PUBLIC ?SetDebugUnk@HeapBase@fnd@csl@@UEAAX_N@Z
 ?SetDebugUnk@HeapBase@fnd@csl@@UEAAX_N@Z:
+    mov rax, 0140f572a0h
+    jmp rax
+
+PUBLIC ?ForEachUnkBlock@HeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
+?ForEachUnkBlock@HeapBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
     mov rax, 0140f572a0h
     jmp rax
 
@@ -67960,14 +69785,119 @@ PUBLIC ?Intersection@math@csl@@YA_NAEBVVector3@12@AEBVSphere@geom@2@@Z
     mov rax, 0140f5b2a0h
     jmp rax
 
+PUBLIC ??0FreeListHeapBase@fnd@csl@@QEAA@PEBD@Z
+??0FreeListHeapBase@fnd@csl@@QEAA@PEBD@Z:
+    mov rax, 0140f5bba0h
+    jmp rax
+
+PUBLIC ??0FreeListHeapCommonBase@fnd@csl@@QEAA@PEBD@Z
+??0FreeListHeapCommonBase@fnd@csl@@QEAA@PEBD@Z:
+    mov rax, 0140f5bc20h
+    jmp rax
+
+PUBLIC ??_DFreeListHeapBase@fnd@csl@@QEAAXXZ
+??_DFreeListHeapBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f5bd10h
+    jmp rax
+
+PUBLIC ??_DFreeListHeapCommonBase@fnd@csl@@QEAAXXZ
+??_DFreeListHeapCommonBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f5bda0h
+    jmp rax
+
+PUBLIC ?AllocBottom@FreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?AllocBottom@FreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 0140f5beb0h
+    jmp rax
+
+PUBLIC ?AllocBottom@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAPEAX_K0@Z
+?AllocBottom@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAPEAX_K0@Z:
+    mov rax, 0140f5beb0h
+    jmp rax
+
+PUBLIC ?GetBlockSize@FreeListHeapCommonBase@fnd@csl@@UEBA_KPEAX@Z
+?GetBlockSize@FreeListHeapCommonBase@fnd@csl@@UEBA_KPEAX@Z:
+    mov rax, 0140f5c4c0h
+    jmp rax
+
+PUBLIC ?GetStatistics@FreeListHeapCommonBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z
+?GetStatistics@FreeListHeapCommonBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z:
+    mov rax, 0140f5c4d0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@FreeListHeapBase@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@FreeListHeapBase@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140f5c540h
+    jmp rax
+
+PUBLIC ?IsIn@FreeListLikeHeapBase@fnd@csl@@UEBA_NPEAX@Z
+?IsIn@FreeListLikeHeapBase@fnd@csl@@UEBA_NPEAX@Z:
+    mov rax, 0140f5c930h
+    jmp rax
+
+PUBLIC ?SetDebugFillOnFree@HeapBase@fnd@csl@@UEAAX_N@Z
+?SetDebugFillOnFree@HeapBase@fnd@csl@@UEAAX_N@Z:
+    mov rax, 0140f5cb20h
+    jmp rax
+
+PUBLIC ?ForEachAllocatedBlock@FreeListHeapCommonBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z
+?ForEachAllocatedBlock@FreeListHeapCommonBase@fnd@csl@@UEAA_NAEAVMemoryBlockFunction@23@@Z:
+    mov rax, 0140f5cb20h
+    jmp rax
+
+PUBLIC ??0OptimizedFreeListHeapBase@fnd@csl@@QEAA@PEBD@Z
+??0OptimizedFreeListHeapBase@fnd@csl@@QEAA@PEBD@Z:
+    mov rax, 0140f5cb90h
+    jmp rax
+
+PUBLIC ??_DOptimizedFreeListHeapBase@fnd@csl@@QEAAXXZ
+??_DOptimizedFreeListHeapBase@fnd@csl@@QEAAXXZ:
+    mov rax, 0140f5cf70h
+    jmp rax
+
 PUBLIC ?AllocBottom@OptimizedFreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z
 ?AllocBottom@OptimizedFreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 0140f5d0d0h
+    jmp rax
+
+PUBLIC ?AllocBottom@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z
+?AllocBottom@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z:
     mov rax, 0140f5d0d0h
     jmp rax
 
 PUBLIC ?Free@OptimizedFreeListHeapBase@fnd@csl@@UEAAXPEAX@Z
 ?Free@OptimizedFreeListHeapBase@fnd@csl@@UEAAXPEAX@Z:
     mov rax, 0140f5d370h
+    jmp rax
+
+PUBLIC ?Free@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXPEAX@Z
+?Free@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAXPEAX@Z:
+    mov rax, 0140f5d370h
+    jmp rax
+
+PUBLIC ?GetBlockSize@OptimizedFreeListHeapBase@fnd@csl@@UEBA_KPEAX@Z
+?GetBlockSize@OptimizedFreeListHeapBase@fnd@csl@@UEBA_KPEAX@Z:
+    mov rax, 0140f5d3e0h
+    jmp rax
+
+PUBLIC ?GetTotalAllocateCount@OptimizedFreeListHeapBase@fnd@csl@@UEBAIXZ
+?GetTotalAllocateCount@OptimizedFreeListHeapBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140f5d4d0h
+    jmp rax
+
+PUBLIC ?GetCurrentAllocateCount@OptimizedFreeListHeapBase@fnd@csl@@UEBAIXZ
+?GetCurrentAllocateCount@OptimizedFreeListHeapBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140f5d540h
+    jmp rax
+
+PUBLIC ?GetStatistics@OptimizedFreeListHeapBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z
+?GetStatistics@OptimizedFreeListHeapBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z:
+    mov rax, 0140f5d5b0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@OptimizedFreeListHeapBase@fnd@csl@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@OptimizedFreeListHeapBase@fnd@csl@@UEBAPEAXXZ:
+    mov rax, 0140f5d5f0h
     jmp rax
 
 PUBLIC ?NativeFromBig16@ut@csl@@YAXPEAXPEBXH@Z
@@ -68465,21 +70395,6 @@ PUBLIC ?UnkFunc2@Reflect@SurfRide@@UEAA_JXZ
     mov rax, 0140f9a14ch
     jmp rax
 
-PUBLIC ??_DDvNodeBase@dv@hh@@QEAAXXZ
-??_DDvNodeBase@dv@hh@@QEAAXXZ:
-    mov rax, 0140f9a14ch
-    jmp rax
-
-PUBLIC ?EE_UnkFunc1@EventEnvironment@evt@app@@UEAA_NXZ
-?EE_UnkFunc1@EventEnvironment@evt@app@@UEAA_NXZ:
-    mov rax, 0140f9a14ch
-    jmp rax
-
-PUBLIC ?EE_UnkFunc2@EventEnvironment@evt@app@@UEAA_NXZ
-?EE_UnkFunc2@EventEnvironment@evt@app@@UEAA_NXZ:
-    mov rax, 0140f9a14ch
-    jmp rax
-
 PUBLIC ?UnkFunc1@PlayerEffect@player@app@@UEAA_KXZ
 ?UnkFunc1@PlayerEffect@player@app@@UEAA_KXZ:
     mov rax, 0140f9a14ch
@@ -68547,6 +70462,21 @@ PUBLIC ?IsFileByPath@IFileSystem@fnd@hh@@UEAA_NPEBD@Z
 
 PUBLIC ?IsDirectoryByPath@IFileSystem@fnd@hh@@UEAA_NPEBD@Z
 ?IsDirectoryByPath@IFileSystem@fnd@hh@@UEAA_NPEBD@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ??_DDvNodeBase@dv@hh@@QEAAXXZ
+??_DDvNodeBase@dv@hh@@QEAAXXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?EE_UnkFunc1@EventEnvironment@evt@app@@UEAA_NXZ
+?EE_UnkFunc1@EventEnvironment@evt@app@@UEAA_NXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?EE_UnkFunc2@EventEnvironment@evt@app@@UEAA_NXZ
+?EE_UnkFunc2@EventEnvironment@evt@app@@UEAA_NXZ:
     mov rax, 0140f9a14ch
     jmp rax
 
@@ -68987,6 +70917,66 @@ PUBLIC ?ISMP_UnkFunc4@ISkeletalMeshPose@gfx@hh@@UEAA_KXZ
 
 PUBLIC ?ISMP_UnkFunc5@ISkeletalMeshPose@gfx@hh@@UEAA_KXZ
 ?ISMP_UnkFunc5@ISkeletalMeshPose@gfx@hh@@UEAA_KXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?Alloc@HeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?Alloc@HeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?Free@HeapBase@fnd@csl@@UEAAXPEAX@Z
+?Free@HeapBase@fnd@csl@@UEAAXPEAX@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetHeapTypeName@HeapBase@fnd@csl@@UEBAPEBDXZ
+?GetHeapTypeName@HeapBase@fnd@csl@@UEBAPEBDXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?IsIn@HeapBase@fnd@csl@@UEBA_NPEAX@Z
+?IsIn@HeapBase@fnd@csl@@UEBA_NPEAX@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetBlockSize@HeapBase@fnd@csl@@UEBA_KPEAX@Z
+?GetBlockSize@HeapBase@fnd@csl@@UEBA_KPEAX@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetStatistics@HeapBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z
+?GetStatistics@HeapBase@fnd@csl@@UEBAXAEAUHeapStatistics@23@@Z:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetBufferTop@HeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferTop@HeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetBufferEnd@HeapBase@fnd@csl@@UEBA_KXZ
+?GetBufferEnd@HeapBase@fnd@csl@@UEBA_KXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetCurrentAllocateCount@HeapBase@fnd@csl@@UEBAIXZ
+?GetCurrentAllocateCount@HeapBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?GetTotalAllocateCount@HeapBase@fnd@csl@@UEBAIXZ
+?GetTotalAllocateCount@HeapBase@fnd@csl@@UEBAIXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionBase@Cyan@@UEAA_NXZ
+?EmitElement@EmissionBase@Cyan@@UEAA_NXZ:
+    mov rax, 0140f9a14ch
+    jmp rax
+
+PUBLIC ?InitParameter@Element@Cyan@@UEAAXXZ
+?InitParameter@Element@Cyan@@UEAAXXZ:
     mov rax, 0140f9a14ch
     jmp rax
 
@@ -88330,6 +90320,11 @@ PUBLIC ?singletonInitNode@GameLocale@game@app@@0VSingletonInitNode@fnd@hh@@B
     mov rax, 0142915100h
     jmp rax
 
+PUBLIC ?gameObjectClass@BakeCameraAnimation@game@app@@0VGameObjectClass@2hh@@B
+?gameObjectClass@BakeCameraAnimation@game@app@@0VGameObjectClass@2hh@@B:
+    mov rax, 0142915130h
+    jmp rax
+
 PUBLIC ?gameObjectClass@ObjMovieEncoder@app@@0VGameObjectClass@game@hh@@B
 ?gameObjectClass@ObjMovieEncoder@app@@0VGameObjectClass@game@hh@@B:
     mov rax, 01429151f0h
@@ -88913,11 +90908,6 @@ PUBLIC ?componentClass@GOCCharacterController2@physics@app@@0VGOComponentClass@g
 PUBLIC ?typeInfo@ResPointcloudCollision@physics@app@@0UResourceTypeInfo@fnd@hh@@B
 ?typeInfo@ResPointcloudCollision@physics@app@@0UResourceTypeInfo@fnd@hh@@B:
     mov rax, 01429205b0h
-    jmp rax
-
-PUBLIC ?gameObjectClass@Shadow@player@app@@0VGameObjectClass@game@hh@@B
-?gameObjectClass@Shadow@player@app@@0VGameObjectClass@game@hh@@B:
-    mov rax, 0142920610h
     jmp rax
 
 PUBLIC ?gameObjectClass@ObjHomingEffect@player@app@@0VGameObjectClass@game@hh@@B
@@ -89595,6 +91585,11 @@ PUBLIC ?componentClass@GOCCollisionQuery@gocs@heur@@0VGOComponentClass@game@hh@@
     mov rax, 014292b110h
     jmp rax
 
+PUBLIC ?typeInfo@ResPhysicsMeshBullet@physics@hh@@0UResourceTypeInfo@fnd@3@B
+?typeInfo@ResPhysicsMeshBullet@physics@hh@@0UResourceTypeInfo@fnd@3@B:
+    mov rax, 014292b348h
+    jmp rax
+
 PUBLIC ?typeInfo@ResSoftBody@resources@heur@@0UResourceTypeInfo@fnd@hh@@B
 ?typeInfo@ResSoftBody@resources@heur@@0UResourceTypeInfo@fnd@hh@@B:
     mov rax, 014292b380h
@@ -89602,6 +91597,11 @@ PUBLIC ?typeInfo@ResSoftBody@resources@heur@@0UResourceTypeInfo@fnd@hh@@B
 
 PUBLIC ?typeInfo@ResHeightField@resources@heur@@0UResourceTypeInfo@fnd@hh@@B
 ?typeInfo@ResHeightField@resources@heur@@0UResourceTypeInfo@fnd@hh@@B:
+    mov rax, 014292b3a8h
+    jmp rax
+
+PUBLIC ?typeInfo@ResHeightField@physics@hh@@0UResourceTypeInfo@fnd@3@B
+?typeInfo@ResHeightField@physics@hh@@0UResourceTypeInfo@fnd@3@B:
     mov rax, 014292b3a8h
     jmp rax
 
@@ -91245,39 +93245,9 @@ PUBLIC ?stateDesc@Top@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429a56d0h
     jmp rax
 
-PUBLIC ?stateDesc@Normal@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Normal@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a56f0h
-    jmp rax
-
-PUBLIC ?stateDesc@Dash@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dash@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a5710h
-    jmp rax
-
-PUBLIC ?stateDesc@Lockon@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Lockon@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a5730h
-    jmp rax
-
 PUBLIC ?stateDesc@Wall@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Wall@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429a5750h
-    jmp rax
-
-PUBLIC ?stateDesc@Loop@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Loop@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a5770h
-    jmp rax
-
-PUBLIC ?stateDesc@Battle@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Battle@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a5790h
-    jmp rax
-
-PUBLIC ?stateDesc@Surf@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Surf@StandardCameraState@camera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429a57b0h
     jmp rax
 
 PUBLIC ?rflClass@BossBiolizardSpawner@rfl@heur@@2VRflClass@fnd@hh@@B
@@ -96935,21 +98905,6 @@ PUBLIC ?stateDesc@StageTop@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@
     mov rax, 01429bbfb0h
     jmp rax
 
-PUBLIC ?stateDesc@Build@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Build@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bbfd0h
-    jmp rax
-
-PUBLIC ?stateDesc@BuildLevel@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BuildLevel@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bbff0h
-    jmp rax
-
-PUBLIC ?stateDesc@DestroyLevel@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DestroyLevel@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc010h
-    jmp rax
-
 PUBLIC ?stateDesc@PlayTop@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@PlayTop@State@GameModeBakeNavMeshStage@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bc030h
@@ -96970,39 +98925,9 @@ PUBLIC ?stateDesc@StageTop@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bc130h
     jmp rax
 
-PUBLIC ?stateDesc@Build@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Build@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc150h
-    jmp rax
-
-PUBLIC ?stateDesc@BuildLevel@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BuildLevel@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc170h
-    jmp rax
-
-PUBLIC ?stateDesc@DestroyLevel@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DestroyLevel@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc190h
-    jmp rax
-
 PUBLIC ?stateDesc@PlayTop@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@PlayTop@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bc1b0h
-    jmp rax
-
-PUBLIC ?stateDesc@Standby@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Standby@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc1d0h
-    jmp rax
-
-PUBLIC ?stateDesc@PreLoad@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PreLoad@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc1f0h
-    jmp rax
-
-PUBLIC ?stateDesc@Play@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Play@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc210h
     jmp rax
 
 PUBLIC ?stateDesc@PostPlay@State@GameModeDevEvent@game@app@@0VStateDesc@ut@hh@@B
@@ -97015,99 +98940,9 @@ PUBLIC ?stateDesc@UITestRoot@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bc2e8h
     jmp rax
 
-PUBLIC ?stateDesc@TopMenuCollection@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TopMenuCollection@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc308h
-    jmp rax
-
-PUBLIC ?stateDesc@TopMenuUITest@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TopMenuUITest@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc328h
-    jmp rax
-
-PUBLIC ?stateDesc@ArtMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ArtMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc348h
-    jmp rax
-
-PUBLIC ?stateDesc@MovieMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovieMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc368h
-    jmp rax
-
-PUBLIC ?stateDesc@SoundMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SoundMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc388h
-    jmp rax
-
-PUBLIC ?stateDesc@CharaMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CharaMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc3a8h
-    jmp rax
-
-PUBLIC ?stateDesc@HistoryMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@HistoryMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc3c8h
-    jmp rax
-
-PUBLIC ?stateDesc@NoteMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@NoteMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc3e8h
-    jmp rax
-
-PUBLIC ?stateDesc@ResultMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ResultMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc408h
-    jmp rax
-
-PUBLIC ?stateDesc@ResultChallengeMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ResultChallengeMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc428h
-    jmp rax
-
-PUBLIC ?stateDesc@WindowTest@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@WindowTest@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc448h
-    jmp rax
-
-PUBLIC ?stateDesc@OptionMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@OptionMenu@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc468h
-    jmp rax
-
-PUBLIC ?stateDesc@ChangeLanguage@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChangeLanguage@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc488h
-    jmp rax
-
-PUBLIC ?stateDesc@BossName@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BossName@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc4a8h
-    jmp rax
-
-PUBLIC ?stateDesc@DPowerName@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DPowerName@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc4c8h
-    jmp rax
-
 PUBLIC ?stateDesc@StageFade@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StageFade@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bc4e8h
-    jmp rax
-
-PUBLIC ?stateDesc@InputPoint@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@InputPoint@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc508h
-    jmp rax
-
-PUBLIC ?stateDesc@ItemPoint@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ItemPoint@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc528h
-    jmp rax
-
-PUBLIC ?stateDesc@PointTimer@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PointTimer@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc548h
     jmp rax
 
 PUBLIC ?stateDesc@PointRingCount@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
@@ -97115,39 +98950,9 @@ PUBLIC ?stateDesc@PointRingCount@State@GameModeUITest@game@app@@0VStateDesc@ut@h
     mov rax, 01429bc568h
     jmp rax
 
-PUBLIC ?stateDesc@TargetNavi@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TargetNavi@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc588h
-    jmp rax
-
-PUBLIC ?stateDesc@EventPauseSkip@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@EventPauseSkip@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc5a8h
-    jmp rax
-
-PUBLIC ?stateDesc@Announce@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Announce@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc5c8h
-    jmp rax
-
 PUBLIC ?stateDesc@InputObjectGuide@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@InputObjectGuide@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bc5e8h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowCursor@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowCursor@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc608h
-    jmp rax
-
-PUBLIC ?stateDesc@TimeRecovery@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TimeRecovery@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc628h
-    jmp rax
-
-PUBLIC ?stateDesc@Quit@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Quit@State@GameModeUITest@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc648h
     jmp rax
 
 PUBLIC ?instance@?$Singleton@VDebugCameraManager@game@hh@@@fnd@csl@@2PEAVDebugCameraManager@game@hh@@EA
@@ -97160,99 +98965,9 @@ PUBLIC ?stateDesc@StageTop@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bc960h
     jmp rax
 
-PUBLIC ?stateDesc@Build@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Build@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc980h
-    jmp rax
-
-PUBLIC ?stateDesc@BuildLevel@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@BuildLevel@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc9a0h
-    jmp rax
-
-PUBLIC ?stateDesc@RebuildLevel@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RebuildLevel@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc9c0h
-    jmp rax
-
-PUBLIC ?stateDesc@DestroyLevel@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@DestroyLevel@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bc9e0h
-    jmp rax
-
-PUBLIC ?stateDesc@PlayTop@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PlayTop@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bca00h
-    jmp rax
-
-PUBLIC ?stateDesc@Play@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Play@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bca20h
-    jmp rax
-
-PUBLIC ?stateDesc@Pause@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Pause@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bca40h
-    jmp rax
-
-PUBLIC ?stateDesc@PauseMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PauseMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bca60h
-    jmp rax
-
-PUBLIC ?stateDesc@PauseGame@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PauseGame@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bca80h
-    jmp rax
-
-PUBLIC ?stateDesc@OptionMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@OptionMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcaa0h
-    jmp rax
-
-PUBLIC ?stateDesc@Retry@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Retry@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcac0h
-    jmp rax
-
-PUBLIC ?stateDesc@RetryFromMiss@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RetryFromMiss@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcae0h
-    jmp rax
-
-PUBLIC ?stateDesc@RetryFromMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RetryFromMenu@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcb00h
-    jmp rax
-
-PUBLIC ?stateDesc@GameEditor@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@GameEditor@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcb20h
-    jmp rax
-
-PUBLIC ?stateDesc@Finish@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Finish@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcb40h
-    jmp rax
-
 PUBLIC ?stateDesc@Result@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Result@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bcb60h
-    jmp rax
-
-PUBLIC ?stateDesc@DebugWarp@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DebugWarp@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcb80h
-    jmp rax
-
-PUBLIC ?stateDesc@InsertMovie@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@InsertMovie@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcba0h
-    jmp rax
-
-PUBLIC ?stateDesc@Warp@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Warp@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcbc0h
     jmp rax
 
 PUBLIC ?stateDesc@ChallengeResult@State@GameModeStage@game@app@@0VStateDesc@ut@hh@@B
@@ -97265,39 +98980,9 @@ PUBLIC ?stateDesc@TitleRoot@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bcc58h
     jmp rax
 
-PUBLIC ?stateDesc@ThanksPlayingMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ThanksPlayingMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcc78h
-    jmp rax
-
-PUBLIC ?stateDesc@TitleTopMenu@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@TitleTopMenu@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcc98h
-    jmp rax
-
-PUBLIC ?stateDesc@TitleSelectMenu@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@TitleSelectMenu@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bccb8h
-    jmp rax
-
 PUBLIC ?stateDesc@Prologue@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Prologue@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bccd8h
-    jmp rax
-
-PUBLIC ?stateDesc@SpecialMovie@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SpecialMovie@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bccf8h
-    jmp rax
-
-PUBLIC ?stateDesc@OptionMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@OptionMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcd18h
-    jmp rax
-
-PUBLIC ?stateDesc@RankingMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RankingMenu@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcd38h
     jmp rax
 
 PUBLIC ?stateDesc@ChangeLanguage@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
@@ -97305,89 +98990,9 @@ PUBLIC ?stateDesc@ChangeLanguage@State@GameModeTitle@game@app@@0VStateDesc@ut@hh
     mov rax, 01429bcd58h
     jmp rax
 
-PUBLIC ?stateDesc@Quit@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Quit@State@GameModeTitle@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcd78h
-    jmp rax
-
 PUBLIC ?stateDesc@StageTop@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StageTop@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bce50h
-    jmp rax
-
-PUBLIC ?stateDesc@Build@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Build@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bce70h
-    jmp rax
-
-PUBLIC ?stateDesc@BuildLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BuildLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bce90h
-    jmp rax
-
-PUBLIC ?stateDesc@RebuildLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RebuildLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bceb0h
-    jmp rax
-
-PUBLIC ?stateDesc@DestroyLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DestroyLevel@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bced0h
-    jmp rax
-
-PUBLIC ?stateDesc@PlayTop@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PlayTop@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcef0h
-    jmp rax
-
-PUBLIC ?stateDesc@Play@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Play@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcf10h
-    jmp rax
-
-PUBLIC ?stateDesc@TransitStage@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TransitStage@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcf30h
-    jmp rax
-
-PUBLIC ?stateDesc@Pause@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Pause@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcf50h
-    jmp rax
-
-PUBLIC ?stateDesc@PauseMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PauseMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcf70h
-    jmp rax
-
-PUBLIC ?stateDesc@PauseGame@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PauseGame@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcf90h
-    jmp rax
-
-PUBLIC ?stateDesc@OptionMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@OptionMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcfb0h
-    jmp rax
-
-PUBLIC ?stateDesc@CollectionBegin@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CollectionBegin@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcfd0h
-    jmp rax
-
-PUBLIC ?stateDesc@CollectionEnd@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CollectionEnd@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bcff0h
-    jmp rax
-
-PUBLIC ?stateDesc@CollectionMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CollectionMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd010h
-    jmp rax
-
-PUBLIC ?stateDesc@CollectionExitWindow@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CollectionExitWindow@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd030h
     jmp rax
 
 PUBLIC ?stateDesc@Retry@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
@@ -97395,39 +99000,9 @@ PUBLIC ?stateDesc@Retry@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bd050h
     jmp rax
 
-PUBLIC ?stateDesc@RetryFromMiss@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RetryFromMiss@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd070h
-    jmp rax
-
-PUBLIC ?stateDesc@RetryFromMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RetryFromMenu@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd090h
-    jmp rax
-
-PUBLIC ?stateDesc@GameEditor@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@GameEditor@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd0b0h
-    jmp rax
-
 PUBLIC ?stateDesc@MenuToGate@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@MenuToGate@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bd0d0h
-    jmp rax
-
-PUBLIC ?stateDesc@StageInfo@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StageInfo@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd0f0h
-    jmp rax
-
-PUBLIC ?stateDesc@ChallengeInfo@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChallengeInfo@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd110h
-    jmp rax
-
-PUBLIC ?stateDesc@DebugWarp@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DebugWarp@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bd130h
     jmp rax
 
 PUBLIC ?stateDesc@InsertMovie@State@GameModeWhiteSpace@game@app@@0VStateDesc@ut@hh@@B
@@ -97520,199 +99095,14 @@ PUBLIC ?stateDesc@AIStateNone@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bdac8h
     jmp rax
 
-PUBLIC ?stateDesc@AIStateAttacking@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateAttacking@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdae8h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateFighting@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateFighting@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdb08h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateGuarding@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateGuarding@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdb28h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateIdle@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateIdle@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdb48h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateIdleFocusToTarget@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateIdleFocusToTarget@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdb68h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateFlyToTarget@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateFlyToTarget@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdb88h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMove@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMove@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdba8h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMoveAround@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMoveAround@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdbc8h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMoveInCamera@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMoveInCamera@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdbe8h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMoveSearch@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMoveSearch@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdc08h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMoveToTargetByNavMesh@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMoveToTargetByNavMesh@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdc48h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMovePath@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMovePath@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdc68h
-    jmp rax
-
-PUBLIC ?stateDesc@AIStateMoveToTarget@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AIStateMoveToTarget@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdc88h
-    jmp rax
-
 PUBLIC ?stateDesc@StartEvent@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StartEvent@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bdfa8h
     jmp rax
 
-PUBLIC ?stateDesc@Init@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Init@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdfc8h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bdfe8h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCheck@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCheck@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be008h
-    jmp rax
-
-PUBLIC ?stateDesc@YRotAttackBase@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@YRotAttackBase@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be028h
-    jmp rax
-
-PUBLIC ?stateDesc@YRotAttackHead@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@YRotAttackHead@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be048h
-    jmp rax
-
-PUBLIC ?stateDesc@YRotAttackHead@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@YRotAttackHead@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be048h
-    jmp rax
-
-PUBLIC ?stateDesc@YRotAttackTail@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@YRotAttackTail@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be068h
-    jmp rax
-
-PUBLIC ?stateDesc@YRotAttackTail@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@YRotAttackTail@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be068h
-    jmp rax
-
-PUBLIC ?stateDesc@EnergyBall@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@EnergyBall@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be088h
-    jmp rax
-
-PUBLIC ?stateDesc@EnergyBall@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@EnergyBall@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be088h
-    jmp rax
-
-PUBLIC ?stateDesc@BodyPress@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@BodyPress@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be0a8h
-    jmp rax
-
-PUBLIC ?stateDesc@BodyPress@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BodyPress@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be0a8h
-    jmp rax
-
-PUBLIC ?stateDesc@HandAttack@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@HandAttack@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be0c8h
-    jmp rax
-
-PUBLIC ?stateDesc@HandAttackTriple@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@HandAttackTriple@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be0e8h
-    jmp rax
-
-PUBLIC ?stateDesc@JumpAttack@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@JumpAttack@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be108h
-    jmp rax
-
-PUBLIC ?stateDesc@RoeHandDamaged@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RoeHandDamaged@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be128h
-    jmp rax
-
-PUBLIC ?stateDesc@RoeHandDamagedTimeStop@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@RoeHandDamagedTimeStop@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be148h
-    jmp rax
-
-PUBLIC ?stateDesc@RoeHandDamagedTimeStop@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RoeHandDamagedTimeStop@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be148h
-    jmp rax
-
-PUBLIC ?stateDesc@RoeHandRepair@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@RoeHandRepair@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be168h
-    jmp rax
-
-PUBLIC ?stateDesc@RoeHandRepair@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RoeHandRepair@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be168h
-    jmp rax
-
-PUBLIC ?stateDesc@GiantIkura@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@GiantIkura@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be188h
-    jmp rax
-
 PUBLIC ?stateDesc@HomingIkura@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@HomingIkura@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429be1a8h
-    jmp rax
-
-PUBLIC ?stateDesc@Down@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Down@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be1c8h
-    jmp rax
-
-PUBLIC ?stateDesc@DownEnd@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DownEnd@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be1e8h
-    jmp rax
-
-PUBLIC ?stateDesc@DownWall@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DownWall@BossBiolizardState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be208h
     jmp rax
 
 PUBLIC ?stateDesc@Damaged@BossBiolizardState@app@@0VStateDesc@ut@hh@@B
@@ -97735,159 +99125,9 @@ PUBLIC ?stateDesc@StartEvent@BossMephilesState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429be578h
     jmp rax
 
-PUBLIC ?stateDesc@ChangePhase@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChangePhase@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be598h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be5b8h
-    jmp rax
-
-PUBLIC ?stateDesc@Init@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Init@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be5d8h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCheck@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCheck@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be5f8h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowMoveVertical@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowMoveVertical@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be618h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowMoveHorizontal@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowMoveHorizontal@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be638h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowWallHit@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowWallHit@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be658h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowObjHit@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowObjHit@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be678h
-    jmp rax
-
-PUBLIC ?stateDesc@DBlowReturn@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DBlowReturn@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be698h
-    jmp rax
-
-PUBLIC ?stateDesc@DamageRush@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamageRush@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be6b8h
-    jmp rax
-
-PUBLIC ?stateDesc@DamageRushFinish@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamageRushFinish@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be6d8h
-    jmp rax
-
-PUBLIC ?stateDesc@DamageSpear@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamageSpear@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be6f8h
-    jmp rax
-
-PUBLIC ?stateDesc@DamageGuard@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamageGuard@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be718h
-    jmp rax
-
-PUBLIC ?stateDesc@DamageEscapeWarp@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamageEscapeWarp@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be738h
-    jmp rax
-
-PUBLIC ?stateDesc@WarpMove@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@WarpMove@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be758h
-    jmp rax
-
 PUBLIC ?stateDesc@Phase1Idle@BossMephilesState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Phase1Idle@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429be778h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be798h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaHide@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaHide@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be7b8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaHideAtkMinion@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaHideAtkMinion@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be7d8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaHideAtkBlade@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaHideAtkBlade@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be7f8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaHideAtkDemon@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaHideAtkDemon@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be818h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AmoebaEnd@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AmoebaEnd@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be838h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1CounterAtk@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1CounterAtk@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be858h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Idle@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Idle@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be878h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Demon@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Demon@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be898h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2DemonHideBreak@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2DemonHideBreak@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be8b8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2DemonIdle@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2DemonIdle@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be8d8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2DemonHideStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2DemonHideStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be8f8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2FakerStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2FakerStart@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be918h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2FakerIdle@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2FakerIdle@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be938h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2FakerAttack@BossMephilesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2FakerAttack@BossMephilesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429be958h
     jmp rax
 
 PUBLIC ?stateDesc@StartEvent@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
@@ -97895,99 +99135,9 @@ PUBLIC ?stateDesc@StartEvent@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429bed58h
     jmp rax
 
-PUBLIC ?stateDesc@ChangePhase@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChangePhase@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bed78h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bed98h
-    jmp rax
-
-PUBLIC ?stateDesc@Init@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Init@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bedb8h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCheck@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCheck@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bedd8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Idle@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Idle@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bedf8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Move@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Move@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bee18h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Rush@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Rush@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bee38h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Damage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Damage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bee58h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Leave@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Leave@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bee78h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AttackMissile@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AttackMissile@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bee98h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AttackTail@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AttackTail@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429beeb8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1SelfRecover@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1SelfRecover@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429beed8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1TimeStop@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1TimeStop@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429beef8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1PhotonDash@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1PhotonDash@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bef18h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Idle@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Idle@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bef38h
-    jmp rax
-
 PUBLIC ?stateDesc@Phase2Damage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Phase2Damage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bef58h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2AttackMissile@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackMissile@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bef78h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2AttackShot@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackShot@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bef98h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2AttackMine@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackMine@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429befb8h
     jmp rax
 
 PUBLIC ?stateDesc@Phase2RingPop@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
@@ -97995,99 +99145,9 @@ PUBLIC ?stateDesc@Phase2RingPop@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429befd8h
     jmp rax
 
-PUBLIC ?stateDesc@Phase2AttackNormalThrowing@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackNormalThrowing@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429beff8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2AttackBigThrowing@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackBigThrowing@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf018h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2EventDamage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2EventDamage@BossMetaloverloadState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf038h
-    jmp rax
-
 PUBLIC ?stateDesc@Wait@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Wait@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bf8a8h
-    jmp rax
-
-PUBLIC ?stateDesc@StartEvent@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StartEvent@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf8c8h
-    jmp rax
-
-PUBLIC ?stateDesc@Init@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Init@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf8e8h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCheck@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCheck@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf908h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf928h
-    jmp rax
-
-PUBLIC ?stateDesc@GameOver@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@GameOver@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf948h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleIdle@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleIdle@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf968h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleMove@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleMove@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf988h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleAmoebaMultiRain@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleAmoebaMultiRain@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf9a8h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleWingTornado@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleWingTornado@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf9c8h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleSplashBlow@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleSplashBlow@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bf9e8h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleDamage@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleDamage@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfa08h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleStun@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleStun@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfa28h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleDown@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleDown@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfa48h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleRush@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleRush@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfa68h
-    jmp rax
-
-PUBLIC ?stateDesc@BattleDBlow@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BattleDBlow@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfa88h
     jmp rax
 
 PUBLIC ?stateDesc@BattleHitSplashBlow@BossPerfectblackdoomFinalState@app@@0VStateDesc@ut@hh@@B
@@ -98098,81 +99158,6 @@ PUBLIC ?stateDesc@BattleHitSplashBlow@BossPerfectblackdoomFinalState@app@@0VStat
 PUBLIC ?stateDesc@StartEvent@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StartEvent@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429bfb48h
-    jmp rax
-
-PUBLIC ?stateDesc@ChangePhase@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChangePhase@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfb68h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfb88h
-    jmp rax
-
-PUBLIC ?stateDesc@Init@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Init@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfba8h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCheck@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCheck@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfbc8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Idle@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Idle@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfbe8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Move@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Move@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfc08h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1StartMotion@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1StartMotion@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfc28h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Damage@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Damage@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfc48h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1Rush@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1Rush@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfc68h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AttackMeteoriteBeam@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AttackMeteoriteBeam@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfc88h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase1AttackMeteoriteHockey@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase1AttackMeteoriteHockey@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfca8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Idle@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Idle@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfcc8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Damage@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Damage@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfce8h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2Rush@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2Rush@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfd08h
-    jmp rax
-
-PUBLIC ?stateDesc@Phase2AttackFireBeam@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Phase2AttackFireBeam@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429bfd28h
     jmp rax
 
 PUBLIC ?stateDesc@Phase2AttackFireBomb@BossPerfectblackdoomState@app@@0VStateDesc@ut@hh@@B
@@ -98210,39 +99195,9 @@ PUBLIC ?stateDesc@Idle@EnemyBeesState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1410h
     jmp rax
 
-PUBLIC ?stateDesc@Appear@EnemyBeesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyBeesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1430h
-    jmp rax
-
-PUBLIC ?stateDesc@Move@EnemyBeesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Move@EnemyBeesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1450h
-    jmp rax
-
-PUBLIC ?stateDesc@Disappear@EnemyBeesState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Disappear@EnemyBeesState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1470h
-    jmp rax
-
 PUBLIC ?stateDesc@Idling@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Idling@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c14e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Respawn@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Respawn@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1500h
-    jmp rax
-
-PUBLIC ?stateDesc@SpawnDistSpace@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SpawnDistSpace@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1520h
-    jmp rax
-
-PUBLIC ?stateDesc@MovePrepara@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovePrepara@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1540h
     jmp rax
 
 PUBLIC ?stateDesc@MovingBase@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
@@ -98250,39 +99205,9 @@ PUBLIC ?stateDesc@MovingBase@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1560h
     jmp rax
 
-PUBLIC ?stateDesc@MovingFixed@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovingFixed@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1580h
-    jmp rax
-
-PUBLIC ?stateDesc@MovingTwoPoint@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovingTwoPoint@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c15a0h
-    jmp rax
-
-PUBLIC ?stateDesc@MovingOnPath@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovingOnPath@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c15c0h
-    jmp rax
-
 PUBLIC ?stateDesc@Attack@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Attack@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c15e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Barrier@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Barrier@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1600h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1620h
-    jmp rax
-
-PUBLIC ?stateDesc@Dying@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dying@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1640h
     jmp rax
 
 PUBLIC ?stateDesc@DyingTimeStop@EnemyBeetleState@app@@0VStateDesc@ut@hh@@B
@@ -98300,59 +99225,14 @@ PUBLIC ?stateDesc@EventIdle@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c16c0h
     jmp rax
 
-PUBLIC ?stateDesc@Respawn@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Respawn@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c16e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Search@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Search@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1700h
-    jmp rax
-
-PUBLIC ?stateDesc@SearchIdle@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SearchIdle@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1720h
-    jmp rax
-
 PUBLIC ?stateDesc@SearchMove@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@SearchMove@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c1740h
     jmp rax
 
-PUBLIC ?stateDesc@TurnAround@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TurnAround@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1760h
-    jmp rax
-
-PUBLIC ?stateDesc@TurnTarget@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TurnTarget@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1780h
-    jmp rax
-
-PUBLIC ?stateDesc@TurnEscapePoint@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TurnEscapePoint@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c17a0h
-    jmp rax
-
 PUBLIC ?stateDesc@Approach@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Approach@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c17c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Straight@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Straight@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c17e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Attack@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Attack@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1800h
-    jmp rax
-
-PUBLIC ?stateDesc@Escape@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Escape@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1820h
     jmp rax
 
 PUBLIC ?stateDesc@Stun@EnemyBeetonFCState@app@@0VStateDesc@ut@hh@@B
@@ -98370,39 +99250,9 @@ PUBLIC ?stateDesc@Create@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1898h
     jmp rax
 
-PUBLIC ?stateDesc@Idle@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c18b8h
-    jmp rax
-
-PUBLIC ?stateDesc@Search@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Search@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c18d8h
-    jmp rax
-
-PUBLIC ?stateDesc@Found@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Found@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c18f8h
-    jmp rax
-
 PUBLIC ?stateDesc@BeamAttack@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@BeamAttack@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c1918h
-    jmp rax
-
-PUBLIC ?stateDesc@TentacleAttack@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TentacleAttack@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1938h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1958h
-    jmp rax
-
-PUBLIC ?stateDesc@Division@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Division@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1978h
     jmp rax
 
 PUBLIC ?stateDesc@WaitAfterDivision@EnemyChaosflyState@app@@0VStateDesc@ut@hh@@B
@@ -98425,81 +99275,6 @@ PUBLIC ?stateDesc@Create@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1a30h
     jmp rax
 
-PUBLIC ?stateDesc@Idle@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1a50h
-    jmp rax
-
-PUBLIC ?stateDesc@Move@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Move@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1a70h
-    jmp rax
-
-PUBLIC ?stateDesc@jumpAttack@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@jumpAttack@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1a90h
-    jmp rax
-
-PUBLIC ?stateDesc@Blow@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blow@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1ab0h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyChaosflycellState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1ad0h
-    jmp rax
-
-PUBLIC ?stateDesc@Create@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Create@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1af0h
-    jmp rax
-
-PUBLIC ?stateDesc@Idle@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1b10h
-    jmp rax
-
-PUBLIC ?stateDesc@Search@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Search@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1b30h
-    jmp rax
-
-PUBLIC ?stateDesc@Found@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Found@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1b50h
-    jmp rax
-
-PUBLIC ?stateDesc@BeamAttack@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BeamAttack@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1b70h
-    jmp rax
-
-PUBLIC ?stateDesc@TentacleAttack@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TentacleAttack@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1b90h
-    jmp rax
-
-PUBLIC ?stateDesc@Guard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Guard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1bb0h
-    jmp rax
-
-PUBLIC ?stateDesc@BounceBackWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BounceBackWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1bd0h
-    jmp rax
-
-PUBLIC ?stateDesc@TentacleAttackWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TentacleAttackWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1bf0h
-    jmp rax
-
-PUBLIC ?stateDesc@StunWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunWhileGuard@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1c10h
-    jmp rax
-
 PUBLIC ?stateDesc@Stun@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Stun@EnemyChaospillarState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c1c30h
@@ -98520,99 +99295,9 @@ PUBLIC ?stateDesc@Appear@EnemyCometState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1cf0h
     jmp rax
 
-PUBLIC ?stateDesc@Idling@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1d10h
-    jmp rax
-
-PUBLIC ?stateDesc@Guard@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Guard@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1d30h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1d50h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1d70h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackedShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackedShockWave@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1d90h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1db0h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1dd0h
-    jmp rax
-
-PUBLIC ?stateDesc@ShotReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShotReflector@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1df0h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAway@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAway@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1e10h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAwayEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAwayEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1e30h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUp@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1e50h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1e70h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDown@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDown@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1e90h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDownEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDownEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1eb0h
-    jmp rax
-
-PUBLIC ?stateDesc@Down@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Down@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1ed0h
-    jmp rax
-
 PUBLIC ?stateDesc@RiseUp@EnemyCometState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@RiseUp@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c1ef0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1f10h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1f30h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyCometState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyCometState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1f50h
     jmp rax
 
 PUBLIC ?stateDesc@DeadImpactWall@EnemyCometState@app@@0VStateDesc@ut@hh@@B
@@ -98625,119 +99310,14 @@ PUBLIC ?stateDesc@Idling@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c1fb8h
     jmp rax
 
-PUBLIC ?stateDesc@Seeking@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Seeking@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1fd8h
-    jmp rax
-
-PUBLIC ?stateDesc@Riding@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Riding@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c1ff8h
-    jmp rax
-
-PUBLIC ?stateDesc@Rode@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Rode@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2018h
-    jmp rax
-
-PUBLIC ?stateDesc@BendBackward@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BendBackward@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2038h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2058h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2078h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackedShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackedShockWave@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2098h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c20b8h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c20d8h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackedProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackedProjectile@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c20f8h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2118h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2138h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackedTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackedTornado@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2158h
-    jmp rax
-
-PUBLIC ?stateDesc@Escape@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Escape@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2178h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAway@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAway@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2198h
-    jmp rax
-
 PUBLIC ?stateDesc@BlownAwayEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@BlownAwayEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c21b8h
     jmp rax
 
-PUBLIC ?stateDesc@BlownUp@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c21d8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c21f8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDown@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDown@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2218h
-    jmp rax
-
 PUBLIC ?stateDesc@BlownDownEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@BlownDownEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c2238h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2258h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2278h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2298h
     jmp rax
 
 PUBLIC ?stateDesc@DeadImpactWall@EnemyCoreMachoState@app@@0VStateDesc@ut@hh@@B
@@ -98750,39 +99330,9 @@ PUBLIC ?stateDesc@WaitForEvent@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c2c30h
     jmp rax
 
-PUBLIC ?stateDesc@Appear@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2c50h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2c70h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveBetweenTwoPoints@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveBetweenTwoPoints@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2c90h
-    jmp rax
-
 PUBLIC ?stateDesc@MoveOnPath@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@MoveOnPath@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c2cb0h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyCannon@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyCannon@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2cd0h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootCannon@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootCannon@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2cf0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2d10h
     jmp rax
 
 PUBLIC ?stateDesc@StunEnd@EnemyEggFlapperState@app@@0VStateDesc@ut@hh@@B
@@ -98800,21 +99350,6 @@ PUBLIC ?stateDesc@Set@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c2d88h
     jmp rax
 
-PUBLIC ?stateDesc@Idle@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2da8h
-    jmp rax
-
-PUBLIC ?stateDesc@Action@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Action@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2dc8h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2de8h
-    jmp rax
-
 PUBLIC ?stateDesc@Dead@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Dead@EnemyEggFlyerState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c2e08h
@@ -98825,39 +99360,9 @@ PUBLIC ?stateDesc@Idling@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c2e30h
     jmp rax
 
-PUBLIC ?stateDesc@Fall@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fall@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2e50h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2e70h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2e90h
-    jmp rax
-
 PUBLIC ?stateDesc@ShotRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@ShotRocketPunch@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c2eb0h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2ed0h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2ef0h
-    jmp rax
-
-PUBLIC ?stateDesc@ShotVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShotVulcan@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2f10h
     jmp rax
 
 PUBLIC ?stateDesc@RevivalArms@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
@@ -98865,39 +99370,9 @@ PUBLIC ?stateDesc@RevivalArms@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c2f30h
     jmp rax
 
-PUBLIC ?stateDesc@Stun@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2f50h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2f70h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyEggGuardianState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2f90h
-    jmp rax
-
 PUBLIC ?stateDesc@Create@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Create@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c2fc0h
-    jmp rax
-
-PUBLIC ?stateDesc@AppearanceWait@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AppearanceWait@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c2fe0h
-    jmp rax
-
-PUBLIC ?stateDesc@Appearance@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appearance@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3000h
-    jmp rax
-
-PUBLIC ?stateDesc@AppearanceMove@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AppearanceMove@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3020h
     jmp rax
 
 PUBLIC ?stateDesc@Idle@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
@@ -98905,39 +99380,9 @@ PUBLIC ?stateDesc@Idle@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3040h
     jmp rax
 
-PUBLIC ?stateDesc@Search@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Search@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3060h
-    jmp rax
-
-PUBLIC ?stateDesc@Discover@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Discover@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3080h
-    jmp rax
-
-PUBLIC ?stateDesc@Move@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Move@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c30a0h
-    jmp rax
-
 PUBLIC ?stateDesc@VulcanAttack@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@VulcanAttack@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c30c0h
-    jmp rax
-
-PUBLIC ?stateDesc@RocketAttack@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RocketAttack@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c30e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3100h
-    jmp rax
-
-PUBLIC ?stateDesc@Blown@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blown@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3120h
     jmp rax
 
 PUBLIC ?stateDesc@Dead@EnemyEggGunnerState@app@@0VStateDesc@ut@hh@@B
@@ -98950,159 +99395,9 @@ PUBLIC ?stateDesc@Hide@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3190h
     jmp rax
 
-PUBLIC ?stateDesc@Set@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Set@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c31b0h
-    jmp rax
-
-PUBLIC ?stateDesc@Idle@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c31d0h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveBetween2Points@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveBetween2Points@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c31f0h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveOnPath@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveOnPath@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3210h
-    jmp rax
-
-PUBLIC ?stateDesc@PrepareAction@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PrepareAction@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3230h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionMelee@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionMelee@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3250h
-    jmp rax
-
-PUBLIC ?stateDesc@SearchAround@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SearchAround@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3270h
-    jmp rax
-
-PUBLIC ?stateDesc@ReturnToSetPos@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReturnToSetPos@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3290h
-    jmp rax
-
-PUBLIC ?stateDesc@ActionCannon@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ActionCannon@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c32b0h
-    jmp rax
-
-PUBLIC ?stateDesc@HitSuccess@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@HitSuccess@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c32d0h
-    jmp rax
-
-PUBLIC ?stateDesc@EventAttack@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@EventAttack@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c32f0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3310h
-    jmp rax
-
-PUBLIC ?stateDesc@Blow@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blow@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3330h
-    jmp rax
-
-PUBLIC ?stateDesc@Slip@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Slip@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3350h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyEggPawnState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3370h
-    jmp rax
-
 PUBLIC ?stateDesc@Search@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Search@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c33b0h
-    jmp rax
-
-PUBLIC ?stateDesc@SearchIdle@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SearchIdle@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c33d0h
-    jmp rax
-
-PUBLIC ?stateDesc@SearchWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@SearchWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c33f0h
-    jmp rax
-
-PUBLIC ?stateDesc@TurnBack@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TurnBack@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3410h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackStart@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackStart@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3430h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackEnd@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackEnd@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3450h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackOneHandEnd@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackOneHandEnd@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3470h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackRest@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackRest@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3490h
-    jmp rax
-
-PUBLIC ?stateDesc@ChargeStart@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChargeStart@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c34b0h
-    jmp rax
-
-PUBLIC ?stateDesc@Charge@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Charge@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c34d0h
-    jmp rax
-
-PUBLIC ?stateDesc@Attack@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Attack@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c34f0h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackStand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackStand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3510h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3530h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackTurn@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackTurn@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3550h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackOneHand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackOneHand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3570h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackConst@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackConst@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3590h
     jmp rax
 
 PUBLIC ?stateDesc@AttackConstStand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
@@ -99110,39 +99405,9 @@ PUBLIC ?stateDesc@AttackConstStand@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c35b0h
     jmp rax
 
-PUBLIC ?stateDesc@AttackConstWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackConstWalk@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c35d0h
-    jmp rax
-
-PUBLIC ?stateDesc@EventWait@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@EventWait@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c35f0h
-    jmp rax
-
-PUBLIC ?stateDesc@Damage@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Damage@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3610h
-    jmp rax
-
 PUBLIC ?stateDesc@Fall@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Fall@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3630h
-    jmp rax
-
-PUBLIC ?stateDesc@Landing@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Landing@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3650h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3670h
-    jmp rax
-
-PUBLIC ?stateDesc@Geyser@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Geyser@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3690h
     jmp rax
 
 PUBLIC ?stateDesc@Blow@EnemyEggpawnFcState@app@@0VStateDesc@ut@hh@@B
@@ -99160,39 +99425,9 @@ PUBLIC ?stateDesc@Spawn@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3700h
     jmp rax
 
-PUBLIC ?stateDesc@Fall@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fall@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3720h
-    jmp rax
-
-PUBLIC ?stateDesc@Search@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Search@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3740h
-    jmp rax
-
-PUBLIC ?stateDesc@Wait@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Wait@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3760h
-    jmp rax
-
 PUBLIC ?stateDesc@Move@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Move@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3780h
-    jmp rax
-
-PUBLIC ?stateDesc@Fire@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fire@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c37a0h
-    jmp rax
-
-PUBLIC ?stateDesc@Interval@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Interval@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c37c0h
-    jmp rax
-
-PUBLIC ?stateDesc@CoolDown@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CoolDown@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c37e0h
     jmp rax
 
 PUBLIC ?stateDesc@Stun@EnemyEggTankState@app@@0VStateDesc@ut@hh@@B
@@ -99215,81 +99450,6 @@ PUBLIC ?stateDesc@Idling@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3878h
     jmp rax
 
-PUBLIC ?stateDesc@ReadyTeleportation@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyTeleportation@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3898h
-    jmp rax
-
-PUBLIC ?stateDesc@Teleportation@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Teleportation@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c38b8h
-    jmp rax
-
-PUBLIC ?stateDesc@Hiding@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Hiding@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c38d8h
-    jmp rax
-
-PUBLIC ?stateDesc@Appear@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c38f8h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyClone@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyClone@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3918h
-    jmp rax
-
-PUBLIC ?stateDesc@Cloning@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Cloning@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3938h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAway@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAway@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3958h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAwayEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAwayEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3978h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUp@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3998h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c39b8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDown@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDown@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c39d8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDownEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDownEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c39f8h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3a18h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3a38h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3a58h
-    jmp rax
-
 PUBLIC ?stateDesc@DeadImpactWall@EnemyFlashState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@DeadImpactWall@EnemyFlashState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3a78h
@@ -99300,39 +99460,9 @@ PUBLIC ?stateDesc@WaitForEvent@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh
     mov rax, 01429c3ab8h
     jmp rax
 
-PUBLIC ?stateDesc@Appear@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3ad8h
-    jmp rax
-
-PUBLIC ?stateDesc@AppearForEvent@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AppearForEvent@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3af8h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3b18h
-    jmp rax
-
 PUBLIC ?stateDesc@MoveBetweenTwoPoints@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@MoveBetweenTwoPoints@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3b38h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveOnPath@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveOnPath@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3b58h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyCannon@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyCannon@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3b78h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootCannon@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootCannon@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3b98h
     jmp rax
 
 PUBLIC ?stateDesc@Escape@EnemyGunHelicopterBigState@app@@0VStateDesc@ut@hh@@B
@@ -99350,39 +99480,9 @@ PUBLIC ?stateDesc@WaitForEvent@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@
     mov rax, 01429c3c18h
     jmp rax
 
-PUBLIC ?stateDesc@Appear@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3c38h
-    jmp rax
-
-PUBLIC ?stateDesc@AppearForEvent@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AppearForEvent@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3c58h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3c78h
-    jmp rax
-
 PUBLIC ?stateDesc@MoveBetweenTwoPoints@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@MoveBetweenTwoPoints@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3c98h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveOnPath@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveOnPath@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3cb8h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyCannon@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyCannon@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3cd8h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootCannon@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootCannon@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3cf8h
     jmp rax
 
 PUBLIC ?stateDesc@Escape@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
@@ -99390,39 +99490,9 @@ PUBLIC ?stateDesc@Escape@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3d18h
     jmp rax
 
-PUBLIC ?stateDesc@Stun@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3d38h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3d58h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyGunHelicopterSmallState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3d78h
-    jmp rax
-
 PUBLIC ?stateDesc@Hide@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Hide@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3db0h
-    jmp rax
-
-PUBLIC ?stateDesc@Idle@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3dd0h
-    jmp rax
-
-PUBLIC ?stateDesc@Notice@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Notice@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3df0h
-    jmp rax
-
-PUBLIC ?stateDesc@Sit@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Sit@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3e10h
     jmp rax
 
 PUBLIC ?stateDesc@Standup@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
@@ -99430,39 +99500,9 @@ PUBLIC ?stateDesc@Standup@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c3e30h
     jmp rax
 
-PUBLIC ?stateDesc@Fall@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fall@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3e50h
-    jmp rax
-
-PUBLIC ?stateDesc@Doomeye@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Doomeye@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3e70h
-    jmp rax
-
-PUBLIC ?stateDesc@CombatIdle@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CombatIdle@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3e90h
-    jmp rax
-
 PUBLIC ?stateDesc@Turn@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Turn@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c3eb0h
-    jmp rax
-
-PUBLIC ?stateDesc@Shot@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Shot@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3ed0h
-    jmp rax
-
-PUBLIC ?stateDesc@Lost@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Lost@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3ef0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c3f10h
     jmp rax
 
 PUBLIC ?stateDesc@Blow@EnemyGunHunterState@app@@0VStateDesc@ut@hh@@B
@@ -99485,159 +99525,9 @@ PUBLIC ?stateDesc@Waiting@EnemyManState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c4040h
     jmp rax
 
-PUBLIC ?stateDesc@Idling@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4060h
-    jmp rax
-
-PUBLIC ?stateDesc@Appear@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4080h
-    jmp rax
-
-PUBLIC ?stateDesc@Respawn@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Respawn@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c40a0h
-    jmp rax
-
-PUBLIC ?stateDesc@Moving@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Moving@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c40c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Running@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Running@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c40e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Walking@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Walking@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4100h
-    jmp rax
-
-PUBLIC ?stateDesc@Around@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Around@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4120h
-    jmp rax
-
-PUBLIC ?stateDesc@Turning@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Turning@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4140h
-    jmp rax
-
-PUBLIC ?stateDesc@Falling@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Falling@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4160h
-    jmp rax
-
-PUBLIC ?stateDesc@Landing@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Landing@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4180h
-    jmp rax
-
-PUBLIC ?stateDesc@Attacking@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Attacking@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c41a0h
-    jmp rax
-
-PUBLIC ?stateDesc@Wall@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Wall@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c41c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Wave@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Wave@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c41e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StraightWave@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StraightWave@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4200h
-    jmp rax
-
-PUBLIC ?stateDesc@DoubleLariat@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DoubleLariat@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4220h
-    jmp rax
-
 PUBLIC ?stateDesc@Rush@EnemyManState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Rush@EnemyManState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4240h
-    jmp rax
-
-PUBLIC ?stateDesc@Guarding@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Guarding@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4260h
-    jmp rax
-
-PUBLIC ?stateDesc@Seeking@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Seeking@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4280h
-    jmp rax
-
-PUBLIC ?stateDesc@Losted@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Losted@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c42a0h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackBase@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackBase@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c42c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Overturned@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Overturned@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c42e0h
-    jmp rax
-
-PUBLIC ?stateDesc@KnockedBack@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@KnockedBack@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4300h
-    jmp rax
-
-PUBLIC ?stateDesc@KnockedBackStart@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@KnockedBackStart@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4320h
-    jmp rax
-
-PUBLIC ?stateDesc@KnockedBackLoop@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@KnockedBackLoop@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4340h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4360h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUp@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4380h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpStart@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpStart@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c43a0h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpLoop@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpLoop@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c43c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Blow@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blow@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c43e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Blown@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blown@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4400h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDown@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDown@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4420h
     jmp rax
 
 PUBLIC ?stateDesc@Down@EnemyManState@app@@0VStateDesc@ut@hh@@B
@@ -99645,99 +99535,9 @@ PUBLIC ?stateDesc@Down@EnemyManState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c4440h
     jmp rax
 
-PUBLIC ?stateDesc@StandUp@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StandUp@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4460h
-    jmp rax
-
-PUBLIC ?stateDesc@DamagedSmash@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@DamagedSmash@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4480h
-    jmp rax
-
-PUBLIC ?stateDesc@Dead@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Dead@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c44a0h
-    jmp rax
-
-PUBLIC ?stateDesc@ChangeMode@EnemyManState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ChangeMode@EnemyManState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c44c0h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c44e0h
-    jmp rax
-
-PUBLIC ?stateDesc@Appear@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4500h
-    jmp rax
-
-PUBLIC ?stateDesc@Spinning@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Spinning@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4520h
-    jmp rax
-
-PUBLIC ?stateDesc@Transform@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Transform@EnemyManVisualState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4540h
-    jmp rax
-
-PUBLIC ?stateDesc@Idle@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idle@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4560h
-    jmp rax
-
-PUBLIC ?stateDesc@Move@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Move@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4580h
-    jmp rax
-
-PUBLIC ?stateDesc@Fall@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fall@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c45a0h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c45c0h
-    jmp rax
-
-PUBLIC ?stateDesc@TurnAround@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@TurnAround@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c45e0h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackStart@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackStart@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4600h
-    jmp rax
-
-PUBLIC ?stateDesc@Attack@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Attack@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4620h
-    jmp rax
-
 PUBLIC ?stateDesc@AttackDash@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@AttackDash@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4640h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackSliding@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackSliding@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4660h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackEnd@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackEnd@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4680h
-    jmp rax
-
-PUBLIC ?stateDesc@Blow@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Blow@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c46a0h
     jmp rax
 
 PUBLIC ?stateDesc@Dead@EnemyMotoraState@app@@0VStateDesc@ut@hh@@B
@@ -99750,39 +99550,9 @@ PUBLIC ?stateDesc@Hide@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c4700h
     jmp rax
 
-PUBLIC ?stateDesc@Idling@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4720h
-    jmp rax
-
-PUBLIC ?stateDesc@MovePrepara@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MovePrepara@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4740h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveGrind@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveGrind@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4760h
-    jmp rax
-
 PUBLIC ?stateDesc@Turn@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Turn@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4780h
-    jmp rax
-
-PUBLIC ?stateDesc@Jump@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Jump@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c47a0h
-    jmp rax
-
-PUBLIC ?stateDesc@Fall@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Fall@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c47c0h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveValueChange@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveValueChange@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c47e0h
     jmp rax
 
 PUBLIC ?stateDesc@Stun@EnemyRhinolinerState@app@@0VStateDesc@ut@hh@@B
@@ -99805,99 +99575,9 @@ PUBLIC ?stateDesc@Idling@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c4888h
     jmp rax
 
-PUBLIC ?stateDesc@Hiding@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Hiding@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c48a8h
-    jmp rax
-
-PUBLIC ?stateDesc@Appear@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Appear@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c48c8h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c48e8h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4908h
-    jmp rax
-
-PUBLIC ?stateDesc@ShotHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShotHomingLasers@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4928h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4948h
-    jmp rax
-
-PUBLIC ?stateDesc@ShootHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShootHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4968h
-    jmp rax
-
-PUBLIC ?stateDesc@ShotHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ShotHomingLaser@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4988h
-    jmp rax
-
-PUBLIC ?stateDesc@Retreat@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Retreat@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c49a8h
-    jmp rax
-
-PUBLIC ?stateDesc@RetreatEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@RetreatEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c49c8h
-    jmp rax
-
-PUBLIC ?stateDesc@Escape@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Escape@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c49e8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAway@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAway@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4a08h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAwayEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAwayEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4a28h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUp@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4a48h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4a68h
-    jmp rax
-
 PUBLIC ?stateDesc@BlownDown@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@BlownDown@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4a88h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDownEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDownEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4aa8h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4ac8h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemySalvoState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4ae8h
     jmp rax
 
 PUBLIC ?stateDesc@Dead@EnemySalvoState@app@@0VStateDesc@ut@hh@@B
@@ -99915,81 +99595,6 @@ PUBLIC ?stateDesc@Appear@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c4b68h
     jmp rax
 
-PUBLIC ?stateDesc@Idling@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4b88h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyMove@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyMove@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4ba8h
-    jmp rax
-
-PUBLIC ?stateDesc@Moving@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Moving@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4bc8h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4be8h
-    jmp rax
-
-PUBLIC ?stateDesc@ReadyAttackBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@ReadyAttackBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4c08h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4c28h
-    jmp rax
-
-PUBLIC ?stateDesc@AttackedBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@AttackedBlade@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4c48h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAway@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAway@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4c68h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownAwayEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownAwayEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4c88h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUp@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUp@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4ca8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownUpEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownUpEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4cc8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDown@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDown@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4ce8h
-    jmp rax
-
-PUBLIC ?stateDesc@BlownDownEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@BlownDownEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4d08h
-    jmp rax
-
-PUBLIC ?stateDesc@Stun@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Stun@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4d28h
-    jmp rax
-
-PUBLIC ?stateDesc@StunEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StunEnd@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4d48h
-    jmp rax
-
 PUBLIC ?stateDesc@Dead@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Dead@EnemySoldierState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4d68h
@@ -100003,21 +99608,6 @@ PUBLIC ?stateDesc@DeadImpactWall@EnemySoldierState@app@@0VStateDesc@ut@hh@@B
 PUBLIC ?stateDesc@Waiting@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@Waiting@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c4db8h
-    jmp rax
-
-PUBLIC ?stateDesc@Idling@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@Idling@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4dd8h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveBase@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveBase@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4df8h
-    jmp rax
-
-PUBLIC ?stateDesc@MoveRotateNormal@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B
-?stateDesc@MoveRotateNormal@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c4e18h
     jmp rax
 
 PUBLIC ?stateDesc@MoveRotateHighSpeed@EnemyTwisterState@app@@0VStateDesc@ut@hh@@B
@@ -100080,99 +99670,9 @@ PUBLIC ?stateDesc@StateChaosAttack@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c63c8h
     jmp rax
 
-PUBLIC ?stateDesc@StateShotChaosSpear@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateShotChaosSpear@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c63e8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateShotChaosSpearRunning@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateShotChaosSpearRunning@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6408h
-    jmp rax
-
-PUBLIC ?stateDesc@StateShotChaosSpearAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateShotChaosSpearAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6428h
-    jmp rax
-
-PUBLIC ?stateDesc@StateChaosWarp@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateChaosWarp@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6448h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDBlowRush@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDBlowRush@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6468h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDBlowRushFinish@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDBlowRushFinish@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6488h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDBlowOff@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDBlowOff@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c64a8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDBlowUp@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDBlowUp@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c64c8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDBlowDown@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDBlowDown@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c64e8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateGuardedFlipBack@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGuardedFlipBack@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6508h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHomingAttackRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHomingAttackRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6528h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHomingAttack@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHomingAttack@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6548h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHomingFinished@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHomingFinished@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6568h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHomingFinish@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHomingFinish@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6588h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHomingRepelled@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHomingRepelled@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c65a8h
-    jmp rax
-
 PUBLIC ?stateDesc@StateAirBoost@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateAirBoost@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c65c8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateBackflip@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateBackflip@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c65e8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateBallMove@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateBallMove@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6608h
-    jmp rax
-
-PUBLIC ?stateDesc@StatePipeMove@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StatePipeMove@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6628h
     jmp rax
 
 PUBLIC ?stateDesc@StatePipeOut@player@app@@0VStateDesc@ut@hh@@B
@@ -100195,21 +99695,6 @@ PUBLIC ?stateDesc@StateBrake@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c66b8h
     jmp rax
 
-PUBLIC ?stateDesc@StateBrakeNeutral@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateBrakeNeutral@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c66d8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateBumpJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateBumpJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c66f8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateClimbing@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateClimbing@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6718h
-    jmp rax
-
 PUBLIC ?stateDesc@StateClimbingEdge@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateClimbingEdge@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c6738h
@@ -100218,81 +99703,6 @@ PUBLIC ?stateDesc@StateClimbingEdge@player@app@@0VStateDesc@ut@hh@@B
 PUBLIC ?stateDesc@StateCollectionRoom@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateCollectionRoom@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c6780h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c67a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamage@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamage@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c67c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageBlowOff@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageBlowOff@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c67e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageLava@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageLava@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6800h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageQuake@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageQuake@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6820h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageRunning@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageRunning@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6840h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDamageTurnBack@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDamageTurnBack@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6860h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoeba@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoeba@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6880h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoebaChangeGround@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoebaChangeGround@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c68a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoebaAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoebaAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c68c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoebaJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoebaJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c68e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoebaDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoebaDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6900h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDAmoebaHoming@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDAmoebaHoming@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6920h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDead@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDead@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6940h
-    jmp rax
-
-PUBLIC ?stateDesc@StatePressDead@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StatePressDead@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6960h
     jmp rax
 
 PUBLIC ?stateDesc@StateUpDead@player@app@@0VStateDesc@ut@hh@@B
@@ -100305,159 +99715,9 @@ PUBLIC ?stateDesc@StateSuffocatingDead@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c69c0h
     jmp rax
 
-PUBLIC ?stateDesc@StateLavaDead@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateLavaDead@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c69e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDestination@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDestination@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6a00h
-    jmp rax
-
-PUBLIC ?stateDesc@PlayerStateLevitation@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@PlayerStateLevitation@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6a20h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6a40h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDiving@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDiving@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6a60h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingFall@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingFall@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6a80h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingDamage@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingDamage@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6aa0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpring@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpring@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ac0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingChangeVolume@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingChangeVolume@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ae0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecialRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecialRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6b00h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecial@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecial@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6b20h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecialFall@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecialFall@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6b40h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecialDamage@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecialDamage@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6b60h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecialPush@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecialPush@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6b80h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDivingSpecialDashRing@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDivingSpecialDashRing@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ba0h
-    jmp rax
-
 PUBLIC ?stateDesc@StateDrift@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateDrift@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c6bc0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDriftDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDriftDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6be0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDriftAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDriftAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6c00h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDropDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDropDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6c20h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurf@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurf@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6c40h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6c60h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfGround@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfGround@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6c80h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ca0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfVirticalJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfVirticalJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6cc0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfDamage@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfDamage@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ce0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfFinish@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfFinish@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6d00h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfSpin@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfSpin@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6d20h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDSurfWarp@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDSurfWarp@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6d40h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDWingStart@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDWingStart@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6d60h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDWingGuard@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDWingGuard@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6d80h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDWingFlinch@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDWingFlinch@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6da0h
     jmp rax
 
 PUBLIC ?stateDesc@StateDWingDead@player@app@@0VStateDesc@ut@hh@@B
@@ -100495,39 +99755,9 @@ PUBLIC ?stateDesc@StateGliding@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c6e98h
     jmp rax
 
-PUBLIC ?stateDesc@StateGoal@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGoal@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6eb8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateFixedGoal@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateFixedGoal@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ed8h
-    jmp rax
-
-PUBLIC ?stateDesc@StateGrindRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGrindRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6ef8h
-    jmp rax
-
 PUBLIC ?stateDesc@StateGrind@states@heur@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateGrind@states@heur@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c6f18h
-    jmp rax
-
-PUBLIC ?stateDesc@StateGrindDamage@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGrindDamage@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6f38h
-    jmp rax
-
-PUBLIC ?stateDesc@StateGrindDamageAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGrindDamageAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6f58h
-    jmp rax
-
-PUBLIC ?stateDesc@StateGrindJump@states@heur@@0VStateDesc@ut@hh@@B
-?stateDesc@StateGrindJump@states@heur@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c6f78h
     jmp rax
 
 PUBLIC ?stateDesc@StateGrindDoubleJump@player@app@@0VStateDesc@ut@hh@@B
@@ -100545,159 +99775,9 @@ PUBLIC ?stateDesc@StateGuard@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c6fe0h
     jmp rax
 
-PUBLIC ?stateDesc@StateImpactGimmick@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateImpactGimmick@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7000h
-    jmp rax
-
-PUBLIC ?stateDesc@StateJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7020h
-    jmp rax
-
-PUBLIC ?stateDesc@StateDoubleJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateDoubleJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7040h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRecoveryJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRecoveryJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7060h
-    jmp rax
-
-PUBLIC ?stateDesc@StateBounceJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateBounceJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7080h
-    jmp rax
-
-PUBLIC ?stateDesc@StateShiftJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateShiftJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c70a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateShiftJumpAir@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateShiftJumpAir@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c70c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateJumpDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateJumpDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c70e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateLightDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateLightDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7100h
-    jmp rax
-
-PUBLIC ?stateDesc@StateOperateConsole@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateOperateConsole@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7120h
-    jmp rax
-
-PUBLIC ?stateDesc@StateParalysis@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateParalysis@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7140h
-    jmp rax
-
-PUBLIC ?stateDesc@StatePhotonDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StatePhotonDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7160h
-    jmp rax
-
-PUBLIC ?stateDesc@StatePlayMotion@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StatePlayMotion@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7180h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStepRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStepRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c71a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStep@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStep@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c71c0h
-    jmp rax
-
 PUBLIC ?stateDesc@StateQuickStepLeft@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateQuickStepLeft@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c71e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStepRight@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStepRight@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7200h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStepCrash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStepCrash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7220h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStepJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStepJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7240h
-    jmp rax
-
-PUBLIC ?stateDesc@StateQuickStepDoubleJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateQuickStepDoubleJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7260h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRecoil@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRecoil@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7280h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRecovery@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRecovery@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c72a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRun@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRun@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c72c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRunOnWater@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRunOnWater@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c72e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSendSignal@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSendSignal@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7300h
-    jmp rax
-
-PUBLIC ?stateDesc@StateLeftStep@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateLeftStep@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7320h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRightStep@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRightStep@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7340h
-    jmp rax
-
-PUBLIC ?stateDesc@StateLeftStepRun@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateLeftStepRun@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7360h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRightStepRun@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRightStepRun@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7380h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSlalomStep@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSlalomStep@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c73a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSlider@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSlider@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c73c0h
     jmp rax
 
 PUBLIC ?stateDesc@StateSliderAir@player@app@@0VStateDesc@ut@hh@@B
@@ -100705,159 +99785,9 @@ PUBLIC ?stateDesc@StateSliderAir@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c73e0h
     jmp rax
 
-PUBLIC ?stateDesc@StateSliderJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSliderJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7400h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSpin@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSpin@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7420h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSpinAttack@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSpinAttack@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7440h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSpinDash@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSpinDash@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7460h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSquatRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSquatRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7480h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSquat@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSquat@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c74a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSliding@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSliding@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c74c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSlidingToStand@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSlidingToStand@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c74e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSleep@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSleep@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7500h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStandRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStandRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7520h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStand@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStand@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7540h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHoldStand@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHoldStand@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7560h
-    jmp rax
-
-PUBLIC ?stateDesc@StateRunningStart@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateRunningStart@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7580h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStomping@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStomping@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c75a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStompingFlip@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStompingFlip@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c75c0h
-    jmp rax
-
 PUBLIC ?stateDesc@StateStompingDown@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateStompingDown@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c75e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStompingAttack@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStompingAttack@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7600h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStompingPress@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStompingPress@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7620h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStompingLand@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStompingLand@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7640h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStompingBounce@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStompingBounce@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7660h
-    jmp rax
-
-PUBLIC ?stateDesc@StateStraightJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateStraightJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7680h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTalkMode@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTalkMode@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c76a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTimeStopStart@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTimeStopStart@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c76c0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTreeJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTreeJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c76e0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTumble@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTumble@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7700h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTurn@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTurn@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7720h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWakeUp@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWakeUp@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7740h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallHoming@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallHoming@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7760h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallHanging@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallHanging@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7780h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallLanding@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallLanding@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c77a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallRest@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallRest@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c77c0h
     jmp rax
 
 PUBLIC ?stateDesc@StateWallLeave@player@app@@0VStateDesc@ut@hh@@B
@@ -100865,39 +99795,9 @@ PUBLIC ?stateDesc@StateWallLeave@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c77e0h
     jmp rax
 
-PUBLIC ?stateDesc@StateWallReset@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallReset@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7800h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallActionRoot@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallActionRoot@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7820h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWallMove@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWallMove@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7840h
-    jmp rax
-
 PUBLIC ?stateDesc@StateWallSlideDown@player@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateWallSlideDown@player@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c7860h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWarpStart@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWarpStart@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7880h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWarpEnd@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWarpEnd@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c78a0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateWaterFall@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateWaterFall@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c78c0h
     jmp rax
 
 PUBLIC ?stateDesc@StateWaterFlow@player@app@@0VStateDesc@ut@hh@@B
@@ -100915,39 +99815,9 @@ PUBLIC ?stateDesc@StateCloudJump@player@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c7930h
     jmp rax
 
-PUBLIC ?stateDesc@StateFan@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateFan@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7950h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHangPole@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHangPole@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7970h
-    jmp rax
-
-PUBLIC ?stateDesc@StateHangPoleJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateHangPoleJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7990h
-    jmp rax
-
 PUBLIC ?stateDesc@StateJumpBoardLaunch@states@heur@@0VStateDesc@ut@hh@@B
 ?stateDesc@StateJumpBoardLaunch@states@heur@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c79b0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSpringJump@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSpringJump@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c79d0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateSpringJumpHeadLand@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateSpringJumpHeadLand@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c79f0h
-    jmp rax
-
-PUBLIC ?stateDesc@StateTreadmill@player@app@@0VStateDesc@ut@hh@@B
-?stateDesc@StateTreadmill@player@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c7a10h
     jmp rax
 
 PUBLIC ?stateDesc@StateWallJumpReady@player@app@@0VStateDesc@ut@hh@@B
@@ -100995,39 +99865,9 @@ PUBLIC ?stateDesc@Idle@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
     mov rax, 01429c8140h
     jmp rax
 
-PUBLIC ?stateDesc@CreateModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreateModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c8160h
-    jmp rax
-
-PUBLIC ?stateDesc@CreateTerrainModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreateTerrainModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c8180h
-    jmp rax
-
-PUBLIC ?stateDesc@CreatePointcloudModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreatePointcloudModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c81a0h
-    jmp rax
-
 PUBLIC ?stateDesc@CreateGrassModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
 ?stateDesc@CreateGrassModelInstance@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
     mov rax, 01429c81c0h
-    jmp rax
-
-PUBLIC ?stateDesc@CreateModel@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreateModel@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c81e0h
-    jmp rax
-
-PUBLIC ?stateDesc@CreateTerrainModel@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreateTerrainModel@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c8200h
-    jmp rax
-
-PUBLIC ?stateDesc@CreateClipmap@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
-?stateDesc@CreateClipmap@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B:
-    mov rax, 01429c8220h
     jmp rax
 
 PUBLIC ?stateDesc@Finish@State@TerrainVisualCreator@trr@app@@0VStateDesc@ut@hh@@B
@@ -102312,6 +101152,11 @@ PUBLIC ?rflClass@DecoTechParams@rfl@heur@@2VRflClass@fnd@hh@@B
 
 PUBLIC ?gameServiceClass@EffectManager@services@heur@@0VGameServiceClass@game@hh@@B
 ?gameServiceClass@EffectManager@services@heur@@0VGameServiceClass@game@hh@@B:
+    mov rax, 01429e3350h
+    jmp rax
+
+PUBLIC ?gameServiceClass@EffectManager@eff@hh@@0VGameServiceClass@game@3@B
+?gameServiceClass@EffectManager@eff@hh@@0VGameServiceClass@game@3@B:
     mov rax, 01429e3350h
     jmp rax
 
@@ -105580,6 +104425,11 @@ PUBLIC ?DeleteData@DvElementFade@dv@app@@UEAAXXZ
     mov rax, 014669f9b0h
     jmp rax
 
+PUBLIC ?DeleteData@AppDvElementBase@dv@app@@UEAAXXZ
+?DeleteData@AppDvElementBase@dv@app@@UEAAXXZ:
+    mov rax, 014669f9b0h
+    jmp rax
+
 PUBLIC ?GetDvSceneControl@DvElementBase@dv@hh@@QEAAPEAVDvSceneControl@23@XZ
 ?GetDvSceneControl@DvElementBase@dv@hh@@QEAAPEAVDvSceneControl@23@XZ:
     mov rax, 01466b2080h
@@ -105590,13 +104440,13 @@ PUBLIC ?OnDataDeleted@DvElementFade@dv@app@@UEAAXXZ
     mov rax, 01466b4e40h
     jmp rax
 
-PUBLIC ?OnDataDeleted@DvElementAuraRoad@dv@app@@UEAAXXZ
-?OnDataDeleted@DvElementAuraRoad@dv@app@@UEAAXXZ:
+PUBLIC ?OnDataDeleted@AppDvElementBase@dv@app@@UEAAXXZ
+?OnDataDeleted@AppDvElementBase@dv@app@@UEAAXXZ:
     mov rax, 01466b4e40h
     jmp rax
 
-PUBLIC ?OnDataDeleted@AppDvElementBase@dv@app@@UEAAXXZ
-?OnDataDeleted@AppDvElementBase@dv@app@@UEAAXXZ:
+PUBLIC ?OnDataDeleted@DvElementAuraRoad@dv@app@@UEAAXXZ
+?OnDataDeleted@DvElementAuraRoad@dv@app@@UEAAXXZ:
     mov rax, 01466b4e40h
     jmp rax
 
@@ -110960,6 +109810,11 @@ PUBLIC ?EventCallback@VisualHuman@player@app@@UEAAXAEBUTrigger@TriggerListener@a
     mov rax, 014b08a4d0h
     jmp rax
 
+PUBLIC ?EventCallback@VisualHuman@player@app@@UEAAXAEBUTrigger@anim@hh@@@Z
+?EventCallback@VisualHuman@player@app@@UEAAXAEBUTrigger@anim@hh@@@Z:
+    mov rax, 014b08a4d0h
+    jmp rax
+
 PUBLIC ?InitializeAttachPointFrames@VisualHuman@player@app@@QEAAXXZ
 ?InitializeAttachPointFrames@VisualHuman@player@app@@QEAAXXZ:
     mov rax, 014b097bb0h
@@ -112025,6 +110880,56 @@ PUBLIC ?Create@GOCCharacterInput@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014c900010h
     jmp rax
 
+PUBLIC ?OnAddedToGame@PathManager@path@hh@@UEAAXXZ
+?OnAddedToGame@PathManager@path@hh@@UEAAXXZ:
+    mov rax, 014c98bb90h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@SoundManager@snd@hh@@UEAAXXZ
+?OnAddedToGame@SoundManager@snd@hh@@UEAAXXZ:
+    mov rax, 014c98bb90h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@VibrationManager@game@hh@@UEAAXXZ
+?OnAddedToGame@VibrationManager@game@hh@@UEAAXXZ:
+    mov rax, 014c98bb90h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@MovieManager@fmv@hh@@UEAAXXZ
+?OnAddedToGame@MovieManager@fmv@hh@@UEAAXXZ:
+    mov rax, 014c98bb90h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@UIManager@ui@hh@@UEAAXXZ
+?OnAddedToGame@UIManager@ui@hh@@UEAAXXZ:
+    mov rax, 014c98bb90h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@PathManager@path@hh@@UEAAXXZ
+?OnRemovedFromGame@PathManager@path@hh@@UEAAXXZ:
+    mov rax, 014c9975c0h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@SoundManager@snd@hh@@UEAAXXZ
+?OnRemovedFromGame@SoundManager@snd@hh@@UEAAXXZ:
+    mov rax, 014c9975c0h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@VibrationManager@game@hh@@UEAAXXZ
+?OnRemovedFromGame@VibrationManager@game@hh@@UEAAXXZ:
+    mov rax, 014c9975c0h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@MovieManager@fmv@hh@@UEAAXXZ
+?OnRemovedFromGame@MovieManager@fmv@hh@@UEAAXXZ:
+    mov rax, 014c9975c0h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@UIManager@ui@hh@@UEAAXXZ
+?OnRemovedFromGame@UIManager@ui@hh@@UEAAXXZ:
+    mov rax, 014c9975c0h
+    jmp rax
+
 PUBLIC ??_DGOCUICollider@gocs@heur@@QEAAXXZ
 ??_DGOCUICollider@gocs@heur@@QEAAXXZ:
     mov rax, 014c9a9c30h
@@ -112100,13 +111005,13 @@ PUBLIC ??_DGOCSprite@ui@hh@@QEAAXXZ
     mov rax, 014cbd44d0h
     jmp rax
 
-PUBLIC ?GetLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z
-?GetLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z:
+PUBLIC ?CreateLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z
+?CreateLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z:
     mov rax, 014cbec630h
     jmp rax
 
-PUBLIC ?CreateLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z
-?CreateLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z:
+PUBLIC ?GetLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z
+?GetLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@@Z:
     mov rax, 014cbec630h
     jmp rax
 
@@ -112480,6 +111385,11 @@ PUBLIC ?SetBlockIdx@SoundPlayerCri@snd@hh@@UEAAXAEBVSoundHandle@23@H@Z
     mov rax, 014da405a0h
     jmp rax
 
+PUBLIC ?SetListenerIdMap@SoundPlayerCri@snd@hh@@UEAAXAEBUListenerIdMapArgs@SoundPlayer@23@@Z
+?SetListenerIdMap@SoundPlayerCri@snd@hh@@UEAAXAEBUListenerIdMapArgs@SoundPlayer@23@@Z:
+    mov rax, 014da418a0h
+    jmp rax
+
 PUBLIC ?SetMasterMute@SoundPlayerCri@snd@hh@@UEAAXI_N@Z
 ?SetMasterMute@SoundPlayerCri@snd@hh@@UEAAXI_N@Z:
     mov rax, 014da4dd00h
@@ -112538,6 +111448,31 @@ PUBLIC ?UnkFunc9@PhysicsWorldBullet@physics@hh@@UEAA_KXZ
 PUBLIC ?UnkFunc12@PhysicsWorldBullet@physics@hh@@UEAA_KXZ
 ?UnkFunc12@PhysicsWorldBullet@physics@hh@@UEAA_KXZ:
     mov rax, 014dc542b0h
+    jmp rax
+
+PUBLIC ?Create@ResPhysicsMeshBullet@physics@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z
+?Create@ResPhysicsMeshBullet@physics@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z:
+    mov rax, 014dc6cf30h
+    jmp rax
+
+PUBLIC ??_DResPhysicsMeshBullet@physics@hh@@QEAAXXZ
+??_DResPhysicsMeshBullet@physics@hh@@QEAAXXZ:
+    mov rax, 014dc88750h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc11@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc11@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 014dca52f0h
+    jmp rax
+
+PUBLIC ?Unload@ResPhysicsMeshBullet@physics@hh@@UEAAXXZ
+?Unload@ResPhysicsMeshBullet@physics@hh@@UEAAXXZ:
+    mov rax, 014dcbeef0h
+    jmp rax
+
+PUBLIC ?Load@ResPhysicsMeshBullet@physics@hh@@UEAAXPEAX_K@Z
+?Load@ResPhysicsMeshBullet@physics@hh@@UEAAXPEAX_K@Z:
+    mov rax, 014dcd32d0h
     jmp rax
 
 PUBLIC ??_GGOCMeshCollider@gocs@heur@@QEAAXXZ
@@ -112668,6 +111603,46 @@ PUBLIC ?calculateLocalInertia@btCapsuleShape@@UEBAXMAEAVbtVector3@@@Z
 PUBLIC ??_DbtCapsuleShape@@QEAAXXZ
 ??_DbtCapsuleShape@@QEAAXXZ:
     mov rax, 014e03a490h
+    jmp rax
+
+PUBLIC ??0btConvexHullShape@@QEAA@PEBMHH@Z
+??0btConvexHullShape@@QEAA@PEBMHH@Z:
+    mov rax, 014e046d90h
+    jmp rax
+
+PUBLIC ?batchedUnitVectorGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBAXPEBVbtVector3@@PEAV2@H@Z
+?batchedUnitVectorGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBAXPEBVbtVector3@@PEAV2@H@Z:
+    mov rax, 014e04c250h
+    jmp rax
+
+PUBLIC ??_DbtConvexHullShape@@QEAAXXZ
+??_DbtConvexHullShape@@QEAAXXZ:
+    mov rax, 014e06f480h
+    jmp rax
+
+PUBLIC ??0btCompoundShape@@QEAA@_NH@Z
+??0btCompoundShape@@QEAA@_NH@Z:
+    mov rax, 014e0c9210h
+    jmp rax
+
+PUBLIC ?addChildShape@btCompoundShape@@QEAAXAEBVbtTransform@@PEAVbtCollisionShape@@@Z
+?addChildShape@btCompoundShape@@QEAAXAEBVbtTransform@@PEAVbtCollisionShape@@@Z:
+    mov rax, 014e0d7830h
+    jmp rax
+
+PUBLIC ?getAabb@btCompoundShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z
+?getAabb@btCompoundShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z:
+    mov rax, 014e0e9bd0h
+    jmp rax
+
+PUBLIC ??_DbtCompoundShape@@QEAAXXZ
+??_DbtCompoundShape@@QEAAXXZ:
+    mov rax, 014e0edad0h
+    jmp rax
+
+PUBLIC ?getAabb@btPolyhedralConvexAabbCachingShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z
+?getAabb@btPolyhedralConvexAabbCachingShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z:
+    mov rax, 014e15e820h
     jmp rax
 
 PUBLIC ??0btRigidBody@@QEAA@MPEAVbtMotionState@@PEAVbtCollisionShape@@AEBVbtVector3@@@Z
@@ -112920,11 +111895,6 @@ PUBLIC ??0ResPointcloud@gfx@hh@@AEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014e7ac890h
     jmp rax
 
-PUBLIC ?Load@ResPointcloud@gfx@hh@@UEAAXPEAX_K@Z
-?Load@ResPointcloud@gfx@hh@@UEAAXPEAX_K@Z:
-    mov rax, 014e7b3100h
-    jmp rax
-
 PUBLIC ?Unload@ResAnimator@anim@hh@@UEAAXXZ
 ?Unload@ResAnimator@anim@hh@@UEAAXXZ:
     mov rax, 014e7b311ah
@@ -112968,11 +111938,6 @@ PUBLIC ?Create@ResVertexAnimationTexture@resources@heur@@CAPEAV123@PEAVIAllocato
 PUBLIC ?Create@ResVertexAnimationTexture@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@ResVertexAnimationTexture@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014e7d8040h
-    jmp rax
-
-PUBLIC ??0GOCVisual@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
-??0GOCVisual@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 014e806d90h
     jmp rax
 
 PUBLIC ??0GOCVisual@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@E@Z
@@ -113185,23 +112150,23 @@ PUBLIC ?AddGameObjectListener@GameManager@game@hh@@QEAAXPEAVGameObjectListener@2
     mov rax, 014f13a970h
     jmp rax
 
-PUBLIC ?RegisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z
-?RegisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z:
-    mov rax, 014f13b8a0h
-    jmp rax
-
 PUBLIC ?AddGamePauseListener@GameManager@game@hh@@QEAAXPEAVGamePauseListener@23@@Z
 ?AddGamePauseListener@GameManager@game@hh@@QEAAXPEAVGamePauseListener@23@@Z:
     mov rax, 014f13b8a0h
     jmp rax
 
-PUBLIC ?RegisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z
-?RegisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z:
-    mov rax, 014f15a1c0h
+PUBLIC ?RegisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z
+?RegisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z:
+    mov rax, 014f13b8a0h
     jmp rax
 
 PUBLIC ?AddGameStepListener@GameManager@game@hh@@QEAAXPEAVGameStepListener@23@@Z
 ?AddGameStepListener@GameManager@game@hh@@QEAAXPEAVGameStepListener@23@@Z:
+    mov rax, 014f15a1c0h
+    jmp rax
+
+PUBLIC ?RegisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z
+?RegisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z:
     mov rax, 014f15a1c0h
     jmp rax
 
@@ -113245,23 +112210,23 @@ PUBLIC ?RemoveGameObjectListener@GameManager@game@hh@@QEAAXPEAVGameObjectListene
     mov rax, 014f1b2820h
     jmp rax
 
-PUBLIC ?UnregisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z
-?UnregisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z:
-    mov rax, 014f1b7580h
-    jmp rax
-
 PUBLIC ?RemoveGamePauseListener@GameManager@game@hh@@QEAAXPEAVGamePauseListener@23@@Z
 ?RemoveGamePauseListener@GameManager@game@hh@@QEAAXPEAVGamePauseListener@23@@Z:
     mov rax, 014f1b7580h
     jmp rax
 
-PUBLIC ?UnregisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z
-?UnregisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z:
-    mov rax, 014f1bb0a0h
+PUBLIC ?UnregisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z
+?UnregisterGamePauseListener@GameManager@game@hh@@QEAAXAEAVGamePauseListener@23@@Z:
+    mov rax, 014f1b7580h
     jmp rax
 
 PUBLIC ?RemoveGameStepListener@GameManager@game@hh@@QEAAXPEAVGameStepListener@23@@Z
 ?RemoveGameStepListener@GameManager@game@hh@@QEAAXPEAVGameStepListener@23@@Z:
+    mov rax, 014f1bb0a0h
+    jmp rax
+
+PUBLIC ?UnregisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z
+?UnregisterGameStepListener@GameManager@game@hh@@QEAAXAEAVGameStepListener@23@@Z:
     mov rax, 014f1bb0a0h
     jmp rax
 
@@ -114090,13 +113055,13 @@ PUBLIC ??1GameObject@game@hh@@UEAA@XZ
     mov rax, 014f2071f0h
     jmp rax
 
-PUBLIC ?AddComponent@GameObject@game@hh@@IEAAXPEAVGOComponent@23@@Z
-?AddComponent@GameObject@game@hh@@IEAAXPEAVGOComponent@23@@Z:
+PUBLIC ?AddComponent@GameObject@game@hh@@QEAAXPEAVGOComponent@23@@Z
+?AddComponent@GameObject@game@hh@@QEAAXPEAVGOComponent@23@@Z:
     mov rax, 014f211d50h
     jmp rax
 
-PUBLIC ?AddComponent@GameObject@game@hh@@QEAAXPEAVGOComponent@23@@Z
-?AddComponent@GameObject@game@hh@@QEAAXPEAVGOComponent@23@@Z:
+PUBLIC ?AddComponent@GameObject@game@hh@@IEAAXPEAVGOComponent@23@@Z
+?AddComponent@GameObject@game@hh@@IEAAXPEAVGOComponent@23@@Z:
     mov rax, 014f211d50h
     jmp rax
 
@@ -114117,11 +113082,6 @@ PUBLIC ?Create@GameObject@game@hh@@SAPEAV123@PEBVGameObjectClass@23@PEAVIAllocat
 
 PUBLIC ?ProcessMessage@GameObject@game@hh@@UEAA_NAEAVMessage@fnd@3@@Z
 ?ProcessMessage@GameObject@game@hh@@UEAA_NAEAVMessage@fnd@3@@Z:
-    mov rax, 014f258090h
-    jmp rax
-
-PUBLIC ?ProcessMessage@DvSceneControl@dv@hh@@UEAA_NAEAVMessage@fnd@3@@Z
-?ProcessMessage@DvSceneControl@dv@hh@@UEAA_NAEAVMessage@fnd@3@@Z:
     mov rax, 014f258090h
     jmp rax
 
@@ -115135,13 +114095,13 @@ PUBLIC ??1GOComponent@game@hh@@UEAA@XZ
     mov rax, 014f4c03b0h
     jmp rax
 
-PUBLIC ?CreateComponent@GameObject@game@hh@@IEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z
-?CreateComponent@GameObject@game@hh@@IEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z:
+PUBLIC ?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z
+?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z:
     mov rax, 014f4d72e0h
     jmp rax
 
-PUBLIC ?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z
-?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z:
+PUBLIC ?CreateComponent@GameObject@game@hh@@IEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z
+?CreateComponent@GameObject@game@hh@@IEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z:
     mov rax, 014f4d72e0h
     jmp rax
 
@@ -115515,6 +114475,11 @@ PUBLIC ?FireOnKeyUp@EventStack@fw@hh@@QEAAXAEAUKeyEventArgs@23@AEAE@Z
     mov rax, 014fd06cc0h
     jmp rax
 
+PUBLIC ??0LocalHeap@heap@fw@hh@@QEAA@PEAX_K@Z
+??0LocalHeap@heap@fw@hh@@QEAA@PEAX_K@Z:
+    mov rax, 014fd238d0h
+    jmp rax
+
 PUBLIC ??0Window@fw@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0Window@fw@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014fd25f20h
@@ -115583,11 +114548,6 @@ PUBLIC ?Create@MovieManager@fmv@hh@@CAPEAVGameService@game@3@PEAVIAllocator@fnd@
 PUBLIC ??0GOCPhysicalAnimation@pba@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0GOCPhysicalAnimation@pba@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0150148ff0h
-    jmp rax
-
-PUBLIC ?Setup@GOCPhysicalAnimationBullet@pba@hh@@QEAAXAEAUSetupInfo@123@@Z
-?Setup@GOCPhysicalAnimationBullet@pba@hh@@QEAAXAEAUSetupInfo@123@@Z:
-    mov rax, 015016c9d0h
     jmp rax
 
 PUBLIC ?Setup@GOCPhysicalAnimationBullet@pba@hh@@QEAAXAEBUSetupInfo@123@@Z
@@ -115748,11 +114708,6 @@ PUBLIC ?AddCallback@GameObject@game@hh@@UEAAXPEAVGameManager@23@@Z
 PUBLIC ?AddCallback@DvSceneControl@dv@hh@@UEAAXPEAVGameManager@game@3@@Z
 ?AddCallback@DvSceneControl@dv@hh@@UEAAXPEAVGameManager@game@3@@Z:
     mov rax, 01502ec690h
-    jmp rax
-
-PUBLIC ?RemoveCallback@GameObject@game@hh@@UEAAXPEAVGameManager@23@@Z
-?RemoveCallback@GameObject@game@hh@@UEAAXPEAVGameManager@23@@Z:
-    mov rax, 015030c020h
     jmp rax
 
 PUBLIC ?RemoveCallback@DvSceneControl@dv@hh@@UEAAXPEAVGameManager@game@3@@Z
@@ -115920,6 +114875,36 @@ PUBLIC ?Unload@ResEffect@eff@hh@@UEAAXXZ
     mov rax, 01506274f0h
     jmp rax
 
+PUBLIC ??_DEffectManager@eff@hh@@QEAAXXZ
+??_DEffectManager@eff@hh@@QEAAXXZ:
+    mov rax, 0150673ab0h
+    jmp rax
+
+PUBLIC ?Initialize@Impl@EffectManager@eff@hh@@QEAAXAEBUSetupInfo@234@@Z
+?Initialize@Impl@EffectManager@eff@hh@@QEAAXAEBUSetupInfo@234@@Z:
+    mov rax, 01506966f0h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@EffectManager@eff@hh@@UEAAXXZ
+?OnRemovedFromGame@EffectManager@eff@hh@@UEAAXXZ:
+    mov rax, 01506a2e80h
+    jmp rax
+
+PUBLIC ?RequestEffectCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@6@PEAX@Z
+?RequestEffectCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VEffect@Resource@Cyan@@@Resource@6@PEAX@Z:
+    mov rax, 01506b96b0h
+    jmp rax
+
+PUBLIC ?RequestShaderCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VShader@Resource@Cyan@@@Resource@6@PEAX@Z
+?RequestShaderCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VShader@Resource@Cyan@@@Resource@6@PEAX@Z:
+    mov rax, 01506be1e0h
+    jmp rax
+
+PUBLIC ?RequestTextureCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@6@PEAX@Z
+?RequestTextureCallback@Impl@EffectManager@eff@hh@@SA_NPEAVEffect@Cyan@@PEAV?$ResObject@VTexture@Resource@Cyan@@@Resource@6@PEAX@Z:
+    mov rax, 01506c4970h
+    jmp rax
+
 PUBLIC ?Setup@EffectManager@eff@hh@@QEAAXAEBUSetupInfo@123@@Z
 ?Setup@EffectManager@eff@hh@@QEAAXAEBUSetupInfo@123@@Z:
     mov rax, 01506e85c0h
@@ -115927,6 +114912,11 @@ PUBLIC ?Setup@EffectManager@eff@hh@@QEAAXAEBUSetupInfo@123@@Z
 
 PUBLIC ?Create@EffectManager@services@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@EffectManager@services@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01506ea720h
+    jmp rax
+
+PUBLIC ?Create@EffectManager@eff@hh@@CAPEAVGameService@game@3@PEAVIAllocator@fnd@csl@@@Z
+?Create@EffectManager@eff@hh@@CAPEAVGameService@game@3@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01506ea720h
     jmp rax
 
@@ -115975,6 +114965,11 @@ PUBLIC ?OnGOCEvent@GOCEffect@eff@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGame
     mov rax, 01507bde50h
     jmp rax
 
+PUBLIC ?SetModel@GOCEffect@eff@hh@@QEAAXPEAI@Z
+?SetModel@GOCEffect@eff@hh@@QEAAXPEAI@Z:
+    mov rax, 01507c8410h
+    jmp rax
+
 PUBLIC ?Setup@GOCEffect@eff@hh@@QEAAXAEBUDescription@123@@Z
 ?Setup@GOCEffect@eff@hh@@QEAAXAEBUDescription@123@@Z:
     mov rax, 01507c90b0h
@@ -116018,16 +115013,6 @@ PUBLIC ??_DEffectEyeUV@player@app@@QEAAXXZ
 PUBLIC ??_GResParticleLocation@resources@heur@@QEAAXXZ
 ??_GResParticleLocation@resources@heur@@QEAAXXZ:
     mov rax, 01529f8f10h
-    jmp rax
-
-PUBLIC ??_DResParticleLocation@animeff@hh@@QEAAXXZ
-??_DResParticleLocation@animeff@hh@@QEAAXXZ:
-    mov rax, 01529f8f10h
-    jmp rax
-
-PUBLIC ?Load@ResParticleLocation@animeff@hh@@UEAAXPEAX_K@Z
-?Load@ResParticleLocation@animeff@hh@@UEAAXPEAX_K@Z:
-    mov rax, 0152a10240h
     jmp rax
 
 PUBLIC ?Create@ResParticleLocation@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -116177,6 +115162,11 @@ PUBLIC ?TL_MaybeOnTrigger@GOCAnimator@anim@hh@@UEAAXXZ
 
 PUBLIC ?EventCallback@GOCAnimator@anim@hh@@UEAAXAEBUTrigger@TriggerListener@23@@Z
 ?EventCallback@GOCAnimator@anim@hh@@UEAAXAEBUTrigger@TriggerListener@23@@Z:
+    mov rax, 0152b93270h
+    jmp rax
+
+PUBLIC ?EventCallback@GOCAnimator@anim@hh@@UEAAXAEBUTrigger@23@@Z
+?EventCallback@GOCAnimator@anim@hh@@UEAAXAEBUTrigger@23@@Z:
     mov rax, 0152b93270h
     jmp rax
 
@@ -116870,13 +115860,13 @@ PUBLIC ??0FileSystemImpl@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
     mov rax, 0154000380h
     jmp rax
 
-PUBLIC ??0File@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
-??0File@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z:
+PUBLIC ??0FileResource@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
+??0FileResource@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z:
     mov rax, 0154093210h
     jmp rax
 
-PUBLIC ??0FileResource@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
-??0FileResource@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z:
+PUBLIC ??0File@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
+??0File@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z:
     mov rax, 0154093210h
     jmp rax
 
@@ -117040,6 +116030,106 @@ PUBLIC ??0UniqueResourceContainer@fnd@hh@@QEAA@PEAVIAllocator@1csl@@PEBUResource
     mov rax, 0154970e70h
     jmp rax
 
+PUBLIC ??_DManagerImpl@Cyan@@QEAAXXZ
+??_DManagerImpl@Cyan@@QEAAXXZ:
+    mov rax, 01550ef1d0h
+    jmp rax
+
+PUBLIC ?CreateEmitter@ManagerImpl@Cyan@@QEAAPEAVEmitter@2@PEAVEffectImpl@2@PEBUEmitterParam@Resource@2@PEBUInheritChildParam@2@M@Z
+?CreateEmitter@ManagerImpl@Cyan@@QEAAPEAVEmitter@2@PEAVEffectImpl@2@PEBUEmitterParam@Resource@2@PEBUInheritChildParam@2@M@Z:
+    mov rax, 01551088d0h
+    jmp rax
+
+PUBLIC ?Initialize@ManagerImpl@Cyan@@UEAAHAEBVDeviceContainer@Graphics@2@@Z
+?Initialize@ManagerImpl@Cyan@@UEAAHAEBVDeviceContainer@Graphics@2@@Z:
+    mov rax, 0155112ef0h
+    jmp rax
+
+PUBLIC ?Pause@ManagerImpl@Cyan@@UEAAXXZ
+?Pause@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 0155114770h
+    jmp rax
+
+PUBLIC ?Resume@ManagerImpl@Cyan@@UEAAXXZ
+?Resume@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 015512c0a0h
+    jmp rax
+
+PUBLIC ?UnkFunc65@ManagerImpl@Cyan@@UEAAXXZ
+?UnkFunc65@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 015513f1c0h
+    jmp rax
+
+PUBLIC ?StopAll@ManagerImpl@Cyan@@UEAAXXZ
+?StopAll@ManagerImpl@Cyan@@UEAAXXZ:
+    mov rax, 01551757f0h
+    jmp rax
+
+PUBLIC ?SetSeed@Random@System@Cyan@@QEAAXI@Z
+?SetSeed@Random@System@Cyan@@QEAAXI@Z:
+    mov rax, 01551e2ff0h
+    jmp rax
+
+PUBLIC ??0EffectImpl@Cyan@@QEAA@PEAVManagerImpl@1@PEAUEffectParam@Resource@1@IAEBUEffectInstanceParam@1@PEBUInheritChildParam@1@PEAV01@_NM@Z
+??0EffectImpl@Cyan@@QEAA@PEAVManagerImpl@1@PEAUEffectParam@Resource@1@IAEBUEffectInstanceParam@1@PEBUInheritChildParam@1@PEAV01@_NM@Z:
+    mov rax, 01551e4030h
+    jmp rax
+
+PUBLIC ?SetScale@EffectImpl@Cyan@@UEAAXAEBVVector3@math@csl@@@Z
+?SetScale@EffectImpl@Cyan@@UEAAXAEBVVector3@math@csl@@@Z:
+    mov rax, 01551fbf10h
+    jmp rax
+
+PUBLIC ??0Emitter@Cyan@@QEAA@PEAVEffectImpl@1@PEBUEmitterParam@Resource@1@@Z
+??0Emitter@Cyan@@QEAA@PEAVEffectImpl@1@PEBUEmitterParam@Resource@1@@Z:
+    mov rax, 01552156b0h
+    jmp rax
+
+PUBLIC ?UnkFunc4@Emitter@Cyan@@UEAAXPEAX@Z
+?UnkFunc4@Emitter@Cyan@@UEAAXPEAX@Z:
+    mov rax, 015522efb0h
+    jmp rax
+
+PUBLIC ?SetScale@Emitter@Cyan@@QEAAXAEBVVector3@math@csl@@@Z
+?SetScale@Emitter@Cyan@@QEAAXAEBVVector3@math@csl@@@Z:
+    mov rax, 015524a2a0h
+    jmp rax
+
+PUBLIC ??0EmitterGpu@Cyan@@QEAA@PEAVEffectImpl@1@PEBUEmitterParam@Resource@1@@Z
+??0EmitterGpu@Cyan@@QEAA@PEAVEffectImpl@1@PEBUEmitterParam@Resource@1@@Z:
+    mov rax, 015527b560h
+    jmp rax
+
+PUBLIC ??_DEmitterGpu@Cyan@@QEAAXXZ
+??_DEmitterGpu@Cyan@@QEAAXXZ:
+    mov rax, 0155288ea0h
+    jmp rax
+
+PUBLIC ?InitEmitter@EmitterGpu@Cyan@@UEAAX_N@Z
+?InitEmitter@EmitterGpu@Cyan@@UEAAX_N@Z:
+    mov rax, 015529bce0h
+    jmp rax
+
+PUBLIC ??0FSM@System@Cyan@@QEAA@XZ
+??0FSM@System@Cyan@@QEAA@XZ:
+    mov rax, 01552e9ca0h
+    jmp rax
+
+PUBLIC ??0EmissionFixed@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z
+??0EmissionFixed@Cyan@@QEAA@PEAVEmitter@1@AEBVMatrix44@math@csl@@@Z:
+    mov rax, 01552fa3f0h
+    jmp rax
+
+PUBLIC ?EmitElement@EmissionFixed@Cyan@@UEAA_NXZ
+?EmitElement@EmissionFixed@Cyan@@UEAA_NXZ:
+    mov rax, 01552fb460h
+    jmp rax
+
+PUBLIC ?Create@HistoricalStripe@Cyan@@SAPEAV12@IPEAXPEAVParticle@Elements@2@@Z
+?Create@HistoricalStripe@Cyan@@SAPEAV12@IPEAXPEAVParticle@Elements@2@@Z:
+    mov rax, 01553ca920h
+    jmp rax
+
 PUBLIC ?CreateGlobalParamListeners@SceneParamContainer@needle@hh@@QEAAXXZ
 ?CreateGlobalParamListeners@SceneParamContainer@needle@hh@@QEAAXXZ:
     mov rax, 01554d6a80h
@@ -117058,11 +116148,6 @@ PUBLIC ??0UserModelShaderParamter@needle@hh@@QEAA@XZ
 PUBLIC ??0SupportFX@needle@hh@@QEAA@XZ
 ??0SupportFX@needle@hh@@QEAA@XZ:
     mov rax, 01555f6930h
-    jmp rax
-
-PUBLIC ?ResourceUnloadedCallback@ResourceListener@Impl@EffectManager@eff@hh@@UEAAXPEAVManagedResource@fnd@5@@Z
-?ResourceUnloadedCallback@ResourceListener@Impl@EffectManager@eff@hh@@UEAAXPEAVManagedResource@fnd@5@@Z:
-    mov rax, 01555fba8ah
     jmp rax
 
 PUBLIC ?GetPixelShader@SupportFX@needle@hh@@QEAAPEAVPixelShader@23@PEAX_K@Z
@@ -117390,6 +116475,11 @@ PUBLIC ?ApplyMemoryImageToProject@BinaryData@SurfRide@@QEAAPEAVProject@2@_N@Z
     mov rax, 015700a620h
     jmp rax
 
+PUBLIC ??0HeapBase@fnd@csl@@QEAA@PEBD@Z
+??0HeapBase@fnd@csl@@QEAA@PEBD@Z:
+    mov rax, 015706d3b0h
+    jmp rax
+
 PUBLIC ??_DThread@fnd@csl@@QEAAXXZ
 ??_DThread@fnd@csl@@QEAAXXZ:
     mov rax, 0157149820h
@@ -117405,13 +116495,38 @@ PUBLIC ?Exit@Thread@fnd@csl@@QEAADXZ
     mov rax, 0157176990h
     jmp rax
 
+PUBLIC ?Alloc@FreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z
+?Alloc@FreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 01571aa2d0h
+    jmp rax
+
+PUBLIC ?Alloc@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAPEAX_K0@Z
+?Alloc@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAPEAX_K0@Z:
+    mov rax, 01571aa2d0h
+    jmp rax
+
 PUBLIC ?Free@FreeListHeapBase@fnd@csl@@UEAAXPEAX@Z
 ?Free@FreeListHeapBase@fnd@csl@@UEAAXPEAX@Z:
     mov rax, 01571ba430h
     jmp rax
 
+PUBLIC ?Free@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXPEAX@Z
+?Free@?$FreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@EEAAXPEAX@Z:
+    mov rax, 01571ba430h
+    jmp rax
+
+PUBLIC ?IsIn@FreeListHeapCommonBase@fnd@csl@@UEBA_NPEAX@Z
+?IsIn@FreeListHeapCommonBase@fnd@csl@@UEBA_NPEAX@Z:
+    mov rax, 01571cf300h
+    jmp rax
+
 PUBLIC ?Alloc@OptimizedFreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z
 ?Alloc@OptimizedFreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z:
+    mov rax, 01571eae40h
+    jmp rax
+
+PUBLIC ?Alloc@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z
+?Alloc@?$OptimizedFreeListHeapTemplate@VMutex@fnd@csl@@@fnd@csl@@UEAAPEAX_K0@Z:
     mov rax, 01571eae40h
     jmp rax
 
